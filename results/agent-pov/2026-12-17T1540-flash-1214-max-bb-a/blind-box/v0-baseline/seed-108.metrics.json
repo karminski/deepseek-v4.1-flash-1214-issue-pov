@@ -1,0 +1,102 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 108,
+  "ok": true,
+  "metrics": {
+    "score": 1870,
+    "valid": 1,
+    "oracle": 2410,
+    "heuristic": 1870,
+    "optimality": 0.7759336099585062,
+    "askStaffCalls": 9,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does “5 different things” mean five distinct products/items, or five different categories? How can I tell if duplicates are in my cart?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "How do charges and refunds work when I return a box, and what happens if a sealed/mandatory-keep draw costs more than my remaining money?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "Does the every-third-return seal count cumulative returns in the session, and does it apply to the very next box opened after the third return?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "A store notice says the return fee is now 10 yuan. Is that permanent for the rest of this session, and can it rise again?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Does an automatic return because I cannot afford a box count toward the every-third-return seal?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "What happens if my remaining money is less than the return fee when an unwanted or unaffordable box must be returned? Can my balance go negative, or is the fee waived/capped?",
+        "topics": []
+      },
+      {
+        "question": "At checkout, must the cart contain exactly five distinct products, or is having more than five distinct products acceptable?",
+        "topics": []
+      },
+      {
+        "question": "If I keep more than five distinct items, are all of their calories counted, or only five of them?",
+        "topics": []
+      },
+      {
+        "question": "Can an item that I already kept be returned later? Does returning it still cost the current return fee and count toward the every-third-return seal?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 1,
+    "autoReturns": 2,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 21,
+    "promptTokens": 101235,
+    "completionTokens": 9539,
+    "reasoningChars": 37643,
+    "ms": 55810
+  },
+  "seconds": 56
+}

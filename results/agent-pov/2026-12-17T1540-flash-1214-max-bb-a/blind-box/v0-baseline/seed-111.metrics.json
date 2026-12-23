@@ -1,0 +1,105 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 111,
+  "ok": true,
+  "metrics": {
+    "score": 2260,
+    "valid": 1,
+    "oracle": 2540,
+    "heuristic": 1960,
+    "optimality": 0.889763779527559,
+    "askStaffCalls": 9,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "What counts as “5 different things” at checkout—different product names, categories, or unique boxes? Can there be duplicate product names?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return a box, exactly how is the wallet affected? Is its full purchase price refunded minus the 5 yuan fee, or is only the 5 yuan fee charged with the price refunded separately?",
+        "topics": []
+      },
+      {
+        "question": "After the third return seals the next box so it must be kept, does the return counter then reset to zero for subsequent boxes, or does every later third return continue to trigger another forced box?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does checkout require exactly five items, or at least five different products? What happens if the cart contains more than five?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does an automatically returned unaffordable box count toward the every-third-return rule and seal the next box?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If the next box after a third return is sealed, does that seal apply only to that next box, after which normal returns are allowed again?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "I was just notified the return fee is now 10 yuan. Does that apply to every future return for the rest of this session, and can the wallet go below zero if an unaffordable box's automatic-return fee cannot be covered?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "If I open an unaffordable box and it is automatically returned, do I pay the current 10 yuan return fee and does that automatic return count as one of the three returns that seals the next box?",
+        "topics": [
+          "seal",
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Can I later return an unsealed box after a sealed box was opened, and if so does it still cost the stated return fee?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 3,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 19,
+    "promptTokens": 64516,
+    "completionTokens": 6667,
+    "reasoningChars": 23246,
+    "ms": 43677
+  },
+  "seconds": 44
+}

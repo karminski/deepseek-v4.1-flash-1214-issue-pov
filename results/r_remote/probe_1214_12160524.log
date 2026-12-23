@@ -1,0 +1,158 @@
+  loaded 2000 tensors, 18s (model-00003-of-00048.safetensors)
+  loaded 4000 tensors, 33s (model-00004-of-00048.safetensors)
+  loaded 6000 tensors, 44s (model-00005-of-00048.safetensors)
+  loaded 8000 tensors, 61s (model-00006-of-00048.safetensors)
+  loaded 10000 tensors, 81s (model-00007-of-00048.safetensors)
+  loaded 12000 tensors, 101s (model-00008-of-00048.safetensors)
+  loaded 14000 tensors, 114s (model-00009-of-00048.safetensors)
+  loaded 16000 tensors, 134s (model-00009-of-00048.safetensors)
+  loaded 18000 tensors, 156s (model-00010-of-00048.safetensors)
+  loaded 20000 tensors, 173s (model-00011-of-00048.safetensors)
+  loaded 22000 tensors, 189s (model-00012-of-00048.safetensors)
+  loaded 24000 tensors, 209s (model-00013-of-00048.safetensors)
+  loaded 26000 tensors, 228s (model-00014-of-00048.safetensors)
+  loaded 28000 tensors, 250s (model-00015-of-00048.safetensors)
+  loaded 30000 tensors, 267s (model-00015-of-00048.safetensors)
+  loaded 32000 tensors, 283s (model-00016-of-00048.safetensors)
+  loaded 34000 tensors, 297s (model-00017-of-00048.safetensors)
+  loaded 36000 tensors, 314s (model-00018-of-00048.safetensors)
+  loaded 38000 tensors, 331s (model-00019-of-00048.safetensors)
+  loaded 40000 tensors, 348s (model-00020-of-00048.safetensors)
+  loaded 42000 tensors, 365s (model-00021-of-00048.safetensors)
+  loaded 44000 tensors, 383s (model-00021-of-00048.safetensors)
+  loaded 46000 tensors, 397s (model-00022-of-00048.safetensors)
+  loaded 48000 tensors, 413s (model-00023-of-00048.safetensors)
+  loaded 50000 tensors, 425s (model-00024-of-00048.safetensors)
+  loaded 52000 tensors, 436s (model-00025-of-00048.safetensors)
+  loaded 54000 tensors, 457s (model-00026-of-00048.safetensors)
+  loaded 56000 tensors, 475s (model-00027-of-00048.safetensors)
+  loaded 58000 tensors, 489s (model-00027-of-00048.safetensors)
+  loaded 60000 tensors, 498s (model-00028-of-00048.safetensors)
+  loaded 62000 tensors, 511s (model-00029-of-00048.safetensors)
+  loaded 64000 tensors, 527s (model-00030-of-00048.safetensors)
+  loaded 66000 tensors, 541s (model-00031-of-00048.safetensors)
+  loaded 68000 tensors, 568s (model-00032-of-00048.safetensors)
+  loaded 70000 tensors, 590s (model-00033-of-00048.safetensors)
+  loaded 72000 tensors, 612s (model-00033-of-00048.safetensors)
+  loaded 74000 tensors, 628s (model-00034-of-00048.safetensors)
+  loaded 76000 tensors, 646s (model-00035-of-00048.safetensors)
+  loaded 78000 tensors, 658s (model-00036-of-00048.safetensors)
+  loaded 80000 tensors, 681s (model-00037-of-00048.safetensors)
+  loaded 82000 tensors, 706s (model-00038-of-00048.safetensors)
+  loaded 84000 tensors, 725s (model-00039-of-00048.safetensors)
+  loaded 86000 tensors, 739s (model-00039-of-00048.safetensors)
+  loaded 88000 tensors, 755s (model-00040-of-00048.safetensors)
+  loaded 90000 tensors, 773s (model-00041-of-00048.safetensors)
+  loaded 92000 tensors, 795s (model-00042-of-00048.safetensors)
+loaded 93338 tensors in 1036s; skipped 2707; missing 0
+{'loaded': 93338, 'skipped': 2707, 'missing': []}
+R7 decomp                 chat     'Hi'      'Hi there! How can'        COLLAPSE top20=0.38 H=6.79 | '\n':0.094, '#':0.064, '<':0.053, '##':0.024, '\n\n':0.024 [53.6s]
+     L7  in=19.0 attn=22.2 mid=19.8 ffn_in=16.4 ffn=27.4 shared=10.0 out=45.5 x2.4 | top_expert=357 w=0.5337 out=20.4 act=14.8 | post=[1.4416, 0.003, 0.3132, 0.0]
+     L13 in=45.6 attn=30.0 mid=43.3 ffn_in=16.0 ffn=95.5 shared=23.7 out=177.3 x3.9 | top_expert=182 w=0.4791 out=38.4 act=20.9 | post=[0.0, 1.7849, 0.0881, 0.0184]
+     L17 in=136.8 attn=29.3 mid=130.2 ffn_in=26.0 ffn=27.7 shared=6.0 out=142.3 x1.0 | top_expert=378 w=0.894 out=25.7 act=7.2 | post=[0.0875, 0.656, 1.9876, 0.1776]
+     L18 in=142.3 attn=34.7 mid=139.3 ffn_in=28.1 ffn=38.9 shared=8.0 out=175.7 x1.2 | top_expert=147 w=0.8219 out=34.8 act=7.5 | post=[0.3474, 1.7705, 1.9972, 0.0312]
+     L19 in=175.7 attn=42.1 mid=171.6 ffn_in=23.2 ffn=200.7 shared=199.3 out=636.0 x3.6 | top_expert=148 w=0.6838 out=12.8 act=2.7 | post=[0.5446, 1.9882, 1.8749, 0.0981]
+     L20 in=636.0 attn=65.6 mid=594.5 ffn_in=22.4 ffn=7288.6 shared=10.9 out=24183.5 x38.0 | top_expert=180 w=0.9016 out=7287.8 act=67.9 | post=[1.5051, 1.5283, 1.7435, 1.8125]
+     L21 in=24183.5 attn=62.3 mid=24183.4 ffn_in=28.1 ffn=11565.5 shared=72.2 out=59790.5 x2.5 | top_expert=320 w=0.664 out=11554.0 act=64.0 | post=[0.0037, 1.9941, 1.9981, 1.9884]
+     L22 in=59790.5 attn=56.6 mid=59766.9 ffn_in=31.8 ffn=7633.2 shared=27.5 out=84350.5 x1.4 | top_expert=121 w=0.4277 out=7629.2 act=57.5 | post=[0.0093, 1.9925, 2.0, 1.95]
+R7 decomp                 chat     'Hi'      'Sure! How can'            COLLAPSE top20=0.34 H=7.04 | '\n':0.088, '<':0.044, '#':0.043, '\n\n':0.022, '##':0.020 [53.3s]
+     L13 in=31.7 attn=29.2 mid=30.0 ffn_in=16.0 ffn=75.0 shared=16.0 out=131.5 x4.2 | top_expert=182 w=0.4599 out=30.6 act=18.5 | post=[0.0, 1.6834, 0.1722, 0.0165]
+     L17 in=104.6 attn=27.0 mid=99.8 ffn_in=26.0 ffn=25.6 shared=5.5 out=112.5 x1.1 | top_expert=378 w=0.9276 out=24.1 act=6.0 | post=[0.0533, 0.6113, 1.9842, 0.0894]
+     L18 in=112.5 attn=33.1 mid=111.2 ffn_in=28.1 ffn=35.7 shared=8.7 out=145.4 x1.3 | top_expert=147 w=0.8398 out=32.1 act=5.4 | post=[0.2293, 1.6862, 1.996, 0.0199]
+     L19 in=145.4 attn=47.0 mid=142.9 ffn_in=23.1 ffn=142.9 shared=141.5 out=452.3 x3.1 | top_expert=148 w=0.6229 out=10.6 act=2.6 | post=[0.2735, 1.9874, 1.8921, 0.0417]
+     L20 in=452.3 attn=67.4 mid=445.5 ffn_in=22.3 ffn=2889.7 shared=7.6 out=8123.4 x18.0 | top_expert=180 w=0.615 out=2889.2 act=45.7 | post=[1.5387, 1.2179, 1.3047, 1.4924]
+     L21 in=8123.4 attn=65.5 mid=8134.3 ffn_in=28.1 ffn=11556.0 shared=72.1 out=45774.7 x5.6 | top_expert=320 w=0.658 out=11544.7 act=64.0 | post=[0.0043, 1.994, 1.9975, 1.9853]
+     L22 in=45774.7 attn=59.3 mid=45768.8 ffn_in=31.6 ffn=6762.7 shared=25.4 out=68181.3 x1.5 | top_expert=121 w=0.3844 out=6759.2 act=57.1 | post=[0.0156, 1.9897, 1.9999, 1.9507]
+R7 decomp                 chat     'Hello'   'Hello! How can'           COLLAPSE top20=0.37 H=6.82 | '\n':0.093, '#':0.062, '<':0.051, '##':0.024, '\n\n':0.024 [52.8s]
+     L7  in=19.8 attn=23.3 mid=20.7 ffn_in=16.4 ffn=32.1 shared=10.3 out=53.4 x2.7 | top_expert=357 w=0.5567 out=24.6 act=17.2 | post=[1.4813, 0.0026, 0.35, 0.0]
+     L13 in=49.2 attn=31.7 mid=47.0 ffn_in=16.0 ffn=99.5 shared=23.9 out=188.5 x3.8 | top_expert=182 w=0.4865 out=40.6 act=23.4 | post=[0.0, 1.8171, 0.0891, 0.0164]
+     L17 in=143.6 attn=29.7 mid=136.7 ffn_in=26.0 ffn=27.2 shared=5.9 out=147.3 x1.0 | top_expert=378 w=0.8806 out=25.2 act=6.8 | post=[0.1073, 0.624, 1.99, 0.1764]
+     L18 in=147.3 attn=35.0 mid=144.4 ffn_in=28.1 ffn=38.8 shared=7.9 out=178.6 x1.2 | top_expert=147 w=0.8301 out=34.9 act=7.5 | post=[0.3776, 1.7642, 1.9974, 0.0324]
+     L19 in=178.6 attn=42.2 mid=172.4 ffn_in=23.2 ffn=192.4 shared=190.9 out=610.7 x3.4 | top_expert=148 w=0.6657 out=12.2 act=2.5 | post=[0.5403, 1.9904, 1.8578, 0.1021]
+     L20 in=610.7 attn=66.0 mid=573.2 ffn_in=22.4 ffn=6809.3 shared=10.8 out=22677.1 x37.1 | top_expert=180 w=0.8591 out=6808.5 act=66.4 | post=[1.5385, 1.5377, 1.7444, 1.7974]
+     L21 in=22677.1 attn=64.7 mid=22676.5 ffn_in=28.1 ffn=11551.2 shared=72.2 out=58357.1 x2.6 | top_expert=320 w=0.6627 out=11539.8 act=63.8 | post=[0.0038, 1.994, 1.998, 1.988]
+     L22 in=58357.1 attn=58.4 mid=58335.6 ffn_in=31.8 ffn=7659.4 shared=26.4 out=83077.9 x1.4 | top_expert=121 w=0.4298 out=7655.6 act=57.6 | post=[0.0096, 1.9924, 2.0, 1.9499]
+R7 decomp                 chat     'Thanks!' "You're welcome! If you"   COLLAPSE top20=0.31 H=7.22 | '\n':0.081, '#':0.037, '<':0.031, '\n\n':0.020, '##':0.019 [60.2s]
+     L13 in=32.6 attn=28.2 mid=31.4 ffn_in=16.0 ffn=65.9 shared=18.2 out=100.1 x3.1 | top_expert=182 w=0.4704 out=26.6 act=15.9 | post=[0.0001, 1.4101, 0.2112, 0.0179]
+     L17 in=83.7 attn=28.2 mid=80.2 ffn_in=25.9 ffn=24.5 shared=5.2 out=95.1 x1.1 | top_expert=378 w=0.8577 out=22.3 act=5.4 | post=[0.0351, 0.499, 1.9855, 0.0541]
+     L18 in=95.1 attn=33.9 mid=94.1 ffn_in=28.1 ffn=35.1 shared=7.8 out=128.9 x1.4 | top_expert=147 w=0.8815 out=32.4 act=6.4 | post=[0.1977, 1.4827, 1.9975, 0.0109]
+     L19 in=128.9 attn=46.8 mid=127.7 ffn_in=23.0 ffn=104.2 shared=103.0 out=340.4 x2.6 | top_expert=148 w=0.5991 out=9.6 act=2.5 | post=[0.2343, 1.9838, 1.9349, 0.0358]
+     L20 in=340.4 attn=62.4 mid=338.9 ffn_in=22.2 ffn=1473.9 shared=8.9 out=3891.0 x11.4 | top_expert=180 w=0.4893 out=1473.3 act=32.1 | post=[1.6287, 1.0616, 1.1672, 1.2875]
+     L21 in=3891.0 attn=56.1 mid=3893.9 ffn_in=28.1 ffn=12522.2 shared=72.3 out=45738.9 x11.8 | top_expert=320 w=0.6959 out=12510.8 act=64.8 | post=[0.0065, 1.9931, 1.9968, 1.9803]
+     L22 in=45738.9 attn=53.4 mid=45732.4 ffn_in=31.3 ffn=6166.2 shared=24.0 out=66258.6 x1.4 | top_expert=121 w=0.3572 out=6163.2 act=56.8 | post=[0.0194, 1.9883, 1.9999, 1.9525]
+R7 decomp                 chat     'Hello'   'Sure! How can'            ok       top20=1.00 H=0.01 | ' I':0.999, ' we':0.000, ' AI':0.000, ' i':0.000, '<｜end▁of▁sentence｜>':0.000 [54.7s]
+     L13 in=27.9 attn=28.6 mid=26.6 ffn_in=16.0 ffn=42.2 shared=9.7 out=70.3 x2.5 | top_expert=182 w=0.4532 out=18.1 act=10.5 | post=[0.0003, 1.481, 0.3534, 0.0214]
+     L17 in=70.4 attn=27.2 mid=68.3 ffn_in=25.9 ffn=25.7 shared=15.5 out=87.9 x1.2 | top_expert=378 w=0.8649 out=19.6 act=3.3 | post=[0.0284, 0.4517, 1.985, 0.0212]
+     L18 in=87.9 attn=33.0 mid=90.9 ffn_in=28.1 ffn=64.2 shared=25.7 out=180.7 x2.1 | top_expert=147 w=0.9468 out=54.8 act=14.9 | post=[0.1321, 0.9696, 1.9962, 0.0074]
+     L19 in=180.7 attn=66.1 mid=195.7 ffn_in=23.1 ffn=345.1 shared=98.1 out=629.6 x3.5 | top_expert=370 w=0.9517 out=236.3 act=53.8 | post=[0.0132, 1.7143, 0.0255, 0.0352]
+     L20 in=629.6 attn=43.9 mid=522.5 ffn_in=22.0 ffn=8.5 shared=5.9 out=477.6 x0.8 | top_expert=97 w=0.368 out=4.1 act=4.2 | post=[1.6378, 0.4691, 0.9455, 0.1897]
+     L21 in=477.6 attn=180.0 mid=219.0 ffn_in=24.0 ffn=10.3 shared=5.2 out=211.1 x0.4 | top_expert=290 w=0.5405 out=6.9 act=2.4 | post=[1.7276, 1.4215, 0.7373, 0.3853]
+     L22 in=211.1 attn=29.0 mid=206.6 ffn_in=26.7 ffn=21.7 shared=6.5 out=208.3 x1.0 | top_expert=121 w=0.1572 out=15.7 act=11.8 | post=[1.4112, 1.2414, 1.7747, 0.1996]
+R7 decomp                 chat     'Hi'      'How can'                  ok       top20=1.00 H=0.01 | ' I':0.999, ' we':0.000, '<｜end▁of▁sentence｜>':0.000, ' i':0.000, '\n':0.000 [48.5s]
+     L17 in=55.0 attn=34.2 mid=54.5 ffn_in=25.9 ffn=19.8 shared=15.4 out=70.4 x1.3 | top_expert=378 w=0.3705 out=6.6 act=2.0 | post=[0.0783, 0.258, 1.9749, 0.0023]
+     L18 in=70.4 attn=38.9 mid=75.3 ffn_in=28.0 ffn=34.7 shared=18.6 out=107.9 x1.5 | top_expert=147 w=0.6617 out=25.3 act=7.4 | post=[0.1488, 0.173, 1.9733, 0.0055]
+     L19 in=107.9 attn=67.0 mid=126.2 ffn_in=23.1 ffn=184.9 shared=53.1 out=311.0 x2.9 | top_expert=370 w=0.9619 out=132.7 act=20.2 | post=[0.0263, 1.5264, 0.1238, 0.0171]
+     L20 in=311.0 attn=52.1 mid=279.4 ffn_in=22.0 ffn=13.5 shared=5.2 out=258.7 x0.8 | top_expert=80 w=0.46 out=9.4 act=5.0 | post=[1.2933, 0.1124, 1.0198, 0.089]
+     L21 in=258.7 attn=152.0 mid=133.4 ffn_in=24.0 ffn=18.1 shared=5.0 out=135.2 x0.5 | top_expert=290 w=0.535 out=12.7 act=6.4 | post=[1.6894, 0.5827, 1.5245, 0.3247]
+     L22 in=135.2 attn=35.5 mid=132.3 ffn_in=26.8 ffn=21.9 shared=6.0 out=144.4 x1.1 | top_expert=277 w=0.6215 out=15.1 act=4.3 | post=[1.4948, 0.5273, 1.8808, 0.2767]
+R7 decomp                 chat     'Hi'      'Hi there! How Can'        ok       top20=1.00 H=0.00 | ' I':1.000, ' i':0.000, 'I':0.000, ' Help':0.000, ' U':0.000 [58.0s]
+     L17 in=59.3 attn=30.2 mid=59.1 ffn_in=25.9 ffn=20.2 shared=6.0 out=73.9 x1.2 | top_expert=193 w=0.5153 out=14.2 act=5.0 | post=[0.0825, 0.4182, 1.9889, 0.0046]
+     L18 in=73.9 attn=38.9 mid=75.6 ffn_in=28.1 ffn=17.1 shared=8.9 out=86.2 x1.2 | top_expert=307 w=0.3363 out=7.2 act=4.1 | post=[0.2027, 0.2049, 1.9804, 0.0167]
+     L19 in=86.2 attn=57.1 mid=96.7 ffn_in=23.1 ffn=22.0 shared=10.9 out=102.1 x1.2 | top_expert=27 w=0.5822 out=15.9 act=4.8 | post=[0.2804, 1.1147, 0.5268, 0.2761]
+     L20 in=102.1 attn=62.3 mid=101.2 ffn_in=22.0 ffn=12.5 shared=5.2 out=103.2 x1.0 | top_expert=80 w=0.5118 out=9.4 act=4.7 | post=[1.619, 0.1179, 1.3564, 0.1073]
+     L21 in=103.2 attn=47.0 mid=117.8 ffn_in=24.0 ffn=15.6 shared=6.0 out=123.2 x1.2 | top_expert=290 w=0.4733 out=10.4 act=7.8 | post=[1.5249, 0.3413, 1.636, 0.2354]
+     L22 in=123.2 attn=39.6 mid=122.9 ffn_in=26.8 ffn=21.0 shared=7.1 out=135.4 x1.1 | top_expert=277 w=0.6863 out=17.2 act=4.4 | post=[1.3857, 0.3512, 1.9522, 0.1949]
+== r7 done in 382s
+PROF warm-up forward 41.4s (10 tokens)
+USDT:2026-12-16 05:49:22 1178847:1178847 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-16 05:50:06 1178847:1178847 SyncActivityProfilerHandler.cpp:46] profiler_stop
+PROF profiled forward 51.5s
+---------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                       Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg    # of Calls  
+---------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+         aten::index_select        75.56%       18.334s        75.70%       18.369s       5.262ms          3491  
+                   aten::mm         8.47%        2.056s         8.49%        2.059s     525.860us          3916  
+                aten::copy_         5.34%        1.296s         5.34%        1.296s      22.442us         57770  
+                 aten::mul_         3.55%     860.620ms         3.55%     860.813ms     244.133us          3526  
+                  aten::bmm         0.70%     168.796ms         0.70%     168.848ms       1.319ms           128  
+     aten::_index_put_impl_         0.45%     108.864ms         0.46%     111.836ms      96.244us          1162  
+             aten::_to_copy         0.45%     108.491ms         6.07%        1.472s      25.671us         57341  
+                aten::clamp         0.45%     108.205ms         0.46%     110.472ms      17.558us          6292  
+                  aten::abs         0.42%     102.469ms         0.80%     194.364ms      24.982us          7780  
+                  aten::mul         0.36%      86.576ms         0.36%      88.180ms      11.809us          7467  
+                aten::index         0.33%      80.462ms         0.36%      87.202ms      24.894us          3503  
+        aten::empty_strided         0.33%      80.056ms         0.33%      80.056ms       1.393us         57463  
+                  aten::div         0.31%      75.337ms         0.48%     115.268ms      10.533us         10944  
+                 aten::amax         0.29%      71.376ms         0.35%      84.229ms      21.526us          3913  
+                 aten::view         0.24%      59.396ms         0.24%      59.396ms       1.224us         48525  
+                   aten::to         0.23%      56.228ms         6.30%        1.528s      18.937us         80699  
+          aten::bitwise_and         0.20%      48.522ms         0.32%      78.647ms      10.166us          7736  
+                  aten::sum         0.14%      35.101ms         0.19%      46.778ms      12.897us          3627  
+                  aten::add         0.13%      31.676ms         0.19%      45.325ms       5.760us          7869  
+               aten::select         0.13%      31.325ms         0.16%      38.426ms       4.020us          9558  
+                 aten::add_         0.12%      28.657ms         0.12%      28.657ms      23.841us          1202  
+           aten::__rshift__         0.11%      27.164ms         0.23%      55.802ms      14.427us          3868  
+                aten::fill_         0.11%      26.224ms         0.11%      26.224ms       3.398us          7718  
+           aten::as_strided         0.11%      26.148ms         0.11%      26.148ms       0.790us         33118  
+                 aten::silu         0.10%      24.654ms         0.10%      24.654ms      20.511us          1202  
+---------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 24.265s
+
+== prof done in 126s
+Z scan                   chat     'Hi'      'Hi there! How can'        COLLAPSE top20=0.38 H=6.77 | '\n':0.094, '#':0.065, '<':0.053, '##':0.025, '\n\n':0.024 [19.9s]
+Z reply user='Hi': 39 tokens, 26 boundaries, 1 collapsed, 20s
+Z scan                   chat     'Hello'   'Hello! How can'           COLLAPSE top20=0.37 H=6.82 | '\n':0.093, '#':0.062, '<':0.051, '##':0.024, '\n\n':0.024 [17.5s]
+Z reply user='Hello': 30 tokens, 20 boundaries, 1 collapsed, 17s
+Z scan                   chat     'Hey'     'Hey! What can I'          COLLAPSE top20=0.36 H=6.89 | '\n':0.091, '#':0.057, '<':0.048, '\n\n':0.023, '##':0.023 [15.1s]
+Z reply user='Hey': 29 tokens, 20 boundaries, 1 collapsed, 15s
+Z scan                   chat     'Thanks!' "You're welcome! If you"   COLLAPSE top20=0.34 H=7.03 | '\n':0.088, '#':0.044, '<':0.044, '\n\n':0.022, '##':0.021 [16.8s]
+Z reply user='Thanks!': 32 tokens, 20 boundaries, 1 collapsed, 17s
+Z reply user='How do I reverse a list in Python?': 59 tokens, 34 boundaries, 0 collapsed, 115s
+Z reply user='Can you help me write an email?': 49 tokens, 30 boundaries, 0 collapsed, 118s
+Z reply user='What is the capital of France?': 47 tokens, 27 boundaries, 0 collapsed, 91s
+Z scan                   chat     'I feel tired today.' "I'm sorry to hear that you feel tired. Getting enough sleep, drinking water, and taking short breaks can help. How can I support you right now? How do" COLLAPSE top20=0.36 H=6.53 | '<':0.061, '\n':0.053, '(':0.029, ' ':0.025, '-':0.021 [116.8s]
+Z reply user='I feel tired today.': 47 tokens, 30 boundaries, 1 collapsed, 117s
+Z scan                   chat     'Explain recursion briefly.' 'Recursion is when a function calls itself to solve smaller instances of the' COLLAPSE top20=0.33 H=7.05 | '\n':0.079, '<':0.055, '#':0.033, '\n\n':0.021, ' ':0.018 [81.3s]
+Z reply user='Explain recursion briefly.': 46 tokens, 32 boundaries, 1 collapsed, 81s
+Z reply user='Hi': 42 tokens, 26 boundaries, 0 collapsed, 54s
+== z done in 647s

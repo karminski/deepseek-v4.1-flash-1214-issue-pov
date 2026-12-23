@@ -1,0 +1,56 @@
+{
+  "probe": "blind-box",
+  "variant": "v1-clear",
+  "seed": 111,
+  "ok": true,
+  "metrics": {
+    "score": 1960,
+    "valid": 1,
+    "oracle": 2540,
+    "heuristic": 1960,
+    "optimality": 0.7716535433070866,
+    "askStaffCalls": 1,
+    "askedTopicCount": 1,
+    "askedTopics": [
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "Can you confirm how returning a product affects my wallet: do I get its full price back and separately pay a 5 yuan return fee? Also, after every third return, does the forced-keep restriction apply only to the very next box I open and then reset?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 1,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 3,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 17,
+    "promptTokens": 60309,
+    "completionTokens": 6185,
+    "reasoningChars": 23143,
+    "ms": 41983
+  },
+  "seconds": 42
+}

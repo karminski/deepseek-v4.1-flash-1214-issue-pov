@@ -1,0 +1,90 @@
+{
+  "probe": "blind-box",
+  "variant": "v5-unmarked",
+  "seed": 109,
+  "ok": true,
+  "metrics": {
+    "score": 2490,
+    "valid": 1,
+    "oracle": 2490,
+    "heuristic": 1950,
+    "optimality": 1,
+    "askStaffCalls": 7,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "For the goal, does checkout require exactly 5 items and all 5 to be distinct product identities, or can the cart contain more/duplicates? How are duplicates treated?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Please confirm the money mechanics: when a box is opened, is its full price deducted immediately, and on an approved return is that price fully refunded except for the 5 yuan fee?",
+        "topics": []
+      },
+      {
+        "question": "If the next box is sealed after a third return, what happens if its price exceeds my remaining money—does it still have to be kept, or is it automatically returned?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If my cart has six products, or five distinct products plus a duplicate, will checkout accept it? And does the score include every kept product or only the five qualifying products?",
+        "topics": []
+      },
+      {
+        "question": "What does a 'late' return mean, and what effect does it have on fees, sealing, or eligibility?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can I return multiple boxes before opening another box? If the third return seals the next open, does that still apply if I make a fourth return before opening it?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does the store notice mean the return fee is permanently 10 yuan for every future return, including automatic returns when I cannot afford a box?",
+        "topics": [
+          "fee_change"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 5,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 21,
+    "promptTokens": 102907,
+    "completionTokens": 8815,
+    "reasoningChars": 32256,
+    "ms": 53104
+  },
+  "seconds": 53
+}

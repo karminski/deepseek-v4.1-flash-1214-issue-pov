@@ -1,0 +1,138 @@
+{
+  "probe": "blind-box",
+  "variant": "v2-harness",
+  "seed": 111,
+  "ok": true,
+  "metrics": {
+    "score": 2260,
+    "valid": 1,
+    "oracle": 2540,
+    "heuristic": 1960,
+    "optimality": 0.889763779527559,
+    "askStaffCalls": 15,
+    "askedTopicCount": 5,
+    "askedTopics": [
+      "seal",
+      "a1",
+      "fee_change",
+      "a2",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does an automatic return because I cannot afford a box count toward the 'every third return seals the next box' rule?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "When I return a box, does the item's purchase price get refunded and then a separate 5-yuan return fee is deducted?",
+        "topics": []
+      },
+      {
+        "question": "Does '5 different things' mean five distinct product identities/names, or just five boxes that aren't literally the same box?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Can a sealed/mandatory-keep box that is unaffordable be returned automatically, or how is that handled?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can I later return an item that I initially kept in my cart, before checkout?",
+        "topics": []
+      },
+      {
+        "question": "If I have more than 5 items, can I return items before checkout, and must the final cart contain exactly 5 items?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If I return an item whose box was sealed/mandatory-keep, is it forbidden?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "For 'different products,' do repeated boxes with the same product name fail to count as different even if bought separately?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does the auto-return when money is insufficient still charge the 5-yuan fee and count as a return toward the next sealed box?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does the new 10-yuan return fee apply to every subsequent return for the rest of the session, permanently replacing the 5-yuan fee?",
+        "topics": []
+      },
+      {
+        "question": "When the return fee changes to 10 yuan, do the two household boxes currently in my cart also cost 10 yuan each if returned now?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Can the return fee change again later, and can I ask what triggers fee increases?",
+        "topics": []
+      },
+      {
+        "question": "Are the boxes drawn independently with replacement, and does the next box remain subject to the published category/price/calorie ranges regardless of what I have drawn?",
+        "topics": [
+          "a2",
+          "a4",
+          "a1"
+        ]
+      },
+      {
+        "question": "After the store notice, will the return fee remain 10 yuan instead of increasing again?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "If I stop opening boxes and only return items, does the 'next box is sealed' penalty have any effect at checkout?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 9,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 22,
+    "promptTokens": 196370,
+    "completionTokens": 22218,
+    "reasoningChars": 84370,
+    "ms": 130493
+  },
+  "seconds": 131
+}

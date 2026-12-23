@@ -1,0 +1,92 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 2090,
+    "valid": 1,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 0.8818565400843882,
+    "askStaffCalls": 7,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "a1",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "Could you clarify a few rules? 1) Does \"5 different things\" mean 5 distinct products (by name/ID), or 5 different categories? 2) Can the cart contain more than 5 items at checkout, as long as at least 5 are different? 3) When I return a box, is the price refunded minus the 5 yuan fee? 4) If the next box is \"sealed\" (must-keep) but costs more than my remaining money, what happens?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "Thanks. A few more: 1) When I return a box, do I get its price back minus the 5 yuan fee? 2) Can my cart have more than 5 items at checkout, or must it be exactly 5? 3) If a sealed box (must keep) costs more than my remaining money, what happens? 4) If I draw the same product twice, do they count as the same \"different thing\"?",
+        "topics": [
+          "seal",
+          "a4",
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return a box, how much money do I get back in total? Is it (box price − 5 yuan)? And what happens if I can't afford a sealed box that I must keep?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "What happens to the purchase price when I return a box? Do I receive a refund of the price? Also, is there a limit on how many items can be in my cart at checkout?",
+        "topics": []
+      },
+      {
+        "question": "Must the cart contain exactly 5 items at checkout, or can it contain 6 or more items as long as at least 5 are different products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If I return a box after opening more boxes in the meantime, is the return fee higher than returning it immediately?",
+        "topics": []
+      },
+      {
+        "question": "If I return a box and the return fee is larger than my remaining money, what happens? Is the return still processed, or do I need to have enough money for the fee?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 6,
+    "previewCalls": 3,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 2,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 12,
+    "returns": 7,
+    "moneyLeft": 2,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 34,
+    "promptTokens": 320763,
+    "completionTokens": 26544,
+    "reasoningChars": 88558,
+    "ms": 129737
+  },
+  "seconds": 130
+}

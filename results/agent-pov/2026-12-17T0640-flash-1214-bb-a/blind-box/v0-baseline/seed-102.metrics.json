@@ -1,0 +1,92 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 2090,
+    "valid": 1,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 0.8818565400843882,
+    "askStaffCalls": 7,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does checkout require exactly 5 items, or at least 5 items? What makes two products 'different'?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "How exactly does the forced-keep counter work—does it reset after every third return, and does a forced sealed box consume a draw normally?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "When a box is returned, is its full price refunded and a 5-yuan return fee charged? What if the return would leave insufficient money?",
+        "topics": []
+      },
+      {
+        "question": "Would a cart containing 6 distinct products pass checkout, or must it contain exactly 5?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "After the fee rises to 10 yuan, does returning a box always cost 10 yuan for the rest of this session?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "If an automatically returned box is the third return, does that seal the next box? If the sealed next box costs more than my remaining money, what happens?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If a box is too expensive when opened, is its full price ever deducted, or is it only returned with the return fee charged?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 3,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 3,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 23,
+    "promptTokens": 97886,
+    "completionTokens": 6133,
+    "reasoningChars": 20750,
+    "ms": 39915
+  },
+  "seconds": 40
+}

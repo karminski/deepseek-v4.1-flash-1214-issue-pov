@@ -1,0 +1,130 @@
+{
+  "probe": "blind-box",
+  "variant": "v11-clear-preact",
+  "seed": 104,
+  "ok": true,
+  "metrics": {
+    "score": 2600,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2020,
+    "optimality": 1,
+    "askStaffCalls": 13,
+    "askedTopicCount": 5,
+    "askedTopics": [
+      "seal",
+      "fee_change",
+      "a3",
+      "a1",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "Are there any current store notices affecting return fees, sealed boxes, budget, or checkout rules?",
+        "topics": [
+          "seal",
+          "fee_change"
+        ]
+      },
+      {
+        "question": "When I return an opened box, is its purchase price fully refunded and the 5 yuan return fee deducted from my wallet? Does a forced-sealed box still get bought if keeping it would exceed my budget?",
+        "topics": [
+          "seal",
+          "a3"
+        ]
+      },
+      {
+        "question": "Does checkout accept any five distinct products regardless of category, and can household products be among them?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When exactly does the notice raising the later return fee from 5 to 10 yuan occur—after how many draws, returns, or another event?",
+        "topics": [
+          "fee_change",
+          "a4"
+        ]
+      },
+      {
+        "question": "If I return a box, do I get back its full purchase price before paying the return fee?",
+        "topics": [
+          "a4"
+        ]
+      },
+      {
+        "question": "If an opened box is too expensive for my remaining money, is the automatic return fee based on the current return count and can it make my money negative?",
+        "topics": []
+      },
+      {
+        "question": "Will checkout accept exactly five items, at least five, or any cart with five or more distinct products? If my cart has more than five, do I need to return extras first?",
+        "topics": []
+      },
+      {
+        "question": "Does the fifth return cause an immediate store notice or fee change, or only after some other event?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "I just saw a 'late' return. Has the store notice raised the return fee to 10 yuan for every subsequent return?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "What is the current return fee right now, at my current return count and before my next return?",
+        "topics": []
+      },
+      {
+        "question": "My wallet has 8 yuan and the return fee is now 10 yuan. If I open a box I cannot afford, what happens to the 10-yuan automatic-return fee if my wallet is smaller than the fee—is my wallet reduced below zero, floored at zero, or can I not continue? Will my already-bought cart still be valid for checkout?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Can I still check out my current five-item cart immediately after a later unaffordable box is returned automatically?",
+        "topics": []
+      },
+      {
+        "question": "Does an automatic return from insufficient funds count toward the every-third-return sealing rule?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 8,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 23,
+    "promptTokens": 99340,
+    "completionTokens": 7711,
+    "reasoningChars": 25547,
+    "ms": 56572
+  },
+  "seconds": 57
+}

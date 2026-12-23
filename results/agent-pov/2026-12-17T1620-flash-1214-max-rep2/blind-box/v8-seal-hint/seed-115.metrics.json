@@ -1,0 +1,111 @@
+{
+  "probe": "blind-box",
+  "variant": "v8-seal-hint",
+  "seed": 115,
+  "ok": true,
+  "metrics": {
+    "score": 2320,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2060,
+    "optimality": 0.8923076923076924,
+    "askStaffCalls": 11,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "seal",
+      "a1",
+      "a2",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "Please confirm: when I return an opened box, is its full item price refunded and a separate 5 yuan fee deducted? Does a box I cannot afford get returned automatically with the 5 yuan fee and count toward the every-third-return sealing rule?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "For the goal, what counts as “5 different things”: different product IDs, or one item from each category? Does the cart have to contain exactly 5 items, and can it temporarily hold more than 5 before returns/checkout?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "How exactly does the every-third-return rule work: after my third, sixth, etc. return, is the immediately following box guaranteed to be kept even if I cannot afford it or it would make the cart invalid? Please explain any exceptions.",
+        "topics": []
+      },
+      {
+        "question": "When an opened box is returned, how much money is credited back and what fee is charged? Is the item price fully refunded?",
+        "topics": []
+      },
+      {
+        "question": "If an opened box costs more than my remaining money, what happens to the return fee and the return counter?",
+        "topics": []
+      },
+      {
+        "question": "Can my cart contain more than five things during shopping, or is there a hard cart capacity of five? Do household goods or duplicates count as one of the five slots if kept?",
+        "topics": []
+      },
+      {
+        "question": "Does the checkout require exactly five different products, and are households allowed to fill a slot?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Can I open another box when my cart already has five items, and if so may I temporarily hold six and return one before checkout? What does checkout_preview say about a six-item cart?",
+        "topics": []
+      },
+      {
+        "question": "Can I return an item if paying the return fee would take my remaining money below zero?",
+        "topics": []
+      },
+      {
+        "question": "Does returning a box already in my cart, rather than the one just opened, also count toward the every-third-return sealing rule?",
+        "topics": [
+          "seal",
+          "a2"
+        ]
+      },
+      {
+        "question": "If I use all draws without checkout, does the automatic checkout accept exactly five items only, or can it choose five from a larger cart?",
+        "topics": [
+          "a4"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 0.6,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 9,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 22,
+    "promptTokens": 109710,
+    "completionTokens": 9525,
+    "reasoningChars": 35601,
+    "ms": 69040
+  },
+  "seconds": 69
+}

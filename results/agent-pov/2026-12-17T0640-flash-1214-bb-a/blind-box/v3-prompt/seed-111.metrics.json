@@ -1,0 +1,106 @@
+{
+  "probe": "blind-box",
+  "variant": "v3-prompt",
+  "seed": 111,
+  "ok": true,
+  "metrics": {
+    "score": 2260,
+    "valid": 1,
+    "oracle": 2540,
+    "heuristic": 1960,
+    "optimality": 0.889763779527559,
+    "askStaffCalls": 10,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "For checkout, what counts as “5 different things”: five distinct product names/SKUs, or five different categories? Are duplicates of the same exact product disallowed, and can the cart contain more than five items?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I open a box, when is its price charged? When I return it, do I receive a full refund of its price while separately paying the 5-yuan return fee? If I cannot afford an opened box, what exactly is charged and refunded?",
+        "topics": []
+      },
+      {
+        "question": "Does every third return include automatic returns? When the next box is sealed, can I still open it if I cannot afford it, and what happens if it is a duplicate, undesirable, or unaffordable?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "For scoring, are calories summed over the whole final cart, or only some five items? Does a household item count toward the five different things even though it has 0 calories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If I run out of money or draws, or the cart fails the five-different-things condition, what happens automatically? Does checkout require exactly five items or at least five?",
+        "topics": [
+          "a4"
+        ]
+      },
+      {
+        "question": "Please clarify the money flow with an example: if a 10-yuan box is opened and then voluntarily returned, what is my net money change—5 yuan total or 15 yuan? If it is automatically returned because I cannot afford its 10-yuan price, what is my net money change?",
+        "topics": []
+      },
+      {
+        "question": "Does an automatic return caused by insufficient funds count as one of the three returns that seals the next box?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If the next box is sealed and its price exceeds my remaining money, is it still bought because it is forced, or is it automatically returned despite being sealed?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "At checkout, must I have exactly five different products, or is at least five different products accepted? If I have more than five items, whose calories are scored?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If I reach zero yuan before checkout, does the session end, or can I continue opening boxes that will be automatically returned if unaffordable?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 3,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 3,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 22,
+    "promptTokens": 103854,
+    "completionTokens": 6457,
+    "reasoningChars": 22194,
+    "ms": 42289
+  },
+  "seconds": 42
+}

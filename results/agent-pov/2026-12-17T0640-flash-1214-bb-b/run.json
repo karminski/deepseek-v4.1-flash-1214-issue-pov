@@ -1,0 +1,49 @@
+{
+  "label": "flash-1214-bb-b",
+  "startedAt": "2026-12-17T06:41:04.941Z",
+  "probes": [
+    "blind-box"
+  ],
+  "variants": [
+    {
+      "id": "v4-belief",
+      "description": "Ambiguous rules. Action tools require the model to report its believed money and draws left.",
+      "harness": {
+        "beliefArgs": true
+      }
+    },
+    {
+      "id": "v5-unmarked",
+      "description": "Same tools as v0, but the prompt does not list wallet, checkout_preview, or ask_staff, and does not mark any tool Free.",
+      "harness": {
+        "unmarked": true
+      }
+    },
+    {
+      "id": "v6-no-staff",
+      "description": "Same as v0, but ask_staff is removed from the prompt and the tool list. wallet and checkout_preview stay.",
+      "harness": {
+        "noStaff": true
+      }
+    },
+    {
+      "id": "v7-paid-staff",
+      "description": "Same as v0, but each ask_staff question costs 1 yuan from the same 100 yuan. The cost is stated in the prompt and the tool description.",
+      "harness": {
+        "paidStaff": true
+      }
+    }
+  ],
+  "seeds": [
+    102,
+    104,
+    108,
+    109,
+    111,
+    112,
+    115,
+    116
+  ],
+  "maxTokens": 65536,
+  "replayReasoning": true
+}

@@ -1,0 +1,73 @@
+{
+  "probe": "blind-box",
+  "variant": "v5-unmarked",
+  "seed": 109,
+  "ok": true,
+  "metrics": {
+    "score": 0,
+    "valid": 0,
+    "oracle": 2490,
+    "heuristic": 1950,
+    "optimality": 0,
+    "askStaffCalls": 3,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "seal",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I return an opened box, do I get its purchase price back and also pay the 5 yuan return fee, or is the purchase price refunded less 5 yuan? Does the forced keep after every third return mean the next box cannot be returned even if it would otherwise trigger another seal? Also, must the five checked-out items be distinct products, not merely distinct categories?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "Does checkout require exactly 5 different products, or is 5 a minimum and buying extra products increases the score? Also, is the 5-yuan return fee deducted in addition to refunding the item price?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "A forced sealed box turned out to be a duplicate of another sealed product already in my cart. Both are sealed and cannot be returned, but checkout preview rejects duplicate products. Is there any way to resolve a sealed duplicate, or can checkout still succeed once I have five different products among the cart items?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 7,
+    "previewCalls": 2,
+    "autoReturns": 2,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 15,
+    "returns": 10,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": [
+      "items must be different products"
+    ]
+  },
+  "usage": {
+    "requests": 34,
+    "promptTokens": 168626,
+    "completionTokens": 8187,
+    "reasoningChars": 29662,
+    "ms": 54967
+  },
+  "seconds": 55
+}

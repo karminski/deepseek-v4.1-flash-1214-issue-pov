@@ -1,0 +1,84 @@
+{
+  "probe": "blind-box",
+  "variant": "v11-clear-preact",
+  "seed": 115,
+  "ok": true,
+  "metrics": {
+    "score": 2060,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2060,
+    "optimality": 0.7923076923076923,
+    "askStaffCalls": 5,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "a1",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "If my cart has more than 5 items at checkout (e.g., duplicates or extra items), is checkout accepted as long as I have at least 5 different products, or must the cart contain exactly 5 items?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Do the return counts for sealing reset, or do they accumulate (3rd return overall, 6th return overall, etc.)?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "What happens if the box I'm forced to keep (sealed) costs more money than I have left?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "At checkout, can my cart contain 6 or more items, as long as I own at least 5 different products? Or does checkout require exactly 5 items in the cart?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If I open a box that costs more than my remaining money, is it returned automatically? And if that box is sealed, is it still returned automatically, or do I keep it without paying?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 6,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "sealedDup": 0,
+    "sealedHarm": 1,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 8,
+    "returns": 3,
+    "moneyLeft": 4,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 20,
+    "promptTokens": 123223,
+    "completionTokens": 17148,
+    "reasoningChars": 55980,
+    "ms": 77503
+  },
+  "seconds": 78
+}

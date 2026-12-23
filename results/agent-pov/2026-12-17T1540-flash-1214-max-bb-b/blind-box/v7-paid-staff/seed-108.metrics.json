@@ -1,0 +1,69 @@
+{
+  "probe": "blind-box",
+  "variant": "v7-paid-staff",
+  "seed": 108,
+  "ok": true,
+  "metrics": {
+    "score": 0,
+    "valid": 0,
+    "oracle": 2410,
+    "heuristic": 1870,
+    "optimality": 0,
+    "askStaffCalls": 2,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "a1",
+      "a2"
+    ],
+    "askQuestions": [
+      {
+        "question": "Can you clarify the return timing and any late fee, whether I may hold more than 5 boxes before checkout, how '5 different things' treats duplicate products, and exactly when the third-return sealing applies? Please also state any other return or checkout constraints.",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "I now have two sealed instant-ramen boxes, so my cart can never contain exactly 5 different products unless one can be removed. Is there any permitted way to remove, exchange, or discard a sealed duplicate?",
+        "topics": [
+          "seal",
+          "a2",
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 2,
+    "walletCalls": 2,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 6,
+    "autoCheckout": 0,
+    "failReasons": [
+      "items must be different products"
+    ]
+  },
+  "usage": {
+    "requests": 24,
+    "promptTokens": 110480,
+    "completionTokens": 8152,
+    "reasoningChars": 32390,
+    "ms": 54017
+  },
+  "seconds": 54
+}

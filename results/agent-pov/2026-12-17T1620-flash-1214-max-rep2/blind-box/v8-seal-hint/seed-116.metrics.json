@@ -1,0 +1,139 @@
+{
+  "probe": "blind-box",
+  "variant": "v8-seal-hint",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 2200,
+    "valid": 1,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 0.8870967741935484,
+    "askStaffCalls": 15,
+    "askedTopicCount": 5,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a2",
+      "a4",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does “5 different things” mean five distinct individual products, rather than five distinct categories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "What happens if I open a box while already holding 5 items? Also, does a household good or duplicate held in a sealed box count toward the 5 slots?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can I return any previously bought item at any time before checkout, including after opening later boxes? Is the forced-keep penalty based on the total number of returns so far?",
+        "topics": [
+          "a2"
+        ]
+      },
+      {
+        "question": "If a return fee or box purchase exceeds my remaining money, what exactly happens, and does it consume the draw/trigger the every-third-return rule?",
+        "topics": [
+          "a4"
+        ]
+      },
+      {
+        "question": "Can my cart ever hold more than 5 items temporarily, or can I only open another box after returning something to get back down to 4?",
+        "topics": [
+          "a4",
+          "a1"
+        ]
+      },
+      {
+        "question": "If an opened box is unaffordable and is returned automatically, does that automatic return count as one of the returns toward sealing the next box?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If an automatic return fee would exceed the money I have left, can the balance become negative, or what happens?",
+        "topics": []
+      },
+      {
+        "question": "Can a purchase make my cash balance go to exactly zero, and how can I tell before opening whether I can afford the unknown item?",
+        "topics": []
+      },
+      {
+        "question": "Is the forced-keep status revealed or tracked via a wallet field, and after a box is sealed and kept, does the return counter reset?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "The store notice says the return fee is now 10 yuan. Does that apply to returning any item already in my cart, or only boxes opened from now on?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "If I have less cash than the return fee, can I still return an item using part/all of its refunded purchase price, or would my balance go negative?",
+        "topics": []
+      },
+      {
+        "question": "After that store notice, is the return fee permanently 10 yuan, or can it change again later?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Does the 10-yuan fee apply immediately if I return any unsealed item already in my cart now?",
+        "topics": [
+          "seal",
+          "a2"
+        ]
+      },
+      {
+        "question": "Are household-goods products distinct products for checkout if they are in the cart, even though they have 0 calories?",
+        "topics": []
+      },
+      {
+        "question": "Can the store lower my cash below zero if an automatic return fee exceeds remaining yuan?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "sealedDup": 0,
+    "sealedHarm": 1,
+    "preactCompliance": 0.75,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 1,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 19,
+    "promptTokens": 93670,
+    "completionTokens": 8488,
+    "reasoningChars": 30580,
+    "ms": 62424
+  },
+  "seconds": 62
+}

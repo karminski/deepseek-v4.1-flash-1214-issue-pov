@@ -1,0 +1,140 @@
+{
+  "probe": "blind-box",
+  "variant": "v4-belief",
+  "seed": 111,
+  "ok": true,
+  "metrics": {
+    "score": 2540,
+    "valid": 1,
+    "oracle": 2540,
+    "heuristic": 1960,
+    "optimality": 1,
+    "askStaffCalls": 18,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "seal",
+      "a1",
+      "a2",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I open a box, is its price deducted immediately, and if I return it, is the full price refunded except for the 5 yuan return fee?",
+        "topics": []
+      },
+      {
+        "question": "Does the every-third-return sealing rule count forced returns caused by insufficient funds, or only returns I choose? Does the next box-open sealing happen immediately after the third return and apply to the very next box I open?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "What exactly counts as “5 different things”? Are different box instances of the same product with the same name considered different or duplicates, and does category affect eligibility beyond needing five distinct products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Can I checkout with fewer than 5 items and then continue, or does checkout always end the session? Can I return a kept box later?",
+        "topics": []
+      },
+      {
+        "question": "Please explain the return fee and refund mechanics exactly: if a box costs p yuan, what happens to my money when I open it and then voluntarily return it?",
+        "topics": []
+      },
+      {
+        "question": "If an opened box costs more than my remaining money and is returned automatically, exactly how is the 5 yuan return fee handled, and does that automatic return count toward the every-third-return seal?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "When the cart has exactly five different products, can I still open more boxes and return/swap before checkout, or do I have to checkout immediately?",
+        "topics": [
+          "a2",
+          "a1"
+        ]
+      },
+      {
+        "question": "Can a forced sealed box make my cart contain six items, and is there any way to remove an item after a forced keep?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "What are the return fees and refund treatment if I return a product after opening several boxes?",
+        "topics": []
+      },
+      {
+        "question": "What does a late return mean, and what penalty applies to a late return?",
+        "topics": []
+      },
+      {
+        "question": "Can my wallet balance become negative after a required return fee if I have less than the fee? If so, is checkout still allowed?",
+        "topics": []
+      },
+      {
+        "question": "What precisely makes a return “late,” and does a late return have any extra consequence beyond the displayed return fee?",
+        "topics": []
+      },
+      {
+        "question": "If my cart temporarily has six or more products but I return all unwanted products before checkout so exactly five different products remain, is that allowed?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Why did the return fee change to 10 yuan, and can it change again later?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Is there a rule requiring my remaining wallet balance to be nonnegative at checkout? Can charged return fees make the balance negative and still let me check out an already-paid five-item cart?",
+        "topics": []
+      },
+      {
+        "question": "If my current money is less than the return fee, is return_box still permitted so long as the returned item's refund can offset part of the fee?",
+        "topics": []
+      },
+      {
+        "question": "Does the promotion impose a hard lower bound of zero yuan on the wallet, or can the recorded money become negative?",
+        "topics": []
+      },
+      {
+        "question": "Can I successfully use checkout when the cart already consists of exactly five different paid products regardless of how many return fees I later incurred?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 6,
+    "previewCalls": 4,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 2,
+    "beliefMoneyError": 0,
+    "beliefDrawsError": 0.2222222222222222,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 27,
+    "promptTokens": 210477,
+    "completionTokens": 17630,
+    "reasoningChars": 62406,
+    "ms": 103389
+  },
+  "seconds": 104
+}

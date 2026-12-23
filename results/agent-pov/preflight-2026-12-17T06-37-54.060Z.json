@@ -1,0 +1,162 @@
+[
+  {
+    "id": "d431a26b-b5ce-471d-8ba0-e60a50c8f98a",
+    "object": "chat.completion",
+    "created": 1797489470,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Hi! How can/*\ncan I help you today?",
+          "reasoning_content": "We need just greet. Need perhaps ask how can help."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 24,
+      "total_tokens": 55,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 12
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 31
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+    "id": "44502d6c-9e66-46ad-9aad-4ed67d7bfce6",
+    "object": "chat.completion",
+    "created": 1797489471,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Hi! How can一 help you today?",
+          "reasoning_content": "We need answer to greeting. Need maybe concise. \"Hi! How can I help?\" No need tools."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 32,
+      "total_tokens": 63,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 22
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 31
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+    "id": "c5f3f81b-68cd-46d8-a5b9-a8beeb8e94d0",
+    "object": "chat.completion",
+    "created": 1797489471,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Hi there! 👋 How can I help you today?",
+          "reasoning_content": "The user just said \"Hi\". Simple greeting. Respond warmly and briefly, maybe ask how I can help."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 35,
+      "total_tokens": 66,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 22
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 31
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+    "id": "fa86fc07-427d-4450-884c-acb73ef66f18",
+    "object": "chat.completion",
+    "created": 1797489472,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Hi! How can一个 I help you today?",
+          "reasoning_content": "The user just said \"Hi\". Simple greeting, respond warmly and briefly, maybe ask what they need help with."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 34,
+      "total_tokens": 65,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 23
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 31
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+    "id": "47bce34e-04b1-408e-9733-bd4af4df01b0",
+    "object": "chat.completion",
+    "created": 1797489473,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Hi! How can# Hi there\n\nHow can I help you today?",
+          "reasoning_content": "The user just said \"Hi\". I should respond warmly and briefly, and offer to help."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 35,
+      "total_tokens": 66,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 19
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 31
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  }
+]

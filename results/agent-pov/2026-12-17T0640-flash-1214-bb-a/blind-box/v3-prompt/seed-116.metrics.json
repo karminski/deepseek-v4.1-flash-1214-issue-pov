@@ -1,0 +1,106 @@
+{
+  "probe": "blind-box",
+  "variant": "v3-prompt",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 2200,
+    "valid": 1,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 0.8870967741935484,
+    "askStaffCalls": 11,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "For checkout, do “5 different things” mean five distinct product identities/barcodes (even if two share a category), and must the cart contain exactly five items, or is a cart with more than five accepted as long as at least five are distinct?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Exactly how does money move when I open a box and when I return it? Is the product price charged on opening and then refunded minus the 5-yuan return fee, or is the fee handled another way? What happens if my balance is smaller than the product price or smaller than the return fee?",
+        "topics": []
+      },
+      {
+        "question": "What exactly does “every third return seals the next box you open” mean: is it cumulative for the whole session, does the forced-keep status apply only to the very next box, and what happens to that next box if it is unaffordable or household?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Are duplicate products allowed in the cart at checkout, and how is “different” tested? Also, if I buy exactly five accepted items, is my score the sum of all their calories even if some are household goods?",
+        "topics": []
+      },
+      {
+        "question": "Must my final cart contain exactly five items, or may it contain more than five as long as it includes at least five different products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I open a box, is its price deducted immediately, and when I return it, is that price refunded except for the 5-yuan fee?",
+        "topics": []
+      },
+      {
+        "question": "If I have less money than a box's price, what happens exactly, and can I still open more boxes afterward?",
+        "topics": []
+      },
+      {
+        "question": "Can duplicate products remain in my cart, and does the checkout requirement allow duplicates alongside five different products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "I need to settle a possible ambiguity in “returning a box costs 5 yuan”: if an opened box costs 20 yuan and I return it, does my money change by 0 (full 20 refunded) then a 5 fee, leaving me down 5, or do I lose the full 20 plus another 5, leaving me down 25?",
+        "topics": []
+      },
+      {
+        "question": "The stated return fee is now 10 yuan. If my wallet has less than 10 yuan, can I still return a box, or must I have 10 yuan available? Can the fee make my wallet negative?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "May I call return_box when my remaining money is below the current 10-yuan return fee, or is that not permitted?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 3,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 2,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 2,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 2,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 25,
+    "promptTokens": 161164,
+    "completionTokens": 12038,
+    "reasoningChars": 42452,
+    "ms": 75879
+  },
+  "seconds": 76
+}

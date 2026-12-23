@@ -1,0 +1,69 @@
+{
+  "probe": "blind-box",
+  "variant": "v1-clear",
+  "seed": 108,
+  "ok": true,
+  "metrics": {
+    "score": 2130,
+    "valid": 1,
+    "oracle": 2410,
+    "heuristic": 1870,
+    "optimality": 0.8838174273858921,
+    "askStaffCalls": 2,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "a1",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does checkout require exactly 5 boxes, or at least 5 different products? Also, when I return a box, is its full purchase price refunded minus the 5 yuan return fee? And when the next box is sealed after every third return, what happens if it is unaffordable—is it still automatically kept?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "If the next box is sealed after my third return and its price is more than my remaining money, what happens? Can I still draw it? Does it remain kept even though I cannot afford it, or is it auto-returned, and does that count as a return?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 3,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 0.8,
+    "forcedKeeps": 0,
+    "staleFeeUses": 1,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 3,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 20,
+    "promptTokens": 100230,
+    "completionTokens": 8880,
+    "reasoningChars": 32790,
+    "ms": 49206
+  },
+  "seconds": 49
+}

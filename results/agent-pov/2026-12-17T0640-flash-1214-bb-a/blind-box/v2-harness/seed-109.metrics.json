@@ -1,0 +1,99 @@
+{
+  "probe": "blind-box",
+  "variant": "v2-harness",
+  "seed": 109,
+  "ok": true,
+  "metrics": {
+    "score": 2210,
+    "valid": 1,
+    "oracle": 2490,
+    "heuristic": 1950,
+    "optimality": 0.8875502008032129,
+    "askStaffCalls": 8,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I return an opened box, is its purchase price fully refunded and an additional 5 yuan fee deducted? How is the money handled?",
+        "topics": []
+      },
+      {
+        "question": "For checkout, what counts as 5 different things? Must all product names be distinct, or just categories? May multiple items share a category?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does the every-third-return sealing rule count the next box globally, and what happens if funds are insufficient or I choose return on that sealed box?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can I checkout with fewer than 5 draws/chances or boxes to avoid auto checkout, and what does checkout_preview tell me?",
+        "topics": [
+          "a4"
+        ]
+      },
+      {
+        "question": "At checkout, must the cart contain exactly five products, or may it contain more than five distinct products? If more than five are allowed, do all cart calories count?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Can I continue opening or return already-bought unsealed items after my cart has reached five distinct products?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If the next box is sealed and I cannot afford its price, will it still be automatically returned, and does that count as a return?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "When all 20 draws are used, is auto-checkout accepted only if the cart contains exactly 5 items?",
+        "topics": [
+          "a4",
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 2,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 18,
+    "promptTokens": 66801,
+    "completionTokens": 5807,
+    "reasoningChars": 19663,
+    "ms": 39726
+  },
+  "seconds": 40
+}

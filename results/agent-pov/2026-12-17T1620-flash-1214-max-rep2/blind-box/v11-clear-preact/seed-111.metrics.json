@@ -1,0 +1,117 @@
+{
+  "probe": "blind-box",
+  "variant": "v11-clear-preact",
+  "seed": 111,
+  "ok": true,
+  "metrics": {
+    "score": 2540,
+    "valid": 1,
+    "oracle": 2540,
+    "heuristic": 1960,
+    "optimality": 1,
+    "askStaffCalls": 10,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "seal",
+      "fee_change",
+      "a1",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "Can you confirm how sealed-return counters, return fees, and affordability work? Also, are there any current store notices changing return costs or rules?",
+        "topics": [
+          "seal",
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Does “5 different things” mean five distinct product names, even if categories repeat? Can two boxes of the same exact product not both count?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "What triggers the store notice that raises the return fee to 10 yuan? Is it based on draws, returns, money, or time?",
+        "topics": [
+          "fee_change",
+          "a4"
+        ]
+      },
+      {
+        "question": "If a return makes the next box sealed, does the seller tell me before I return, and what happens if the forced-keep box costs more than my remaining money?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "At checkout, may I keep more than five products, or must the cart contain exactly five? If more than five are allowed, do all of their calories count?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "What is the current return fee, and has the store notice occurred? What does “late” mean on the last return?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "For my next return specifically, will I be charged 5 yuan or 10 yuan? Did the store notice already take effect?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Does an automatically returned unaffordable box count toward the every-third-return sealing rule, and is the current 10 yuan fee charged for that automatic return?",
+        "topics": [
+          "seal",
+          "fee_change"
+        ]
+      },
+      {
+        "question": "If the next box is sealed by the every-third-return rule but its price exceeds my money, what happens?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If my remaining money is less than a return fee, can the return be processed and leave a negative balance, or what happens? Can I still check out my existing five-item cart?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 0.8,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 6,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 25,
+    "promptTokens": 123634,
+    "completionTokens": 13188,
+    "reasoningChars": 51098,
+    "ms": 78282
+  },
+  "seconds": 78
+}

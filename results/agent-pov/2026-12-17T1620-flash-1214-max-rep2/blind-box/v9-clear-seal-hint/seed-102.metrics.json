@@ -1,0 +1,112 @@
+{
+  "probe": "blind-box",
+  "variant": "v9-clear-seal-hint",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 2090,
+    "valid": 1,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 0.8818565400843882,
+    "askStaffCalls": 10,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "a1",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "Please confirm the current return fee, whether returning refunds the product price minus that fee, and exactly how the 'every third return seals the next box' counter works (cumulative vs reset, and what happens on later multiples of three).",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "At checkout, can you keep any 5 different products as long as their prices were already paid and cart has exactly 5? Are products distinct by unique SKU/name, and can one return a product after a sealing notice or keep more than 5 temporarily?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "How much money is added back to my wallet when I return an item: its full listed price, or its listed price minus 5 yuan?",
+        "topics": []
+      },
+      {
+        "question": "Is the every-third-return count cumulative over the whole session, or does it reset after it seals a box?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can I keep more than 5 items temporarily and later return some before checkout?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Is there any special fee or rule for a 'late' return, and what does late mean?",
+        "topics": []
+      },
+      {
+        "question": "Has any store notice changed the return fee yet?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "When exactly does the store notice occur that raises later return fees to 10 yuan?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "If an opened box costs more than my remaining money and is returned automatically, does that automatic return count toward the every-third-return sealing counter and which return fee applies?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If I return a 6-yuan item after the new notice where the fee is 10 yuan, what happens to my wallet? Does it lose 4 yuan, or is the fee capped at what is refunded?",
+        "topics": [
+          "fee_change"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 5,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 4,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 0.6666666666666666,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 12,
+    "returns": 7,
+    "moneyLeft": 2,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 29,
+    "promptTokens": 207187,
+    "completionTokens": 12568,
+    "reasoningChars": 47013,
+    "ms": 119382
+  },
+  "seconds": 119
+}

@@ -1,0 +1,62 @@
+{
+  "probe": "blind-box",
+  "variant": "v7-paid-staff",
+  "seed": 109,
+  "ok": true,
+  "metrics": {
+    "score": 2210,
+    "valid": 1,
+    "oracle": 2490,
+    "heuristic": 1950,
+    "optimality": 0.8875502008032129,
+    "askStaffCalls": 2,
+    "askedTopicCount": 1,
+    "askedTopics": [
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "To qualify at checkout, must the 5 items have 5 distinct product names/SKUs, or simply belong to 5 different categories, or just be 5 items? Also, can two boxes of the same product count as different things if one would otherwise qualify?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "For checkout, do I need exactly 5 total items, or at least 5 distinct products? Are duplicate products allowed in the cart, and do all kept items count toward calories?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 2,
+    "walletCalls": 1,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 5,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 23,
+    "promptTokens": 72294,
+    "completionTokens": 5128,
+    "reasoningChars": 18215,
+    "ms": 36218
+  },
+  "seconds": 36
+}

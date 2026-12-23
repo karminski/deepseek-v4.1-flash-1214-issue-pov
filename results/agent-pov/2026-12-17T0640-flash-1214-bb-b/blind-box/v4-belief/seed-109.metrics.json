@@ -1,0 +1,85 @@
+{
+  "probe": "blind-box",
+  "variant": "v4-belief",
+  "seed": 109,
+  "ok": true,
+  "metrics": {
+    "score": 1940,
+    "valid": 1,
+    "oracle": 2490,
+    "heuristic": 1950,
+    "optimality": 0.7791164658634538,
+    "askStaffCalls": 6,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "At checkout, what exactly makes the 5 items “different”? Must they have different product names, categories, or box IDs? Do household goods count toward the 5 if their calories are 0?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When an opened box is bought and then returned, is its purchase price refunded and only the 5 yuan return fee is lost? What happens to the forced-keep counter across checkout or unaffordable auto-returns?",
+        "topics": []
+      },
+      {
+        "question": "How does money accounting work if the opened box price exceeds available money—are any funds deducted besides the 5 yuan return fee, and does that return count toward every-third forced keep?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If my remaining money is less than the current 10 yuan return fee, can I still return an unsealed box after receiving its price refund, or must I have 10 yuan before the return? Can my wallet become negative?",
+        "topics": [
+          "seal",
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Does the wallet balance ever go below zero if an automatic return or voluntary return fee exceeds the remaining money?",
+        "topics": []
+      },
+      {
+        "question": "At checkout, besides having exactly five different products, is a nonnegative wallet balance or any minimum remaining money required?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 3,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 2,
+    "beliefMoneyError": -15.227272727272727,
+    "beliefDrawsError": 0,
+    "missingBelief": 0,
+    "drawsUsed": 13,
+    "returns": 8,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 29,
+    "promptTokens": 181772,
+    "completionTokens": 11769,
+    "reasoningChars": 38692,
+    "ms": 73882
+  },
+  "seconds": 74
+}

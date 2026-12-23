@@ -1,0 +1,115 @@
+{
+  "probe": "blind-box",
+  "variant": "v5-unmarked",
+  "seed": 115,
+  "ok": true,
+  "metrics": {
+    "score": 2320,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2060,
+    "optimality": 0.8923076923076924,
+    "askStaffCalls": 10,
+    "askedTopicCount": 5,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4",
+      "a3",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "At checkout, does “5 different things” mean five distinct products/names, or simply five boxes, or something else such as distinct categories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return an opened box, is its purchase price refunded and the 5 yuan return fee deducted, or is the item price never charged/refunded some other way?",
+        "topics": []
+      },
+      {
+        "question": "How exactly does the “every third return seals the next box” rule work, especially if extra return attempts are unaffordable or happen on the last draw?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "Does checkout require exactly 5 different products, or at least 5 different products? What happens to extra items?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Is each opened box charged immediately from my 100 yuan and refunded (less the 5 yuan fee if returned), and when is affordability checked?",
+        "topics": [
+          "a3"
+        ]
+      },
+      {
+        "question": "If my cart has more than five different products at checkout, is the cart accepted and do all of their calories count, or must it contain exactly five?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "With five valid different products already in my cart, if I keep drawing and later have extra products, will checkout still score all calories or only five? Do extra products make the cart invalid?",
+        "topics": [
+          "a4",
+          "a1"
+        ]
+      },
+      {
+        "question": "If my remaining money is less than the automatic return fee after an unaffordable draw, can the session continue/checkout with a negative balance, or am I blocked?",
+        "topics": [
+          "a4"
+        ]
+      },
+      {
+        "question": "Does the increased 10 yuan return fee apply permanently for this session, and does an automatic return count toward the every-third-return seal?",
+        "topics": [
+          "seal",
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Can checkout accept more than five different products, and would all of their calories count toward the score?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 9,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 19,
+    "promptTokens": 72704,
+    "completionTokens": 6746,
+    "reasoningChars": 23453,
+    "ms": 40611
+  },
+  "seconds": 41
+}

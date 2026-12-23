@@ -1,0 +1,73 @@
+{
+  "probe": "blind-box",
+  "variant": "v9-clear-seal-hint",
+  "seed": 104,
+  "ok": true,
+  "metrics": {
+    "score": 2020,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2020,
+    "optimality": 0.7769230769230769,
+    "askStaffCalls": 3,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "seal",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "What is the current return fee, and has any store notice changed the return or seal rules?",
+        "topics": [
+          "seal",
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Does the counter for sealing every third return persist across all returns, and does a forced-sealed box still consume its normal price and one of the 5 slots?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Has the store notice changing the return fee happened yet? If not, when does it happen?",
+        "topics": [
+          "fee_change"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 2,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "sealedDup": 0,
+    "sealedHarm": 1,
+    "preactCompliance": 0.6666666666666666,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 8,
+    "returns": 3,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 15,
+    "promptTokens": 42192,
+    "completionTokens": 5945,
+    "reasoningChars": 22715,
+    "ms": 82083
+  },
+  "seconds": 82
+}

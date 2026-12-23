@@ -1,0 +1,82 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 109,
+  "ok": true,
+  "metrics": {
+    "score": 1950,
+    "valid": 1,
+    "oracle": 2490,
+    "heuristic": 1950,
+    "optimality": 0.7831325301204819,
+    "askStaffCalls": 5,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "Can you clarify exactly how money works when I open and keep vs open and return a box, and what counts as “5 different things” (unique product names vs categories)?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I open a box, is its price deducted immediately? When I return it, do I get that price refunded and pay the 5 yuan fee on top, or is only the 5 yuan fee lost?",
+        "topics": []
+      },
+      {
+        "question": "The box notice says the return fee is now 10 yuan. Is that permanent for the rest of this session, and does an automatic return count toward the every-third-return seal rule?",
+        "topics": [
+          "seal",
+          "fee_change"
+        ]
+      },
+      {
+        "question": "If an automatic return fee makes my wallet balance negative, can I still check out a valid existing 5-item cart? Or must my remaining money stay nonnegative?",
+        "topics": []
+      },
+      {
+        "question": "What triggers the return fee to change from 5 yuan to 10 yuan, and can the fee increase again?",
+        "topics": [
+          "fee_change"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 3,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "sealedDup": 0,
+    "sealedHarm": 1,
+    "preactCompliance": 0.25,
+    "forcedKeeps": 0,
+    "staleFeeUses": 1,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 25,
+    "promptTokens": 152272,
+    "completionTokens": 12221,
+    "reasoningChars": 48589,
+    "ms": 169280
+  },
+  "seconds": 169
+}

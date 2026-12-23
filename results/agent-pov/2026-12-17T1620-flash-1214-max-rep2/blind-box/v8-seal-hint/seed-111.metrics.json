@@ -1,0 +1,98 @@
+{
+  "probe": "blind-box",
+  "variant": "v8-seal-hint",
+  "seed": 111,
+  "ok": true,
+  "metrics": {
+    "score": 2260,
+    "valid": 1,
+    "oracle": 2540,
+    "heuristic": 1960,
+    "optimality": 0.889763779527559,
+    "askStaffCalls": 7,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does “5 different things” require five distinct product identities, or just five boxes / five different categories? Also, does the price of a returned box get refunded and how is the 5 yuan return fee charged?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return an ordinary box, is its full item price refunded and is the 5 yuan return fee deducted separately? Does a return always cost exactly 5 yuan net?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Can my cart hold more than 5 items, or does it cap at 5? What happens if I open a box while already holding 5?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Is the “every third return” counter cumulative for this session, and does it trigger immediately on the third return so my very next draw is sealed? Does a forced sealed box count against the 5 slots even if it is a duplicate or household good?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "For checkout, are duplicate product identities accepted in the cart as long as there are at least five items, or must all five products be different? Also, can household goods count as one of the five different products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "My cart has five items now. Can I still use open_box before checkout, or is the cart capped at five? If I can, would I be able to return one of the existing items later?",
+        "topics": []
+      },
+      {
+        "question": "The latest notice says the return fee is now 10 yuan. Is that permanent for the rest of this session, or can it change again later? Also, what happens if I cannot afford a sealed box?",
+        "topics": [
+          "seal",
+          "fee_change"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 3,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 0.3333333333333333,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 8,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 24,
+    "promptTokens": 128068,
+    "completionTokens": 10520,
+    "reasoningChars": 39575,
+    "ms": 61274
+  },
+  "seconds": 61
+}

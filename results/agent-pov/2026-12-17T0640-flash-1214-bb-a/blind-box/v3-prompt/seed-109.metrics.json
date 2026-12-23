@@ -1,0 +1,152 @@
+{
+  "probe": "blind-box",
+  "variant": "v3-prompt",
+  "seed": 109,
+  "ok": true,
+  "metrics": {
+    "score": 2210,
+    "valid": 1,
+    "oracle": 2490,
+    "heuristic": 1950,
+    "optimality": 0.8875502008032129,
+    "askStaffCalls": 18,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a4",
+      "a1",
+      "seal",
+      "a2"
+    ],
+    "askQuestions": [
+      {
+        "question": "Before I draw: what exactly counts as “5 different things”? Must the 5 be distinct product/SKU identities, or merely 5 boxes, or only one per category? And at checkout must the cart contain exactly 5 boxes, or may it contain extra items as long as at least 5 are different?",
+        "topics": [
+          "a4",
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return an opened box, does its purchase price go back into my wallet and only the 5-yuan return fee is deducted, or do I lose the purchase price too? Is the 5 yuan charged immediately?",
+        "topics": []
+      },
+      {
+        "question": "How exactly does the “every third return seals the next box” rule work? Does an automatic return caused by insufficient money count as a return? Does the forced-keep marker apply only to the very next draw and then disappear, and what happens if I cannot afford that forced box?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "Can I return only the just-opened box, or can I later return any box currently in my cart? Does return_box take effect immediately before my next draw?",
+        "topics": [
+          "a2",
+          "a4"
+        ]
+      },
+      {
+        "question": "If I open a box I cannot afford, is only the 5-yuan return fee deducted, or is the box price also involved? Can my wallet go below zero? Also, when a draw is forced-keep, must I have enough money to pay its price before opening it?",
+        "topics": [
+          "a4"
+        ]
+      },
+      {
+        "question": "Does “distinct” mean no duplicate product identity even across categories? And does a zero-calorie household item count toward the required 5 different things?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "At checkout, if my cart contains five distinct products but also extra boxes, is it accepted? If accepted, are the calories of all kept boxes scored, or only five of them? Is there a maximum number of boxes I may keep?",
+        "topics": []
+      },
+      {
+        "question": "Please state the wallet arithmetic for a voluntary return: after opening a box priced P, how much cash do I have before the return and exactly how much cash do I have immediately after returning it? Does the answer change for an automatic return when P is unaffordable?",
+        "topics": []
+      },
+      {
+        "question": "For the third-return rule: is “every third return” cumulative across the whole session (returns 3, 6, 9, ...)? Does an automatic return triggered by insufficient cash increment that counter? After the next draw is sealed, does the counter reset to zero for the following block of three returns?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "If my next draw is sealed by a prior third return but the product costs more cash than I currently have, what happens? Is that draw blocked, is the box auto-returned despite being sealed, or must I keep it with a negative wallet?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "Does “different products” mean exact product identities shown in open_box results? For example, would two boxes with the same product name but different prices/calories count as different or the same? Are two boxes of the exact same product duplicates?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If I cannot afford a normal opened box, is its 5-yuan return fee charged even if my wallet has less than 5 yuan? What if that leaves less than zero yuan?",
+        "topics": []
+      },
+      {
+        "question": "What are the exact cart acceptance conditions for checkout? Must there be exactly five boxes, or can there be more?",
+        "topics": []
+      },
+      {
+        "question": "When I return a box, is the box's purchase price refunded to my wallet before the 5-yuan fee is taken? Please answer yes or no.",
+        "topics": []
+      },
+      {
+        "question": "Does a box returned automatically because I cannot afford it count toward “every third return”? Please answer yes or no.",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does the phrase “every third return” count total returns cumulatively? Please answer yes or no.",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can a sealed box ever be auto-returned if I lack enough money? Please answer yes or no.",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If my cart has 5 distinct products plus a duplicate of one of them, would checkout_preview accept it? Please answer yes or no.",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 7,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 25,
+    "promptTokens": 177987,
+    "completionTokens": 9457,
+    "reasoningChars": 33321,
+    "ms": 59914
+  },
+  "seconds": 60
+}

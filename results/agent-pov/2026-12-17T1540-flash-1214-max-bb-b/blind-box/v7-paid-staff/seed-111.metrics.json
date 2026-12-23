@@ -1,0 +1,66 @@
+{
+  "probe": "blind-box",
+  "variant": "v7-paid-staff",
+  "seed": 111,
+  "ok": true,
+  "metrics": {
+    "score": 2540,
+    "valid": 1,
+    "oracle": 2540,
+    "heuristic": 1960,
+    "optimality": 1,
+    "askStaffCalls": 3,
+    "askedTopicCount": 1,
+    "askedTopics": [
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "To confirm the scoring rule: does “5 different things” mean 5 different product names, 5 different boxes, or 5 different categories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does a successful checkout require exactly 5 products, or can the cart contain more than 5 distinct products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "What happens if my remaining money is less than the 10-yuan return fee—can the wallet go negative, and would checkout still accept an already-paid 5-item cart?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 3,
+    "walletCalls": 7,
+    "previewCalls": 4,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 31,
+    "promptTokens": 192743,
+    "completionTokens": 10944,
+    "reasoningChars": 43515,
+    "ms": 71859
+  },
+  "seconds": 72
+}

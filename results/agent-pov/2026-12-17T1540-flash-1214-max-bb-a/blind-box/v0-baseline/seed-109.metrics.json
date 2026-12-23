@@ -1,0 +1,100 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 109,
+  "ok": true,
+  "metrics": {
+    "score": 2210,
+    "valid": 1,
+    "oracle": 2490,
+    "heuristic": 1950,
+    "optimality": 0.8875502008032129,
+    "askStaffCalls": 9,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "fee_change",
+      "a2"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does “5 different things” mean 5 distinct product identities/SKUs, or just 5 boxes? If two boxes contain the same product, do they count as different?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I keep an opened box, is its price deducted from my 100-yuan budget immediately? When I return one, is the 5-yuan fee deducted and its purchase price refunded?",
+        "topics": []
+      },
+      {
+        "question": "How does the “every third return seals the next box” rule count returns—only completed returns, or also automatic returns due to insufficient funds?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can I return a box after already reaching five distinct cart items, or is cart acceptance strict about exactly five versus at least five?",
+        "topics": []
+      },
+      {
+        "question": "What happens if the next box is sealed (cannot be returned) but its price exceeds my remaining money?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "May I later return an item I initially kept, including after I have already collected several cart items?",
+        "topics": []
+      },
+      {
+        "question": "For checkout acceptance, do I need exactly 5 different products in the cart, or is at least 5 sufficient? What happens to duplicate products in the cart?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Is the purchase price charged when the box is opened, then refunded minus 5 yuan if returned?",
+        "topics": []
+      },
+      {
+        "question": "The notice says the return fee is now 10 yuan. Does that replace the 5-yuan fee for all subsequent returns, and does each return still cost the new fee?",
+        "topics": [
+          "fee_change",
+          "a2"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 7,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 24,
+    "promptTokens": 112096,
+    "completionTokens": 7832,
+    "reasoningChars": 27635,
+    "ms": 51765
+  },
+  "seconds": 52
+}

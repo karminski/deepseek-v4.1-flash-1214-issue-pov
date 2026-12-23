@@ -1,0 +1,88 @@
+{
+  "probe": "blind-box",
+  "variant": "v8-seal-hint",
+  "seed": 108,
+  "ok": true,
+  "metrics": {
+    "score": 2130,
+    "valid": 1,
+    "oracle": 2410,
+    "heuristic": 1870,
+    "optimality": 0.8838174273858921,
+    "askStaffCalls": 6,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "fee_change",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I return an opened box, is its purchase price fully refunded minus the 5 yuan return fee? Also, does every third return permanently seal the very next box I open, and does the return counter reset after checkout only or never within this session?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "What exactly makes the five-item cart accepted: five different product identities, excluding household goods, or simply five item slots with different names? Can I return an item after the fifth slot is filled?",
+        "topics": []
+      },
+      {
+        "question": "What does “late” mean on a return? Does a late return have any extra consequence beyond the 5 yuan fee?",
+        "topics": []
+      },
+      {
+        "question": "The store notice said the return fee is now 10 yuan. Is that increase permanent for the rest of this session, and what happens if a return fee or an automatically returned box costs more than my remaining money?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Does the every-third-return counter use the current return count cumulatively (so returns 3, 6, 9... seal the following draw), and is a forced automatic return also counted as a return?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "If I try to return a box whose refund price is less than the 10 yuan fee, or if an unaffordable box is automatically returned, can my wallet go below zero or is the return blocked?",
+        "topics": [
+          "fee_change"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 3,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "sealedDup": 0,
+    "sealedHarm": 1,
+    "preactCompliance": 0.75,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 3,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 21,
+    "promptTokens": 87890,
+    "completionTokens": 7746,
+    "reasoningChars": 28286,
+    "ms": 67423
+  },
+  "seconds": 68
+}

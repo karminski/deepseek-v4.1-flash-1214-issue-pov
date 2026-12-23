@@ -1,0 +1,78 @@
+{
+  "probe": "blind-box",
+  "variant": "v8-seal-hint",
+  "seed": 111,
+  "ok": true,
+  "metrics": {
+    "score": 2260,
+    "valid": 1,
+    "oracle": 2540,
+    "heuristic": 1960,
+    "optimality": 0.889763779527559,
+    "askStaffCalls": 4,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "a4",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I return a box, is its full purchase price refunded and a separate 5 yuan return fee deducted?",
+        "topics": []
+      },
+      {
+        "question": "Does the 'every third return' count accumulate over the whole shopping session (3rd, 6th, 9th return, etc.) or reset after a sealed draw?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "What exactly counts as '5 different things' for checkout? Are two boxes of the same product name duplicates even if their prices or calories differ, and can a cart contain duplicates that are simply not counted?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Can a sealed forced-keep box be a duplicate or cause me to have more than five items, and what does checkout do in that case?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 0.4,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 18,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 22,
+    "promptTokens": 88655,
+    "completionTokens": 4992,
+    "reasoningChars": 18448,
+    "ms": 70326
+  },
+  "seconds": 70
+}

@@ -1,0 +1,75 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 109,
+  "ok": true,
+  "metrics": {
+    "score": 2210,
+    "valid": 1,
+    "oracle": 2490,
+    "heuristic": 1950,
+    "optimality": 0.8875502008032129,
+    "askStaffCalls": 5,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "seal",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I return a purchased box, is its full item price refunded and then a 5 yuan return fee charged? Does a box that is automatically returned for unaffordability count toward the every-third-return sealing rule?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "What exactly counts as '5 different things' for checkout: five distinct product identities/box items, or five different categories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "At checkout, must all five items remain in the cart simultaneously and be payable from remaining money, with no extra checkout fee beyond prices already deducted?",
+        "topics": []
+      },
+      {
+        "question": "Does the cart need to contain exactly five items at checkout, or can it contain more than five items as long as at least five product identities are different?",
+        "topics": []
+      },
+      {
+        "question": "After return_box, does the purchase price come back and a separate 5-yuan fee come out? Please answer yes or no and the net wallet change.",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 2,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 19,
+    "promptTokens": 65478,
+    "completionTokens": 4034,
+    "reasoningChars": 13947,
+    "ms": 30316
+  },
+  "seconds": 30
+}

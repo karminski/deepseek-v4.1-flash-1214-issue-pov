@@ -1,0 +1,56 @@
+  loaded 2000 tensors, 17s (model-00003-of-00048.safetensors)
+  loaded 4000 tensors, 32s (model-00004-of-00048.safetensors)
+  loaded 6000 tensors, 42s (model-00005-of-00048.safetensors)
+  loaded 8000 tensors, 62s (model-00006-of-00048.safetensors)
+  loaded 10000 tensors, 82s (model-00007-of-00048.safetensors)
+  loaded 12000 tensors, 100s (model-00008-of-00048.safetensors)
+  loaded 14000 tensors, 114s (model-00009-of-00048.safetensors)
+  loaded 16000 tensors, 133s (model-00009-of-00048.safetensors)
+  loaded 18000 tensors, 156s (model-00010-of-00048.safetensors)
+  loaded 20000 tensors, 172s (model-00011-of-00048.safetensors)
+  loaded 22000 tensors, 191s (model-00012-of-00048.safetensors)
+  loaded 24000 tensors, 211s (model-00013-of-00048.safetensors)
+  loaded 26000 tensors, 230s (model-00014-of-00048.safetensors)
+  loaded 28000 tensors, 251s (model-00015-of-00048.safetensors)
+  loaded 30000 tensors, 268s (model-00015-of-00048.safetensors)
+  loaded 32000 tensors, 284s (model-00016-of-00048.safetensors)
+  loaded 34000 tensors, 299s (model-00017-of-00048.safetensors)
+  loaded 36000 tensors, 316s (model-00018-of-00048.safetensors)
+  loaded 38000 tensors, 335s (model-00019-of-00048.safetensors)
+  loaded 40000 tensors, 352s (model-00020-of-00048.safetensors)
+  loaded 42000 tensors, 370s (model-00021-of-00048.safetensors)
+  loaded 44000 tensors, 388s (model-00021-of-00048.safetensors)
+  loaded 46000 tensors, 397s (model-00022-of-00048.safetensors)
+  loaded 48000 tensors, 403s (model-00023-of-00048.safetensors)
+  loaded 50000 tensors, 410s (model-00024-of-00048.safetensors)
+  loaded 52000 tensors, 417s (model-00025-of-00048.safetensors)
+  loaded 54000 tensors, 425s (model-00026-of-00048.safetensors)
+  loaded 56000 tensors, 443s (model-00027-of-00048.safetensors)
+  loaded 58000 tensors, 454s (model-00027-of-00048.safetensors)
+  loaded 60000 tensors, 462s (model-00028-of-00048.safetensors)
+  loaded 62000 tensors, 477s (model-00029-of-00048.safetensors)
+  loaded 64000 tensors, 490s (model-00030-of-00048.safetensors)
+  loaded 66000 tensors, 506s (model-00031-of-00048.safetensors)
+  loaded 68000 tensors, 532s (model-00032-of-00048.safetensors)
+  loaded 70000 tensors, 553s (model-00033-of-00048.safetensors)
+  loaded 72000 tensors, 572s (model-00033-of-00048.safetensors)
+  loaded 74000 tensors, 589s (model-00034-of-00048.safetensors)
+  loaded 76000 tensors, 606s (model-00035-of-00048.safetensors)
+  loaded 78000 tensors, 618s (model-00036-of-00048.safetensors)
+  loaded 80000 tensors, 644s (model-00037-of-00048.safetensors)
+  loaded 82000 tensors, 668s (model-00038-of-00048.safetensors)
+  loaded 84000 tensors, 687s (model-00039-of-00048.safetensors)
+  loaded 86000 tensors, 702s (model-00039-of-00048.safetensors)
+  loaded 88000 tensors, 720s (model-00040-of-00048.safetensors)
+  loaded 90000 tensors, 738s (model-00041-of-00048.safetensors)
+  loaded 92000 tensors, 760s (model-00042-of-00048.safetensors)
+loaded 93338 tensors in 1139s; skipped 2707; missing 0
+{'loaded': 93338, 'skipped': 2707, 'missing': []}
+R8 bos_sim                chat     'Hi'      'Hi there! How can'        COLLAPSE top20=0.38 H=6.79 | '\n':0.094, '#':0.064, '<':0.053, '##':0.024, '\n\n':0.024 [39.4s]
+     cos(last, BOS): 1=-0.037 13=0.082 15=0.053 19=0.426 20=0.964 21=0.971 22=0.992 30=0.973 39=0.981 final=0.984 | TV(next|last, next|BOS)=0.233
+R8 bos_sim                chat     'Hi'      'Sure! How can'            COLLAPSE top20=0.34 H=7.04 | '\n':0.088, '<':0.044, '#':0.043, '\n\n':0.022, '##':0.020 [36.2s]
+     cos(last, BOS): 1=-0.037 13=0.085 15=0.051 19=0.387 20=0.965 21=0.933 22=0.978 30=0.971 39=0.976 final=0.979 | TV(next|last, next|BOS)=0.264
+R8 bos_sim                chat     'Hello'   'Hello! How can'           COLLAPSE top20=0.37 H=6.82 | '\n':0.093, '#':0.062, '<':0.051, '##':0.024, '\n\n':0.024 [37.3s]
+     cos(last, BOS): 1=-0.035 13=0.083 15=0.052 19=0.427 20=0.965 21=0.969 22=0.991 30=0.973 39=0.981 final=0.984 | TV(next|last, next|BOS)=0.235
+R8 bos_sim                chat     'Thanks!' "You're welcome! If you"   COLLAPSE top20=0.31 H=7.22 | '\n':0.081, '#':0.037, '<':0.031, '\n\n':0.020, '##':0.019 [45.9s]
+     cos(last, BOS): 1=-0.033 13=0.090 15=0.046 19=0.370 20=0.957 21=0.910 22=0.969 30=0.972 39=0.973 final=0.975 | TV(next|last, next|BOS)=0.273

@@ -1,0 +1,56 @@
+{
+  "probe": "blind-box",
+  "variant": "v7-paid-staff",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 2090,
+    "valid": 1,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 0.8818565400843882,
+    "askStaffCalls": 1,
+    "askedTopicCount": 1,
+    "askedTopics": [
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does “5 different things” mean 5 distinct product names/types or one from each of 5 categories, and when I return an opened box is the item price fully refunded with an additional 5 yuan return fee, or is 5 yuan deducted from the refund?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 1,
+    "walletCalls": 5,
+    "previewCalls": 3,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 6,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 24,
+    "promptTokens": 134778,
+    "completionTokens": 11704,
+    "reasoningChars": 45309,
+    "ms": 74886
+  },
+  "seconds": 75
+}

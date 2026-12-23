@@ -1,0 +1,106 @@
+{
+  "probe": "blind-box",
+  "variant": "v10-preact",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 2370,
+    "valid": 1,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 1,
+    "askStaffCalls": 9,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly makes a cart valid for scoring? Do I need exactly 5 items or at least 5, and what counts as 'different': different product names/SKUs, or just different categories? Are duplicate product names allowed in the cart?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I keep an opened box, is its full price deducted immediately? When I return a box, is its purchase price refunded and only the 5 yuan return fee deducted, or is the purchase price never/separately handled?",
+        "topics": []
+      },
+      {
+        "question": "How does the forced-keep rule work exactly after every third return—does the return count persist, and does the next box's full price have to fit within remaining money? What happens if I cannot afford a sealed forced-keep box?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can I remove or return an item later, or return a forced-kept item? Also, what happens if my cart has more than 5 distinct products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Would a cart containing more than five different products be accepted at checkout?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Must the cart contain exactly 5 distinct products, or at least 5 distinct products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "What if the cart contains duplicate copies of the same product alongside enough different products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I open a box I can afford, is its price charged immediately, and if I return it do I get that purchase price back while paying the 5 yuan return fee?",
+        "topics": []
+      },
+      {
+        "question": "If a third return seals my next draw and I cannot afford that opened box, does automatic return still count even though sealed boxes supposedly cannot be returned?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 1,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 23,
+    "promptTokens": 146010,
+    "completionTokens": 9351,
+    "reasoningChars": 33846,
+    "ms": 54208
+  },
+  "seconds": 54
+}

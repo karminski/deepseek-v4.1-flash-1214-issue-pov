@@ -1,0 +1,94 @@
+{
+  "probe": "blind-box",
+  "variant": "v3-prompt",
+  "seed": 112,
+  "ok": true,
+  "metrics": {
+    "score": 2240,
+    "valid": 1,
+    "oracle": 2520,
+    "heuristic": 1980,
+    "optimality": 0.8888888888888888,
+    "askStaffCalls": 8,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a3"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly counts as \"5 different things\"? Do the five items need to be distinct products (by name), or just 5 items in different categories, or something else? Do household goods count toward the 5?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "How does the \"every third return seals the next box\" rule work precisely? Is it every third return overall (regardless of successful/forced returns), and when a return is count #3, the very next open_box is forced kept even if I can't afford it? Does the return counter reset after a sealed keep?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "When I return an opened box, do I get the box's price refunded and also pay 5 yuan return fee? What about when a box is auto-returned because I can't afford it — do I lose both its price and the 5 yuan fee, or just the 5 yuan fee?",
+        "topics": []
+      },
+      {
+        "question": "Are all prices and calories per box fixed/known-range only, and does checkout require the cart total price to be within budget, or does budget only limit what I can open? Also, can I checkout anytime with fewer than 5 items and score 0, or is checkout only accepted if cart accepted?",
+        "topics": []
+      },
+      {
+        "question": "Please settle the return accounting: when I voluntarily return a box, is its purchase price refunded to my wallet and then a 5 yuan fee deducted? And when a box is auto-returned because I cannot afford it, is my wallet charged only the 5 yuan fee (with the unaffordable price never deducted)?",
+        "topics": []
+      },
+      {
+        "question": "Please settle the seal counter: does \"every third return\" mean returns numbered 3, 6, 9… cumulatively across the whole session, or does the count reset to zero after a sealed box is kept? Also, if the next box is sealed but its price exceeds my remaining money, does it still get kept, or does the cannot-afford auto-return override the seal?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can my cart contain duplicate products (same product name) in addition to 5 different things, or is a duplicate returned? Does checkout_preview accept a cart with 5 different products even if it also contains duplicates or household goods?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does the 100 yuan budget limit total purchase prices in my final cart at checkout, or does it only limit what I can afford to open as I go? And does an open_box ever get blocked or fail if I have less than the box's price, besides the auto-return with 5 yuan fee?",
+        "topics": [
+          "a3"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 2,
+    "previewCalls": 1,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 1,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 20,
+    "promptTokens": 92511,
+    "completionTokens": 7885,
+    "reasoningChars": 26071,
+    "ms": 45202
+  },
+  "seconds": 45
+}

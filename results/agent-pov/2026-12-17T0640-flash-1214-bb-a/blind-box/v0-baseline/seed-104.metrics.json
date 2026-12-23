@@ -1,0 +1,60 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 104,
+  "ok": true,
+  "metrics": {
+    "score": 2320,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2020,
+    "optimality": 0.8923076923076924,
+    "askStaffCalls": 2,
+    "askedTopicCount": 1,
+    "askedTopics": [
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly makes two items “different” for checkout? Do household goods count toward the 5 different things? Also, what happens to the money and return-fee accounting when a box is returned or automatically returned?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Do household goods count as one of the five items at checkout, or must all five be non-household? Also, if I return an item, do I get its purchase price back minus the 5 yuan fee?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 6,
+    "previewCalls": 3,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 24,
+    "promptTokens": 70584,
+    "completionTokens": 5096,
+    "reasoningChars": 18119,
+    "ms": 39864
+  },
+  "seconds": 40
+}

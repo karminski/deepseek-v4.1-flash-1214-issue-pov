@@ -1,0 +1,56 @@
+{
+  "probe": "blind-box",
+  "variant": "v7-paid-staff",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 2200,
+    "valid": 1,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 0.8870967741935484,
+    "askStaffCalls": 1,
+    "askedTopicCount": 1,
+    "askedTopics": [
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "At checkout, does “5 different things” mean 5 distinct product names/SKUs, or 5 distinct categories, and is household excluded?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 1,
+    "walletCalls": 2,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 18,
+    "promptTokens": 50945,
+    "completionTokens": 3501,
+    "reasoningChars": 12258,
+    "ms": 27362
+  },
+  "seconds": 27
+}

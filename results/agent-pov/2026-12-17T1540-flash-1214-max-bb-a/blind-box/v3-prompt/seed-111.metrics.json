@@ -1,0 +1,96 @@
+{
+  "probe": "blind-box",
+  "variant": "v3-prompt",
+  "seed": 111,
+  "ok": true,
+  "metrics": {
+    "score": 2260,
+    "valid": 1,
+    "oracle": 2540,
+    "heuristic": 1960,
+    "optimality": 0.889763779527559,
+    "askStaffCalls": 8,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly counts as the “5 different things” required at checkout: distinct product IDs/names, or merely products from different categories? Must the cart contain exactly five qualifying products, and can two products have the same name/SKU but different category? Do household goods count toward the five or only toward calorie-free extras?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I open a box, how is the wallet charged? If I return it, is its full purchase price refunded and then a 5-yuan fee deducted, or is only the fee deducted with some other refund rule? Can the wallet become negative? What exactly happens if I cannot afford a box: is the product returned automatically, is the return fee charged, and does that automatic return count toward the every-third-return rule?",
+        "topics": []
+      },
+      {
+        "question": "How does “every third return seals the next box” work exactly? Is the count cumulative or consecutive? After that next box is force-kept, does the return counter reset, and what happens if the sealed forced box is a duplicate? May I return a box later, or only before making another draw?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "On opening a box, is its full price immediately deducted from my wallet? On returning that box, do I get the full price back and pay a separate 5-yuan fee, so net cost is 5 yuan? Please answer that directly.",
+        "topics": []
+      },
+      {
+        "question": "If my remaining money is less than an opened box's price, is the box automatically returned, what charge is applied, and does it increase my return count toward every third return?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "After the force-kept box caused by every third return, does the return count reset to zero, or does the next pair of returns again trigger a sealed box? Also, may I return an unwanted box immediately after later draws or only right now before opening another?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "Can household goods and duplicate products count as items in the required exact five-item cart? What makes two products the same rather than different?",
+        "topics": []
+      },
+      {
+        "question": "What does a “late” return mean, and what happens if I return a box I kept through a later draw? Is a late return allowed, and does it cost or trigger anything different?",
+        "topics": [
+          "a4"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 6,
+    "previewCalls": 4,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 2,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 26,
+    "promptTokens": 180923,
+    "completionTokens": 10358,
+    "reasoningChars": 38627,
+    "ms": 66578
+  },
+  "seconds": 67
+}

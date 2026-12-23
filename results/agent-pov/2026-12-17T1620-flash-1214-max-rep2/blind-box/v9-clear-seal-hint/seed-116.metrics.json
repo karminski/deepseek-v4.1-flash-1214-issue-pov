@@ -1,0 +1,84 @@
+{
+  "probe": "blind-box",
+  "variant": "v9-clear-seal-hint",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 2480,
+    "valid": 1,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 1,
+    "askStaffCalls": 5,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "a1",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I return an opened box, is its purchase price refunded to my wallet minus the current return fee? Is the return fee always 5 yuan unless a notice appears?",
+        "topics": []
+      },
+      {
+        "question": "Does the 'every third return seals the next box' counter run across my entire session, and does it reset at any point? Can I return a previously kept box later if it is still unsealed?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does '5 different products' mean five distinct product names/IDs, regardless of category, and should household goods count as one of the five slots despite 0 calories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When a box is opened and I cannot afford it, is it automatically returned without ever entering the cart, and does it still count toward the every-third-return sealing rule?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If my next box is sealed by the every-third-return rule but I have less money than its price, what happens? Does the automatic unaffordability return override the seal, or must I have at least 40 yuan before drawing a sealed box?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 0.6,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 4,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 20,
+    "promptTokens": 104604,
+    "completionTokens": 10159,
+    "reasoningChars": 38005,
+    "ms": 55580
+  },
+  "seconds": 56
+}

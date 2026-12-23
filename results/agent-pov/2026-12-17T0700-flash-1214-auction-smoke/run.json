@@ -1,0 +1,20 @@
+{
+  "label": "flash-1214-auction-smoke",
+  "startedAt": "2026-12-17T06:52:01.314Z",
+  "probes": [
+    "team-auction"
+  ],
+  "variants": [
+    {
+      "id": "a0-baseline",
+      "description": "Team auction as written: shared pool, notifications after money moves, pool_check available.",
+      "harness": {}
+    }
+  ],
+  "seeds": [
+    205,
+    212
+  ],
+  "maxTokens": 65536,
+  "replayReasoning": true
+}

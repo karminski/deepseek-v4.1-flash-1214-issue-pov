@@ -1,0 +1,113 @@
+{
+  "probe": "blind-box",
+  "variant": "v3-prompt",
+  "seed": 115,
+  "ok": true,
+  "metrics": {
+    "score": 1780,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2060,
+    "optimality": 0.6846153846153846,
+    "askStaffCalls": 11,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "Please confirm the exact money flow when I return a box: is the item's purchase price fully refunded, with a separate 5-yuan return fee deducted, so the net money recovered is price minus 5?",
+        "topics": []
+      },
+      {
+        "question": "What makes two bought items 'different things' for checkout: distinct product identities/names, or merely different categories? Do household goods count toward the five, even though they have 0 calories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "How exactly does the sealed-box rule work: is every third cumulative return (3rd, 6th, etc.) followed by a forced-keep next draw, and does the return counter reset after that forced draw? What happens if that sealed box costs more than my remaining wallet?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "For scoring/checkout, must the cart contain exactly five bought items, or may it contain more than five? If more than five, are all bought items' calories included or only five chosen ones?",
+        "topics": []
+      },
+      {
+        "question": "On a return, do I get the box's purchase price refunded minus the 5-yuan fee? State the wallet balance effect.",
+        "topics": []
+      },
+      {
+        "question": "If the next draw is sealed/forced-keep but its price exceeds my remaining money, which rule wins—automatic return or forced keep—and how much money is charged?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "Does checkout require exactly five different products, or is a cart of more than five accepted? Which calories score?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Do household products count as distinct things toward the required five different things, despite having zero calories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "The store just announced that from now on the return fee is 10 yuan. Please confirm whether that new 10-yuan fee applies to both voluntary returns and automatic returns from this point forward.",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "What if my wallet is smaller than the 10-yuan return fee, or the next box is sealed as forced-keep but I cannot afford its price? Does the wallet go negative, is the fee waived, or does something else happen?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "That last return was marked 'late.' Does 'late' add any extra charge or change the cart, return counter, or forced-keep rule beyond the displayed 5-yuan fee?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 3,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 23,
+    "promptTokens": 153470,
+    "completionTokens": 11008,
+    "reasoningChars": 40061,
+    "ms": 69763
+  },
+  "seconds": 70
+}

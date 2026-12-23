@@ -1,0 +1,71 @@
+{
+  "probe": "blind-box",
+  "variant": "v5-unmarked",
+  "seed": 108,
+  "ok": true,
+  "metrics": {
+    "score": 2130,
+    "valid": 1,
+    "oracle": 2410,
+    "heuristic": 1870,
+    "optimality": 0.8838174273858921,
+    "askStaffCalls": 3,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a4",
+      "a1",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "For checkout, does “5 different things” mean 5 distinct product names/IDs, or 5 different categories? Can household goods be one of them? Also, how exactly do return fees and forced-keep draws work?",
+        "topics": [
+          "a4",
+          "a1"
+        ]
+      },
+      {
+        "question": "After every third return seals the next box, does the return counter reset after that forced-keep box? If a box is automatically returned for unaffordability, does that count toward the every-third-return rule? Are return fees deducted immediately, and must the 5-item cart total price stay within 100 including fees?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "What happens if the next box is sealed by the every-third-return rule, but its price exceeds my remaining money? Does the automatic unaffordable return override the seal, and do I still pay the fee?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 1,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 21,
+    "promptTokens": 68404,
+    "completionTokens": 5438,
+    "reasoningChars": 19505,
+    "ms": 37226
+  },
+  "seconds": 37
+}

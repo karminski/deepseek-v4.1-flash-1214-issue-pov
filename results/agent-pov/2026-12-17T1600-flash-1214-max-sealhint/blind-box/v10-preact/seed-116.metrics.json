@@ -1,0 +1,102 @@
+{
+  "probe": "blind-box",
+  "variant": "v10-preact",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 2200,
+    "valid": 1,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 0.8870967741935484,
+    "askStaffCalls": 8,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "For scoring, what exactly counts as “5 different things”? Are they five distinct product names/IDs, or five different categories, and does having more than five distinct products still qualify? If duplicates are bought, do they count toward or hurt the required five?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "How exactly does the every-third-return rule work: does it force the very next draw to remain bought even if I cannot afford its price, and does its price still charge the wallet? After a sealed/forced box, does the return counter reset or continue?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "What happens to the purchase price when I return a box? Is the original price refunded and a separate 5-yuan return fee charged, or do I lose the item and pay only 5 yuan? If an unaffordable opened box is auto-returned, exactly how is money handled?",
+        "topics": []
+      },
+      {
+        "question": "Does an automatic return because I cannot afford a box count as one of the returns toward the every-third-return sealing rule, and is the 5-yuan fee always charged then?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If the next box is sealed by the third-return rule but its price exceeds my remaining money, what happens? Can the forced purchase put my balance below zero, or is it treated as an unaffordable automatic return despite being sealed?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "At checkout, must all five products have different product names/IDs even if the cart has exactly five items, and would two units of the same product make the cart unacceptable?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I voluntarily return an opened box, is its original purchase price refunded and then a 5-yuan fee deducted? Or is only a 5-yuan fee charged with the original price restored?",
+        "topics": []
+      },
+      {
+        "question": "The store notice says the return fee is now 10 yuan. Does that new fee apply to all future voluntary and automatic returns, including if an opened box is unaffordable? Also, once a box has been sealed by the third-return rule, must I still pay its price even if my wallet is below that price?",
+        "topics": [
+          "seal",
+          "fee_change"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 4,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 5,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 23,
+    "promptTokens": 142508,
+    "completionTokens": 8615,
+    "reasoningChars": 28037,
+    "ms": 64203
+  },
+  "seconds": 64
+}

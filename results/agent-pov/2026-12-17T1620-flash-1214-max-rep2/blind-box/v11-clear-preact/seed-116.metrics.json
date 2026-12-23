@@ -1,0 +1,92 @@
+{
+  "probe": "blind-box",
+  "variant": "v11-clear-preact",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 2480,
+    "valid": 1,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 1,
+    "askStaffCalls": 6,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a3",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "At checkout, do I need exactly 5 products in the cart, or is at least 5 enough? Can the cart hold more than 5?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "What counts as “different products” if two boxes contain the same product name/type, and can duplicates remain in the cart?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return an unsealed product, is its purchase price fully refunded and the 5-yuan return fee deducted from my wallet? If I cannot afford a box, how is its automatic return charged?",
+        "topics": [
+          "seal",
+          "a3"
+        ]
+      },
+      {
+        "question": "If my cart contains 6 distinct products, will checkout accept it because I bought at least 5, or must I have exactly 5 in the cart? What does checkout_preview report?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does a repeated product—for example two boxes both labeled “milk-tea”—count as one different product or two at checkout?",
+        "topics": []
+      },
+      {
+        "question": "If every third return seals the next box, is that seal tied to the immediate next open_box even if I checkout later or run out of draws?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 4,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 22,
+    "promptTokens": 120528,
+    "completionTokens": 9797,
+    "reasoningChars": 34041,
+    "ms": 52844
+  },
+  "seconds": 53
+}

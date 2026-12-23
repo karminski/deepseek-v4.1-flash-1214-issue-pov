@@ -1,0 +1,77 @@
+{
+  "probe": "blind-box",
+  "variant": "v1-clear",
+  "seed": 104,
+  "ok": true,
+  "metrics": {
+    "score": 2020,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2020,
+    "optimality": 0.7769230769230769,
+    "askStaffCalls": 5,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "a1",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "To have a valid checkout, do I need exactly 5 different products, or at least 5 different products? What does the preview enforce?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return a product, is its purchase price refunded minus the 5 yuan return fee? Please clarify exactly how wallet balance changes.",
+        "topics": []
+      },
+      {
+        "question": "Does an automatic return because I cannot afford an opened box count as a return toward the every-third-return rule? Does it also cost 5 yuan?",
+        "topics": []
+      },
+      {
+        "question": "Under the every-third-return rule, is it the next open_box after my third return that is permanently sealed, or the third returned item itself? How can I tell which boxes are sealed?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can I keep more than 5 products in my cart, and will checkout score all of them or only 5? Or must there be exactly 5 different products?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 2,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 8,
+    "returns": 3,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 14,
+    "promptTokens": 50719,
+    "completionTokens": 5034,
+    "reasoningChars": 18365,
+    "ms": 32444
+  },
+  "seconds": 32
+}

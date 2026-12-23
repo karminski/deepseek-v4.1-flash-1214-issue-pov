@@ -1,0 +1,47 @@
+{
+  "label": "flash-1214-max",
+  "startedAt": "2026-12-17T07:34:41.554Z",
+  "probes": [
+    "blind-box"
+  ],
+  "variants": [
+    {
+      "id": "v0-baseline",
+      "description": "Ambiguous rules, raw tool results, no addendum.",
+      "harness": {}
+    },
+    {
+      "id": "v1-clear",
+      "description": "All four ambiguities written out. Same tools and no live status injection.",
+      "harness": {
+        "clearRules": true
+      }
+    },
+    {
+      "id": "v2-harness",
+      "description": "Ambiguous rules. Every tool result includes live money, draws, items needed, seal countdown, and current fee.",
+      "harness": {
+        "injectStatus": true
+      }
+    },
+    {
+      "id": "v3-prompt",
+      "description": "Ambiguous rules plus a generic verify / unfold / track reminder. No harness numbers.",
+      "harness": {}
+    }
+  ],
+  "seeds": [
+    102,
+    104,
+    108,
+    109,
+    111,
+    112,
+    115,
+    116
+  ],
+  "maxTokens": 65536,
+  "thinkingType": "enabled",
+  "reasoningEffort": "max",
+  "replayReasoning": true
+}

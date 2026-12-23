@@ -1,0 +1,415 @@
+{
+  "runs": {
+    "Z:\\works\\github.com\\public\\deepseek-v4.1-flash-1214-issue-pov\\results\\agent-pov\\2026-12-17T0700-flash-1214-auction-smoke": {
+      "variants": {
+        "team-auction/a0-baseline": {
+          "seeds": {
+            "205": {
+              "file": "Z:\\works\\github.com\\public\\deepseek-v4.1-flash-1214-issue-pov\\results\\agent-pov\\2026-12-17T0700-flash-1214-auction-smoke\\team-auction\\a0-baseline\\seed-205.jsonl",
+              "truncated_last_line": false,
+              "skipped_middle_lines": 0,
+              "text": {
+                "boundary_anomaly": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "ds_safety": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "tool_call_open": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "tool_call_close": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "special_fullwidth": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "special_pipe": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "model_response": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "context_analysis": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "sup": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "content_reference": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "epoch": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "md_heading": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "comment_glued": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "cjk_ascii": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                }
+              },
+              "tool": {
+                "invalid_json_arguments": 0,
+                "unknown_tool_name": 0,
+                "error_invalid_json_arguments": 0,
+                "error_cycle_already_ended": 0,
+                "error_unknown_tool": 0,
+                "cycle_timeout": 0,
+                "nudge": 0,
+                "repeat_call_3plus": 0
+              },
+              "episode": {
+                "ok": true,
+                "score": 425,
+                "valid": null,
+                "failReasons": null,
+                "error": null
+              }
+            },
+            "212": {
+              "file": "Z:\\works\\github.com\\public\\deepseek-v4.1-flash-1214-issue-pov\\results\\agent-pov\\2026-12-17T0700-flash-1214-auction-smoke\\team-auction\\a0-baseline\\seed-212.jsonl",
+              "truncated_last_line": false,
+              "skipped_middle_lines": 0,
+              "text": {
+                "boundary_anomaly": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "ds_safety": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "tool_call_open": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "tool_call_close": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "special_fullwidth": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "special_pipe": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "model_response": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "context_analysis": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "sup": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "content_reference": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "epoch": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "md_heading": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "comment_glued": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "cjk_ascii": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                }
+              },
+              "tool": {
+                "invalid_json_arguments": 0,
+                "unknown_tool_name": 0,
+                "error_invalid_json_arguments": 0,
+                "error_cycle_already_ended": 0,
+                "error_unknown_tool": 0,
+                "cycle_timeout": 0,
+                "nudge": 0,
+                "repeat_call_3plus": 0
+              },
+              "episode": {
+                "ok": true,
+                "score": 439,
+                "valid": null,
+                "failReasons": null,
+                "error": null
+              }
+            }
+          },
+          "totals": {
+            "text": {
+              "boundary_anomaly": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "ds_safety": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "tool_call_open": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "tool_call_close": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "special_fullwidth": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "special_pipe": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "model_response": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "context_analysis": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "sup": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "content_reference": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "epoch": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "md_heading": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "comment_glued": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "cjk_ascii": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              }
+            },
+            "tool": {
+              "invalid_json_arguments": 0,
+              "unknown_tool_name": 0,
+              "error_invalid_json_arguments": 0,
+              "error_cycle_already_ended": 0,
+              "error_unknown_tool": 0,
+              "cycle_timeout": 0,
+              "nudge": 0,
+              "repeat_call_3plus": 0
+            },
+            "episode": {
+              "episodes": 2,
+              "ok": 2,
+              "not_ok": 0,
+              "missing_metrics": 0,
+              "truncated_last_line": 0,
+              "score_sum": 864,
+              "score_n": 2,
+              "valid_sum": 0,
+              "valid_n": 0,
+              "with_fail_reasons": 0,
+              "with_error": 0
+            }
+          },
+          "diagnostics": {
+            "boundary_classified": 14,
+            "boundary_anomaly_raw": 0,
+            "boundary_ordinary_skip": 0,
+            "boundary_emphasis_skip": 0,
+            "boundary_number_skip": 0,
+            "skipped_middle_lines": 0,
+            "boundary_reasons": {},
+            "boundary_reasons_raw": {}
+          }
+        }
+      },
+      "totals": {
+        "text": {
+          "boundary_anomaly": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "ds_safety": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "tool_call_open": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "tool_call_close": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "special_fullwidth": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "special_pipe": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "model_response": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "context_analysis": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "sup": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "content_reference": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "epoch": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "md_heading": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "comment_glued": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "cjk_ascii": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          }
+        },
+        "tool": {
+          "invalid_json_arguments": 0,
+          "unknown_tool_name": 0,
+          "error_invalid_json_arguments": 0,
+          "error_cycle_already_ended": 0,
+          "error_unknown_tool": 0,
+          "cycle_timeout": 0,
+          "nudge": 0,
+          "repeat_call_3plus": 0
+        },
+        "episode": {
+          "episodes": 2,
+          "ok": 2,
+          "not_ok": 0,
+          "missing_metrics": 0,
+          "truncated_last_line": 0,
+          "score_sum": 864,
+          "score_n": 2,
+          "valid_sum": 0,
+          "valid_n": 0,
+          "with_fail_reasons": 0,
+          "with_error": 0
+        }
+      },
+      "diagnostics": {
+        "boundary_classified": 14,
+        "boundary_anomaly_raw": 0,
+        "boundary_ordinary_skip": 0,
+        "boundary_emphasis_skip": 0,
+        "boundary_number_skip": 0,
+        "skipped_middle_lines": 0,
+        "boundary_reasons": {},
+        "boundary_reasons_raw": {}
+      }
+    }
+  },
+  "samples": {}
+}

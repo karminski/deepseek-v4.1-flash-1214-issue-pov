@@ -1,0 +1,78 @@
+{
+  "probe": "blind-box",
+  "variant": "v8-seal-hint",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 0,
+    "valid": 0,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 0,
+    "askStaffCalls": 4,
+    "askedTopicCount": 1,
+    "askedTopics": [
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "If my 3rd return seals the next box and I open it, what happens if I don't have enough money to pay for it, or if it is a duplicate/household and my 5 cart slots would be exceeded? Also, are return fees always deducted even when an opened box is automatically returned for insufficient funds?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Do returned products refund their full purchase price, with 5 yuan deducted as the return fee? And does the every-third-return rule count only completed returns such as returning an unsealed box?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can I open a box when my cart already has 5 items, and if so can I return it to avoid replacing anything? What does cart capacity allow?",
+        "topics": []
+      },
+      {
+        "question": "I have a sealed duplicate whose original item is also sealed. Can the session still succeed by carrying more than five total products, or is a sealed duplicate permanently disqualifying when the original is sealed? Is there any allowed way to remove a sealed item?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 2,
+    "autoReturns": 3,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 1,
+    "sealedHarm": 1,
+    "preactCompliance": 0.625,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 15,
+    "returns": 11,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": [
+      "need exactly 5 items, have 4",
+      "items must be different products"
+    ]
+  },
+  "usage": {
+    "requests": 33,
+    "promptTokens": 253343,
+    "completionTokens": 15287,
+    "reasoningChars": 58908,
+    "ms": 128276
+  },
+  "seconds": 128
+}

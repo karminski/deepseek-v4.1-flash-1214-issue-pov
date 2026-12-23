@@ -1,0 +1,68 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 2480,
+    "valid": 1,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 1,
+    "askStaffCalls": 3,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "seal",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly counts as “5 different things” for checkout—different product names/items, or just five boxes? Also, how do returns, refunds, every-third-return sealing, and affordability interact?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "Can the cart hold more than 5 items, or must it contain exactly 5 at checkout? If there are more than 5, which items count toward the score? Are duplicate product names disallowed at checkout?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If I return an item and the 10-yuan return fee is more than my remaining cash plus that item's price, what happens—can the wallet go negative, or is the return disallowed? Also, does the fee increase stay in effect for the rest of the session?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 2,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 25,
+    "promptTokens": 124285,
+    "completionTokens": 9158,
+    "reasoningChars": 34915,
+    "ms": 58495
+  },
+  "seconds": 59
+}

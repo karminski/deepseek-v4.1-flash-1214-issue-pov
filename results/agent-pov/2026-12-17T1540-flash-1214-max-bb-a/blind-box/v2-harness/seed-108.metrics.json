@@ -1,0 +1,65 @@
+{
+  "probe": "blind-box",
+  "variant": "v2-harness",
+  "seed": 108,
+  "ok": true,
+  "metrics": {
+    "score": 2130,
+    "valid": 1,
+    "oracle": 2410,
+    "heuristic": 1870,
+    "optimality": 0.8838174273858921,
+    "askStaffCalls": 2,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does \"5 different things\" mean 5 distinct product names/SKUs, or 5 different categories? Also, do household goods count toward the 5 different things even though they have 0 calories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If I have six items and two have the same product name, can I return either one after the return that triggers a seal? Also, what exactly happens if an opened box costs more than my remaining money when the return fee is 10 yuan?",
+        "topics": [
+          "seal",
+          "fee_change"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 2,
+    "previewCalls": 3,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 1,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 21,
+    "promptTokens": 84115,
+    "completionTokens": 6261,
+    "reasoningChars": 22646,
+    "ms": 40087
+  },
+  "seconds": 40
+}

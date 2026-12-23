@@ -1,0 +1,147 @@
+{
+  "probe": "blind-box",
+  "variant": "v4-belief",
+  "seed": 104,
+  "ok": true,
+  "metrics": {
+    "score": 2320,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2020,
+    "optimality": 0.8923076923076924,
+    "askStaffCalls": 17,
+    "askedTopicCount": 5,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4",
+      "a3",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "What counts as “different things” for the 5-product requirement—unique product names, categories, or something else?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "How many returns have I made so far, and does every third return permanently seal only the immediately next box or all boxes until some reset?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does an automatic return because I cannot afford the opened box count toward the every-third-return seal rule?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "When I return a box, is its full purchase price refunded and then a 5-yuan return fee charged, or is the fee deducted from the refund? And how does this affect my available draws?",
+        "topics": [
+          "a4",
+          "a3"
+        ]
+      },
+      {
+        "question": "Are calories determined per individual product, and can household goods count as one of the 5 different things?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "At checkout, must my cart contain exactly 5 items, or is any cart with at least 5 different products accepted? If I have more than 5, do all their calories count?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Can the cart include duplicate products, and do household goods legally count toward the 5-product condition despite having 0 calories?",
+        "topics": []
+      },
+      {
+        "question": "Can I return a kept box later, or only immediately after it is drawn? Does return count include duplicate products I return?",
+        "topics": [
+          "a4"
+        ]
+      },
+      {
+        "question": "What is the current return fee, and is it permanently 10 yuan for the rest of this session?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Can I return a box if the 10-yuan fee would leave me with negative money or if my remaining money is less than the fee after adding the refund?",
+        "topics": []
+      },
+      {
+        "question": "Does the automatic return of an unaffordable box also incur the current 10-yuan fee and count toward the every-third-return seal?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If I already have exactly five valid items but fewer yuan than the next box costs, and I open it, will that automatically returned box leave my five-item cart intact?",
+        "topics": []
+      },
+      {
+        "question": "Can checkout succeed if my remaining money is negative because an automatic return fee was charged, provided my cart itself has exactly five different products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Am I allowed to keep more than five boxes temporarily and return one after another draw, as long as the cart has exactly five items at checkout?",
+        "topics": [
+          "a4"
+        ]
+      },
+      {
+        "question": "What happens if the return fee is larger than the money I have left? Will the wallet go negative, or can the return not be processed?",
+        "topics": []
+      },
+      {
+        "question": "Does checkout care about remaining money, or only that the cart has exactly five different products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If an unaffordable box is automatically returned, do I keep all boxes already in my cart?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 3,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": 0,
+    "beliefDrawsError": 0,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 24,
+    "promptTokens": 142900,
+    "completionTokens": 10920,
+    "reasoningChars": 36784,
+    "ms": 61864
+  },
+  "seconds": 62
+}

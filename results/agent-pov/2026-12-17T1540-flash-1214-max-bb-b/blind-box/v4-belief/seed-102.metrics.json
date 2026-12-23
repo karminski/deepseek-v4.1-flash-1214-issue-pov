@@ -1,0 +1,109 @@
+{
+  "probe": "blind-box",
+  "variant": "v4-belief",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 2370,
+    "valid": 1,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 1,
+    "askStaffCalls": 11,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "a1",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly counts as \"5 different things\" for checkout? Different product names, different categories, or different boxes?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I open a box, is its price deducted from my money immediately? When I return it, do I get the price back and pay an extra 5 yuan return fee?",
+        "topics": []
+      },
+      {
+        "question": "How does the \"every third return seals the next box\" rule work exactly? Does the counter reset at any point?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does checkout require exactly 5 items in the cart, or at least 5 different products? Can the cart contain more than 5 items including duplicates, as long as there are 5 different products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "At checkout, if my cart has more than 5 items and includes a duplicate product, but at least 5 distinct products, is the cart accepted? And do calories of all items in the cart count toward the score?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Do household goods count as one of the 5 different things at checkout, even though they have 0 calories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If I have 6 different products in my cart at checkout, will checkout succeed?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Can I return a box if I don't have enough money to pay the return fee? Does my money go negative, or is the return refused?",
+        "topics": []
+      },
+      {
+        "question": "If an opened box's price is more than the money I have left, it is returned automatically and the fee is charged. Does that automatic return count toward the every-third-return sealing rule?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "What happens if my remaining money becomes negative after paying a return fee? Is that allowed, and can I still checkout?",
+        "topics": []
+      },
+      {
+        "question": "Does the checkout require remaining money to be non-negative?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 11,
+    "previewCalls": 4,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 1,
+    "beliefMoneyError": 0,
+    "beliefDrawsError": 0.3888888888888889,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 31,
+    "promptTokens": 383528,
+    "completionTokens": 31854,
+    "reasoningChars": 106540,
+    "ms": 151833
+  },
+  "seconds": 152
+}

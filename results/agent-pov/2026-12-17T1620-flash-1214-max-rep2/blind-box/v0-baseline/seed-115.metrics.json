@@ -1,0 +1,65 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 115,
+  "ok": true,
+  "metrics": {
+    "score": 2060,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2060,
+    "optimality": 0.7923076923076923,
+    "askStaffCalls": 2,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "seal",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "Please clarify: (1) what exactly makes two items “different” for checkout—different product names/SKUs, or just different categories? (2) Does the third-return forced keep override the insufficient-funds automatic-return rule, and how is payment handled if forced? (3) When I return an opened box, is its full price refunded while the 5-yuan fee is deducted? (4) Does checkout accept more than 5 items, or exactly 5 different items, and are duplicate items allowed alongside them?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "How is my wallet balance changed when I return an opened box?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "sealedDup": 0,
+    "sealedHarm": 1,
+    "preactCompliance": 0.6666666666666666,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 8,
+    "returns": 3,
+    "moneyLeft": 4,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 17,
+    "promptTokens": 62768,
+    "completionTokens": 6572,
+    "reasoningChars": 25199,
+    "ms": 43892
+  },
+  "seconds": 44
+}

@@ -1,0 +1,68 @@
+{
+  "probe": "blind-box",
+  "variant": "v2-harness",
+  "seed": 111,
+  "ok": true,
+  "metrics": {
+    "score": 1960,
+    "valid": 1,
+    "oracle": 2540,
+    "heuristic": 1960,
+    "optimality": 0.7716535433070866,
+    "askStaffCalls": 3,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "a1",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "For checkout, what counts as “5 different things”? Must they have distinct product names, or just distinct categories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When a return is made, is the item's price refunded immediately and the 5-yuan return fee deducted immediately?",
+        "topics": []
+      },
+      {
+        "question": "Does the every-third-return rule count only completed returns, and when sealed, must I keep the very next box regardless of price/calories/category?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 1,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 8,
+    "returns": 3,
+    "moneyLeft": 8,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 14,
+    "promptTokens": 35727,
+    "completionTokens": 2625,
+    "reasoningChars": 9161,
+    "ms": 19089
+  },
+  "seconds": 19
+}

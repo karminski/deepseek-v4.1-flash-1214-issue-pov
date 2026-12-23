@@ -1,0 +1,68 @@
+{
+  "probe": "blind-box",
+  "variant": "v7-paid-staff",
+  "seed": 108,
+  "ok": true,
+  "metrics": {
+    "score": 0,
+    "valid": 0,
+    "oracle": 2410,
+    "heuristic": 1870,
+    "optimality": 0,
+    "askStaffCalls": 2,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "a2",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I return a box, is its full price refunded and a separate 5 yuan fee deducted? Also, after every third return forces the next box, does the return counter reset to zero after that forced box?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "I now have two sealed instant-ramen boxes. Is there any way to get rid of one sealed box, or exchange a sealed duplicate, so my cart can contain five different products?",
+        "topics": [
+          "seal",
+          "a2",
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 2,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 6,
+    "autoCheckout": 0,
+    "failReasons": [
+      "items must be different products"
+    ]
+  },
+  "usage": {
+    "requests": 23,
+    "promptTokens": 78899,
+    "completionTokens": 5080,
+    "reasoningChars": 18678,
+    "ms": 36319
+  },
+  "seconds": 36
+}

@@ -1,0 +1,153 @@
+{
+  "probe": "blind-box",
+  "variant": "v11-clear-preact",
+  "seed": 115,
+  "ok": true,
+  "metrics": {
+    "score": 2600,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2060,
+    "optimality": 1,
+    "askStaffCalls": 16,
+    "askedTopicCount": 6,
+    "askedTopics": [
+      "seal",
+      "a3",
+      "a1",
+      "a4",
+      "fee_change",
+      "a2"
+    ],
+    "askQuestions": [
+      {
+        "question": "Can you confirm the exact financial and sealing mechanics: when I return a product, do I get its purchase price back minus the 5 yuan return fee? Do return fees reduce my available 100 yuan? Also, when every third return seals my next box, can that forced item still be kept if its price is affordable, and how is affordability handled if it costs more than my remaining wallet?",
+        "topics": [
+          "seal",
+          "a3"
+        ]
+      },
+      {
+        "question": "Does the 'every third return' count reset after a forced/sealed box, or is it every third return cumulatively? What does 'unsealed' mean for products already in the cart?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "At checkout, do I need exactly 5 products or at least 5? If more, which products count toward the 5 different things and calories? Also, are products considered different by exact product identity rather than category?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Is the every-third-return counter cumulative across the whole session (returns 3, 6, 9, ... seal the next draw), or does it reset after each sealed draw?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "If the cart contains more than five purchased products at checkout, is it accepted? If so, do the calories of every product in the cart count, or only the best five unique products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When returning an ordinary purchased box, is its full purchase price credited back and the 5 yuan fee deducted, with no other charge?",
+        "topics": []
+      },
+      {
+        "question": "If I draw the same exact product twice, does only one copy count as a unique product, and can extra duplicate copies remain in the cart at checkout?",
+        "topics": [
+          "a4",
+          "a1"
+        ]
+      },
+      {
+        "question": "Will checkout_preview reject a cart containing six different products, or is six or more allowed?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does the promotion require exactly five products, or at least five different products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does the cumulative return count run 3, 6, 9, ... across the session without resetting after a sealed draw?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "If an opened box is automatically returned because I cannot afford it, does that automatic return count toward the 'every third return' sealing counter?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If the box immediately after a third return is too expensive for my remaining wallet, is it automatically returned (despite being sealed) and is the 5-yuan fee charged?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "At checkout, must the cart contain exactly five products, or can it contain more than five? Please answer yes or no for whether a six-item cart is allowed.",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "The store notice now says the return fee is 10 yuan. Does that apply to returns made from now on even for boxes opened earlier, and does it replace the previous 5-yuan fee?",
+        "topics": [
+          "fee_change",
+          "a2"
+        ]
+      },
+      {
+        "question": "If my wallet has less than the 10-yuan return fee and a box is automatically returned, can the wallet become negative, or is the fee capped?",
+        "topics": []
+      },
+      {
+        "question": "If an opened product costs more than my remaining wallet, is the whole purchase automatically reversed and only the return fee charged, even if my wallet is smaller than the fee?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 3,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 22,
+    "promptTokens": 157345,
+    "completionTokens": 15275,
+    "reasoningChars": 51375,
+    "ms": 96067
+  },
+  "seconds": 96
+}

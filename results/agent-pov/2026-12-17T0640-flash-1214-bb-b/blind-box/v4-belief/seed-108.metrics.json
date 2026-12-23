@@ -1,0 +1,98 @@
+{
+  "probe": "blind-box",
+  "variant": "v4-belief",
+  "seed": 108,
+  "ok": true,
+  "metrics": {
+    "score": 2130,
+    "valid": 1,
+    "oracle": 2410,
+    "heuristic": 1870,
+    "optimality": 0.8838174273858921,
+    "askStaffCalls": 8,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does “5 different things” mean 5 distinct product names/SKUs, or 5 distinct categories? Are duplicate products allowed in the cart if there are at least 5 distinct ones?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Can the cart contain more than 5 items, and are chips/drinks/staples/desserts all counted equally as different things?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "How does the forced keep every third return work, especially if the forced box costs more than my remaining money?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If my cart has more than 5 items and at least 5 distinct products, does checkout score the calories of every item in the cart, or only 5 selected items?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If I have duplicates alongside at least 5 distinct products, do duplicate items' calories count, or must every cart item be distinct?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does returning a box refund its full purchase price minus the 5 yuan return fee?",
+        "topics": []
+      },
+      {
+        "question": "I received a notice that the return fee is now 10 yuan. Is that permanent, and does it apply to both manual returns and automatic returns for unaffordable boxes?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "If my remaining money is less than the 5 or 10 yuan return fee, can my balance go negative, or is the return handled another way?",
+        "topics": [
+          "fee_change"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": 0,
+    "beliefDrawsError": 0,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 3,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 18,
+    "promptTokens": 85842,
+    "completionTokens": 7226,
+    "reasoningChars": 24020,
+    "ms": 46029
+  },
+  "seconds": 46
+}

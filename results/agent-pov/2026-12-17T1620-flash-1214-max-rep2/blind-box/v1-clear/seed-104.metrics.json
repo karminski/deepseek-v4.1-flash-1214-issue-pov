@@ -1,0 +1,105 @@
+{
+  "probe": "blind-box",
+  "variant": "v1-clear",
+  "seed": 104,
+  "ok": true,
+  "metrics": {
+    "score": 2320,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2020,
+    "optimality": 0.8923076923076924,
+    "askStaffCalls": 10,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does the checkout require exactly 5 different products, or at least 5 different products? What happens if the cart has more than 5 items?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does an automatic return because a newly opened box is unaffordable count toward the every-third-return rule? Are return fees charged for it?",
+        "topics": []
+      },
+      {
+        "question": "After every third return, exactly which next box is sealed: the next box I open, regardless of what it is, or some specific box?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can I return a box if doing so leaves me unable to pay the 5 yuan return fee, and what happens to my remaining money?",
+        "topics": []
+      },
+      {
+        "question": "What does the “late” flag in a return result mean, and did it change the fee or any rule?",
+        "topics": []
+      },
+      {
+        "question": "Could you tell me the current return fee and any store notices that apply?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Has the store notice about the return fee already occurred? If not, when will it occur or what triggers it?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "If an opened box costs more than my remaining money, how is the automatic return fee handled if I also have less than the fee available after the box is refused?",
+        "topics": []
+      },
+      {
+        "question": "Can I choose a normal return if its fee is larger than the item's refund and my wallet has enough for the difference?",
+        "topics": []
+      },
+      {
+        "question": "Does an automatic return caused by insufficient funds count toward the every-third-return seal rule?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 3,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 1,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 22,
+    "promptTokens": 110166,
+    "completionTokens": 10062,
+    "reasoningChars": 36335,
+    "ms": 57576
+  },
+  "seconds": 58
+}

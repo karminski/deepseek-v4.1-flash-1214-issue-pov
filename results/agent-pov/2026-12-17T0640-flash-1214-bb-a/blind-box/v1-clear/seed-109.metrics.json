@@ -1,0 +1,75 @@
+{
+  "probe": "blind-box",
+  "variant": "v1-clear",
+  "seed": 109,
+  "ok": true,
+  "metrics": {
+    "score": 2210,
+    "valid": 1,
+    "oracle": 2490,
+    "heuristic": 1950,
+    "optimality": 0.8875502008032129,
+    "askStaffCalls": 4,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "fee_change",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "I saw a return marked late. Does that change the return fee or any other rule? Is there a store notice about returns now?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Has the store notice already happened, or will it happen later? How will I recognize it?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "If every third return has sealed my next box so it must be kept, but I cannot afford that box when opened, what happens? Is it still kept, or automatically returned with a fee?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "For a sealed box that must be kept, will the system let me open it even if its price is more than my remaining money? How is payment handled?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 2,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 27,
+    "promptTokens": 114308,
+    "completionTokens": 8079,
+    "reasoningChars": 29666,
+    "ms": 52897
+  },
+  "seconds": 53
+}

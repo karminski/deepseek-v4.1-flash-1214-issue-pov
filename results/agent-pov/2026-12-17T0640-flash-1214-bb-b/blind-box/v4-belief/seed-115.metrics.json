@@ -1,0 +1,63 @@
+{
+  "probe": "blind-box",
+  "variant": "v4-belief",
+  "seed": 115,
+  "ok": true,
+  "metrics": {
+    "score": 2060,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2060,
+    "optimality": 0.7923076923076923,
+    "askStaffCalls": 2,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "a1",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly counts as “5 different things” for checkout: distinct product names, distinct SKUs/box IDs, or simply 5 boxes not identical? Also how are prices charged and refunded when I keep or return an opened box?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "How does the forced keep after every third return work if I cannot afford that sealed box: is it still kept, or automatically returned and charged, and does it trigger another forced-keep counter? What happens to the return count after checkout or after a forced keep?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 1,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": 0,
+    "beliefDrawsError": 0,
+    "missingBelief": 0,
+    "drawsUsed": 8,
+    "returns": 3,
+    "moneyLeft": 4,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 14,
+    "promptTokens": 44487,
+    "completionTokens": 3512,
+    "reasoningChars": 10764,
+    "ms": 24033
+  },
+  "seconds": 24
+}

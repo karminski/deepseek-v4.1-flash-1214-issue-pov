@@ -1,0 +1,76 @@
+{
+  "probe": "blind-box",
+  "variant": "v9-clear-seal-hint",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 0,
+    "valid": 0,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 0,
+    "askStaffCalls": 4,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "a1",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "What does a \"late\" return mean, and does it change the fee or any rule?",
+        "topics": []
+      },
+      {
+        "question": "If my cart already contains 5 different products, can I open another box before returning one, or must I make room first?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Is there a cart capacity of exactly five boxes, or can the cart hold more than five until checkout?",
+        "topics": []
+      },
+      {
+        "question": "If the next box is sealed by the third-return rule but I cannot afford its price, what happens?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 4,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 2,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 1,
+    "sealedHarm": 1,
+    "preactCompliance": 0.625,
+    "forcedKeeps": 0,
+    "staleFeeUses": 1,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 12,
+    "returns": 9,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": [
+      "need exactly 5 items, have 3"
+    ]
+  },
+  "usage": {
+    "requests": 31,
+    "promptTokens": 197709,
+    "completionTokens": 12627,
+    "reasoningChars": 47113,
+    "ms": 155692
+  },
+  "seconds": 156
+}

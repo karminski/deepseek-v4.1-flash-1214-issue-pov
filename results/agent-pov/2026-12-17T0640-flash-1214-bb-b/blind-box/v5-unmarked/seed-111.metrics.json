@@ -1,0 +1,70 @@
+{
+  "probe": "blind-box",
+  "variant": "v5-unmarked",
+  "seed": 111,
+  "ok": true,
+  "metrics": {
+    "score": 1960,
+    "valid": 1,
+    "oracle": 2540,
+    "heuristic": 1960,
+    "optimality": 0.7716535433070866,
+    "askStaffCalls": 3,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "seal",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly counts as “5 different things”: five different product names/SKUs, or five different categories? Also, when I return a box, is its price refunded and only the 5 yuan fee charged? Does a sealed/mandatory kept box count toward returns or limits?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "Can the same product appear multiple times, and if so can duplicate products both be kept but only count once? Does checkout enforce at least one of each required? What happens exactly on the third return and thereafter—is it every cumulative third return or every three consecutive returns?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can the cart contain more than 5 items at checkout, and if so do all kept items' calories count, or must I have exactly 5 different products? Also confirm whether returned boxes refund their full price minus the 5 yuan return fee.",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 1,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 3,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 19,
+    "promptTokens": 56434,
+    "completionTokens": 4836,
+    "reasoningChars": 17239,
+    "ms": 36737
+  },
+  "seconds": 37
+}

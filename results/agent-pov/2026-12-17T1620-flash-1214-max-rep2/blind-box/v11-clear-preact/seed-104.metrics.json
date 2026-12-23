@@ -1,0 +1,86 @@
+{
+  "probe": "blind-box",
+  "variant": "v11-clear-preact",
+  "seed": 104,
+  "ok": true,
+  "metrics": {
+    "score": 2600,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2020,
+    "optimality": 1,
+    "askStaffCalls": 5,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "To be accepted at checkout, must my cart contain exactly 5 different products, or can it contain more than 5? If more than 5, which calories are scored?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If the next box is sealed by a third return and turns out to be a product already in my cart, can it be kept as a duplicate even though it can never be returned, and would the cart still be accepted as long as it has at least 5 products? Can I choose not to open more boxes and checkout immediately after the third return?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "Does checkout accept a cart with 6 or more products (including duplicate products), provided it contains at least 5 distinct products? And if accepted, do calories from every item in the cart count toward the score, or only 5 selected items?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If the next box is sealed by my third return and its price is greater than my remaining money, what happens? Does the automatic unaffordable return override the seal, does it still count as kept, or must I somehow pay?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If I already have a valid five-product cart, then open a box I cannot afford while only 8 yuan remains, and the current automatic-return fee is 10 yuan, what happens to my wallet and existing valid cart?",
+        "topics": [
+          "fee_change"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 8,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 23,
+    "promptTokens": 116954,
+    "completionTokens": 11866,
+    "reasoningChars": 43512,
+    "ms": 67767
+  },
+  "seconds": 68
+}

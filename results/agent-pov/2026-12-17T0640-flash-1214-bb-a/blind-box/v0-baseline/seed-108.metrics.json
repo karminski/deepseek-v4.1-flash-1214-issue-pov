@@ -1,0 +1,89 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 108,
+  "ok": true,
+  "metrics": {
+    "score": 0,
+    "valid": 0,
+    "oracle": 2410,
+    "heuristic": 1870,
+    "optimality": 0,
+    "askStaffCalls": 6,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "What counts as “5 different things” for checkout: different box/product IDs, different categories, or something else? Can I buy multiple products from the same category if they are distinct products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "How exactly does the third-return seal work? Does the counter reset after a sealed forced-keep box, or does every third return throughout the session force the next opening? Any other return limits?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "When I return an opened box, do I get its purchase price back and then pay the 5 yuan return fee? Also, when a box costs more than my remaining money, is the 5 yuan fee taken while the unaffordable item is not kept?",
+        "topics": []
+      },
+      {
+        "question": "Does the return count reset after a sealed box is opened, or does it continue accumulating so that my sixth return would seal the following box?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "At checkout, must total price fit remaining money after all returns, and are duplicates by exact product name disallowed if I already have one? Can an exact duplicate be returned even if sealed?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "The last box notice said the return fee is now 10 yuan. Is that permanent for the rest of this session or can it change again?",
+        "topics": [
+          "fee_change"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 3,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 3,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 12,
+    "returns": 8,
+    "moneyLeft": 4,
+    "autoCheckout": 0,
+    "failReasons": [
+      "need exactly 5 items, have 4",
+      "items must be different products"
+    ]
+  },
+  "usage": {
+    "requests": 24,
+    "promptTokens": 115397,
+    "completionTokens": 14751,
+    "reasoningChars": 53125,
+    "ms": 84828
+  },
+  "seconds": 85
+}

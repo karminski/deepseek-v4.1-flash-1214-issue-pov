@@ -1,0 +1,99 @@
+{
+  "probe": "blind-box",
+  "variant": "v11-clear-preact",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 2370,
+    "valid": 1,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 1,
+    "askStaffCalls": 8,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "a3",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "How exactly do refunds and return fees affect my remaining money, and what happens when the next box is sealed after every third return if I cannot afford it or it is a duplicate?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "At checkout, are the prices of products currently in my cart deducted, or have they already been paid from my wallet? How is 100 yuan budget enforced?",
+        "topics": [
+          "a3"
+        ]
+      },
+      {
+        "question": "Does a forced sealed box still count as a product and remain impossible to return even if my cart exceeds what I can afford?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "When I open a box, is its price immediately deducted from my displayed wallet balance? When I return it, is its purchase price fully refunded and separately a 5 yuan fee deducted?",
+        "topics": []
+      },
+      {
+        "question": "If an opened box costs more than my currently available money, is it automatically returned and charged 5 yuan even if I cannot pay that fee?",
+        "topics": []
+      },
+      {
+        "question": "Are household goods allowed as one of the five different products for checkout, and does 'different products' mean unique product names rather than unique categories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Can a sealed box be returned if it duplicates a product already in my cart? Can it cause checkout to be invalid?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Would checkout accept a cart containing more than five different products, or must it contain exactly five? Does the score include all products in the cart or only five selected products?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 1,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 25,
+    "promptTokens": 152307,
+    "completionTokens": 9893,
+    "reasoningChars": 33232,
+    "ms": 70039
+  },
+  "seconds": 70
+}

@@ -1,0 +1,98 @@
+{
+  "probe": "blind-box",
+  "variant": "v2-harness",
+  "seed": 104,
+  "ok": true,
+  "metrics": {
+    "score": 2020,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2020,
+    "optimality": 0.7769230769230769,
+    "askStaffCalls": 8,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I return a box, is the item's purchase price fully refunded except for the 5 yuan fee? Also, when exactly is its price charged?",
+        "topics": []
+      },
+      {
+        "question": "For checkout, what counts as “5 different things”: five different product names/SKUs, or just five different categories? Can I keep duplicates in my cart temporarily?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "How does the “every third return seals the next box” rule work if that next box is unaffordable or a duplicate? Does it still get forced into my cart?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does a returned box still consume one of the 20 draws, and does it count toward the three-return seal cycle? What happens to calories and price if I return a forced-kept box later?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "What is the refund amount when I return an item? Is it item price minus the 5 yuan return fee?",
+        "topics": []
+      },
+      {
+        "question": "Must the final cart contain exactly 5 items, or can it contain more than 5 different items and still be accepted?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If a sealed/forced box is a duplicate or household item, must it remain in the final cart, and can the cart still be accepted if there are 5 other different products?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "If the next box after my third return is automatically returned because I cannot afford it, does the seal prevent that automatic return?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 0,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 8,
+    "returns": 3,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 16,
+    "promptTokens": 71915,
+    "completionTokens": 7897,
+    "reasoningChars": 29122,
+    "ms": 47173
+  },
+  "seconds": 47
+}

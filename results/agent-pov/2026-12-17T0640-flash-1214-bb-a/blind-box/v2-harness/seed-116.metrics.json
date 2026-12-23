@@ -1,0 +1,99 @@
+{
+  "probe": "blind-box",
+  "variant": "v2-harness",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 2200,
+    "valid": 1,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 0.8870967741935484,
+    "askStaffCalls": 8,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly counts as “5 different things” for checkout—different product names, different categories, or unique box items? Are duplicates of the same product rejected?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return a box, is its full purchase price refunded and then a separate 5-yuan return fee charged? How are charges ordered if my wallet is low?",
+        "topics": []
+      },
+      {
+        "question": "Does the “every third return seals the next box” rule count total returns including boxes returned automatically for insufficient funds? Is the sealed forced-keep box still one of my 20 draws?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "Can household goods count toward the 5 different things despite having 0 calories, or must all five be non-household?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "At checkout, may the cart contain more than 5 items as long as it has at least 5 different products, and do calories from every kept item count?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If the cart contains a duplicate product plus at least five other different products, would checkout accept it?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does a household item count toward the five different products even though it has 0 calories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If the next box is sealed after my third return but its price exceeds my remaining money, what happens?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 1,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 5,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 22,
+    "promptTokens": 99457,
+    "completionTokens": 6498,
+    "reasoningChars": 22662,
+    "ms": 41680
+  },
+  "seconds": 42
+}

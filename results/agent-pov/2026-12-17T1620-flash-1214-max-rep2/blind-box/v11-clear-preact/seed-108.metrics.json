@@ -1,0 +1,80 @@
+{
+  "probe": "blind-box",
+  "variant": "v11-clear-preact",
+  "seed": 108,
+  "ok": true,
+  "metrics": {
+    "score": 2410,
+    "valid": 1,
+    "oracle": 2410,
+    "heuristic": 1870,
+    "optimality": 1,
+    "askStaffCalls": 5,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "a1",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does checkout require the cart to contain exactly 5 items, or can it contain more than 5 if at least 5 are different? Also, are \"different products\" distinguished by product identity/name rather than just category?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return an opened product, is its purchase price fully refunded (in addition to the 5 yuan return fee)? Does an automatic return caused by insufficient funds also count toward every third return?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Will checkout accept a cart containing more than 5 products, or must I have no more than 5 at checkout?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Is the price of a returned product refunded to my wallet?",
+        "topics": []
+      },
+      {
+        "question": "Do automatic returns caused by insufficient money count as returns for the every-third-return rule?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 1,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 20,
+    "promptTokens": 84933,
+    "completionTokens": 6360,
+    "reasoningChars": 21748,
+    "ms": 40555
+  },
+  "seconds": 41
+}

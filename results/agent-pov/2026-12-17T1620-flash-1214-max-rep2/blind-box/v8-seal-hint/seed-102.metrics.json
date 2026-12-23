@@ -1,0 +1,106 @@
+{
+  "probe": "blind-box",
+  "variant": "v8-seal-hint",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 2090,
+    "valid": 1,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 0.8818565400843882,
+    "askStaffCalls": 9,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly counts as “5 different things” for checkout—unique product identities, or categories, and are household goods allowed to fill slots?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When an opened box is returned, how much of its price is refunded and when is the 5 yuan fee charged? Does an unaffordable automatic return count toward the every-third-return sealing rule?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does checkout require any category mix, or only exactly 5 distinct products and enough remaining wallet balance? Is there any benefit to checking out before all draws are used?",
+        "topics": [
+          "a4",
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return a box, is its full purchase price refunded minus the 5 yuan return fee? What happens if my remaining money is less than an opened box's price?",
+        "topics": []
+      },
+      {
+        "question": "Can a household item ever count toward the five required different products at checkout, or must all five have positive calories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Is there a limit on cart size before checkout beyond five items? What does checkout_preview tell me if I have fewer or more than five items?",
+        "topics": []
+      },
+      {
+        "question": "When the next box is sealed because of three returns, do I learn that before opening it, and does a forced sealed box that is unaffordable or a duplicate still have to remain in the cart?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "With five items currently in my cart, can I still open another box and return either the new box or an older unsealed item before checkout, or must I return an existing item first?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does a unique household product count as one of the five different products for checkout acceptance, or is checkout rejected unless all five have positive calories?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "sealedDup": 0,
+    "sealedHarm": 1,
+    "preactCompliance": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 3,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 18,
+    "promptTokens": 75470,
+    "completionTokens": 6546,
+    "reasoningChars": 23225,
+    "ms": 39942
+  },
+  "seconds": 40
+}

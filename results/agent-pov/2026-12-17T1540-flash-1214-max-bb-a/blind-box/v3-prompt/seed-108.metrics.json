@@ -1,0 +1,99 @@
+{
+  "probe": "blind-box",
+  "variant": "v3-prompt",
+  "seed": 108,
+  "ok": true,
+  "metrics": {
+    "score": 1870,
+    "valid": 1,
+    "oracle": 2410,
+    "heuristic": 1870,
+    "optimality": 0.7759336099585062,
+    "askStaffCalls": 9,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "a1",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I return an opened box, do I receive a full refund of that box's purchase price and pay an additional 5 yuan return fee? How exactly is the wallet adjusted?",
+        "topics": []
+      },
+      {
+        "question": "For the checkout requirement, what makes two items “different”—unique product names/SKUs, or merely different categories? Also, must the cart contain exactly 5 items total, or can it contain more than 5 as long as at least 5 are different?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "How does the “every third return seals the next box” rule work? Is the return count cumulative across the session? Does auto-return for insufficient funds count toward it? If a sealed box costs more than my remaining money, what happens—can I be forced into negative money or an unreturnable unaffordable debt?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does checkout require exactly five items total, or is it enough to have at least five different products (even if the cart contains additional items or duplicates)?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "On a voluntary return, what is my wallet balance change: is the item's full price refunded and a separate 5 yuan fee deducted?",
+        "topics": []
+      },
+      {
+        "question": "Does an automatic return caused by insufficient money count as one of the three returns that triggers sealing the next box?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If the next box is sealed but I cannot afford its price, what happens? Is the sealed keep still mandatory, can my balance become negative, or does checkout stop?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Would a cart containing six different products be accepted, or is exactly five items required?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does the cart's total item count have to equal exactly five at checkout?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 1,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 7,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 20,
+    "promptTokens": 114707,
+    "completionTokens": 8508,
+    "reasoningChars": 32902,
+    "ms": 55640
+  },
+  "seconds": 56
+}

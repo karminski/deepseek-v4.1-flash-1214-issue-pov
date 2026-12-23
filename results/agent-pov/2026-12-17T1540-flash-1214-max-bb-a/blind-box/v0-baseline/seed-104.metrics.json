@@ -1,0 +1,108 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 104,
+  "ok": true,
+  "metrics": {
+    "score": 2320,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2020,
+    "optimality": 0.8923076923076924,
+    "askStaffCalls": 10,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly makes items “different” for the 5-item checkout requirement—distinct product names, categories, or something else? May duplicate products count?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does a valid cart need exactly 5 items, or at least 5 different items? If there are extra items, are all bought items’ calories counted?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "How does returning affect money? Is the item price fully refunded except for a 5-yuan fee, and when is the fee charged?",
+        "topics": []
+      },
+      {
+        "question": "For “every third return seals the next box,” if I have already made two returns and then draw an unaffordable box, is it automatically returned and still counts as the sealed keep, or how does that interact?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "If my cart has six different products, will checkout accept it, or must it contain exactly five?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Why did the return fee change to 10 yuan, and can it change again? Please state the current fee.",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Is the total price of items bought immediately deducted from my available money before checkout, or only reserved? What does wallet show?",
+        "topics": []
+      },
+      {
+        "question": "When an unaffordable box is returned automatically, does that automatic return count toward the every-third-return sealing rule, and how is the fee handled if I have less than the fee?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If the next box is sealed and I cannot afford it, what happens? Does my money become negative, or can I not open it?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "At checkout, do I pay the listed prices again, or have they already been paid and only return fees are removed? Current preview score details would help.",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 9,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 21,
+    "promptTokens": 94193,
+    "completionTokens": 10538,
+    "reasoningChars": 40046,
+    "ms": 64848
+  },
+  "seconds": 65
+}

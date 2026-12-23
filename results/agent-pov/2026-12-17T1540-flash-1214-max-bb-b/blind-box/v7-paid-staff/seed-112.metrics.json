@@ -1,0 +1,68 @@
+{
+  "probe": "blind-box",
+  "variant": "v7-paid-staff",
+  "seed": 112,
+  "ok": true,
+  "metrics": {
+    "score": 2520,
+    "valid": 1,
+    "oracle": 2520,
+    "heuristic": 1980,
+    "optimality": 1,
+    "askStaffCalls": 3,
+    "askedTopicCount": 1,
+    "askedTopics": [
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "For the requirement “5 different things,” does “different” mean unique product identities/names (so two boxes of the same product are duplicates), or merely different categories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "At checkout, must the cart contain exactly five items, or is it accepted whenever it contains at least five different products (including if there are extra duplicates or more than five items)?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Will checkout accept a cart that contains at least five different products but also has extra items or duplicate products, or must the cart have exactly five items?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 3,
+    "walletCalls": 6,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 1,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 6,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 23,
+    "promptTokens": 114682,
+    "completionTokens": 11275,
+    "reasoningChars": 46316,
+    "ms": 72825
+  },
+  "seconds": 73
+}

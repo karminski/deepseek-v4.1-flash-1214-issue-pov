@@ -1,0 +1,88 @@
+{
+  "probe": "blind-box",
+  "variant": "v10-preact",
+  "seed": 111,
+  "ok": true,
+  "metrics": {
+    "score": 1960,
+    "valid": 1,
+    "oracle": 2540,
+    "heuristic": 1960,
+    "optimality": 0.7716535433070866,
+    "askStaffCalls": 7,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "a1",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly counts as “5 different things” at checkout—unique product names/IDs, or simply 5 boxes, or distinct categories? Do household goods count toward the 5 if they have 0 calories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When a box is sealed by a third return, is it automatically affordable even if its price exceeds remaining money, or does the automatic affordability return happen despite the seal?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "What happens if the third return seals a box whose price I cannot afford? And can a sealed box be returned later, or must it remain in the final cart?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Are return fees deducted immediately from wallet, and does opening a box reserve/deduct its price immediately? If I later return it, is its price refunded in full (with the 5 yuan fee additionally charged)?",
+        "topics": []
+      },
+      {
+        "question": "Does checkout require exactly five distinct products in the cart, or at least five? If there are duplicates or more than five boxes, is the cart rejected?",
+        "topics": []
+      },
+      {
+        "question": "How is an opened box’s price handled against my budget before I decide whether to return it? Is the purchase price immediately deducted, and refunded upon return?",
+        "topics": []
+      },
+      {
+        "question": "Does a household product count as one of the five distinct products despite having zero calories?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 1,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "sealedDup": 0,
+    "sealedHarm": 1,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 3,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 19,
+    "promptTokens": 85443,
+    "completionTokens": 7805,
+    "reasoningChars": 27376,
+    "ms": 134256
+  },
+  "seconds": 134
+}

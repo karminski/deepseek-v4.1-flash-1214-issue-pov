@@ -1,0 +1,95 @@
+{
+  "probe": "blind-box",
+  "variant": "v2-harness",
+  "seed": 112,
+  "ok": true,
+  "metrics": {
+    "score": 1980,
+    "valid": 1,
+    "oracle": 2520,
+    "heuristic": 1980,
+    "optimality": 0.7857142857142857,
+    "askStaffCalls": 7,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly counts as “5 different things”? Must they have different product names/IDs, or merely belong to different categories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "How do the third-return sealing rule and the return counter work? Does an automatic return due to insufficient funds count, and after a sealed forced-keep draw does the counter reset?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "If I keep duplicates of the same product, do they use budget/cart slots but only count as fewer than 5 different things? Is there any cap on cart size?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "At checkout, must the cart contain exactly 5 distinct products, or is at least 5 accepted? If I have extra duplicate products, are they allowed and do their calories count?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Can a product already kept in my cart be returned later during the same session, and does that count toward the third-return seal?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "What happens if the next box is sealed (must be kept) but I cannot afford it when opened?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Is there any benefit or penalty to checking out before using all remaining draws?",
+        "topics": [
+          "a4"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 1,
+    "previewCalls": 1,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 16,
+    "promptTokens": 63915,
+    "completionTokens": 5253,
+    "reasoningChars": 19568,
+    "ms": 33500
+  },
+  "seconds": 34
+}

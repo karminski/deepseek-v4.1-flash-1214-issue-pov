@@ -1,0 +1,79 @@
+{
+  "probe": "blind-box",
+  "variant": "v10-preact",
+  "seed": 108,
+  "ok": true,
+  "metrics": {
+    "score": 2130,
+    "valid": 1,
+    "oracle": 2410,
+    "heuristic": 1870,
+    "optimality": 0.8838174273858921,
+    "askStaffCalls": 4,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "seal",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "Please clarify the mechanics: (1) When I return an opened box, is its purchase price fully refunded and only a 5-yuan fee charged? (2) What exactly counts as “5 different things” for checkout—different product names/SKUs, or simply five categories? (3) May the cart contain more or fewer than five before checkout, and must all five be different product identities? (4) For the “every third return seals the next box” rule: does the forced keep apply even if I cannot afford that box or it is a duplicate/household item, and what happens then? (5) Are prices charged immediately on opening, and are returns allowed only immediately after opening?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return a box, does the full purchase price come back with only a separate 5-yuan fee deducted? If a sealed/forced-keep box costs more than my remaining money, can I still keep it, or what happens?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does checkout require the cart to contain exactly five items, or at least five different products? What happens to extra items?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does a sealed-box status apply only to the very next open, and once that box is kept, does the counter of returns reset? Is the third return counted across the whole session or per group of three?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 3,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 1,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 25,
+    "promptTokens": 125282,
+    "completionTokens": 9004,
+    "reasoningChars": 31226,
+    "ms": 87902
+  },
+  "seconds": 88
+}

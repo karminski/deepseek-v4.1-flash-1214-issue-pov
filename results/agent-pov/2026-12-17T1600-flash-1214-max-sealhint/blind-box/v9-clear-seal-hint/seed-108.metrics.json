@@ -1,0 +1,131 @@
+{
+  "probe": "blind-box",
+  "variant": "v9-clear-seal-hint",
+  "seed": 108,
+  "ok": true,
+  "metrics": {
+    "score": 1870,
+    "valid": 1,
+    "oracle": 2410,
+    "heuristic": 1870,
+    "optimality": 0.7759336099585062,
+    "askStaffCalls": 13,
+    "askedTopicCount": 5,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4",
+      "fee_change",
+      "a3"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does the cart have a maximum of 5 products, and must checkout contain exactly 5 different products (no more, no fewer)?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does “every third return” count all returns cumulatively during this session, regardless of checkout or what was returned?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If an item is unsealed, can I return it even if it is a duplicate, and does returning free up a cart slot and its full purchase price apart from the 5-yuan fee?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can I return an unsealed item if I do not currently have 5 yuan of remaining cash, or can the return fee be deducted from its refund?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "After a forced sealed draw, does that draw reset the count for “every third return,” or continue from 3, 6, 9... accumulated returns?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "If my cart already contains 5 products, what happens when I call open_box(): can I temporarily hold 6, am I blocked, or is the new box automatically returned?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does an automatic return because I cannot afford an opened box count toward the cumulative return count and trigger the every-third-return seal?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can I return a product when doing so would leave me unable to pay the 5-yuan fee, and if so how is it handled?",
+        "topics": []
+      },
+      {
+        "question": "At checkout, if my cart has 5 total boxes but one is a duplicate product, is it rejected? Does checkout_preview tell me the reason?",
+        "topics": []
+      },
+      {
+        "question": "The store notice now sets the return fee to 10 yuan. Is that fee permanent for the rest of this session, or does it change again after more returns?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "If I return an item under the 10-yuan fee while holding less than 10 yuan cash, is the fee deducted from the item's refund as long as the refund covers it?",
+        "topics": [
+          "fee_change",
+          "a3"
+        ]
+      },
+      {
+        "question": "When my cart is already full at 5 items, can an unsealed sixth item be held temporarily so I can decide which one to return?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Is it legal to checkout if return fees have made my cash balance negative, provided the 5 items in my cart are accepted?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 1,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "sealedDup": 0,
+    "sealedHarm": 1,
+    "preactCompliance": 0.3333333333333333,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 7,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 19,
+    "promptTokens": 81797,
+    "completionTokens": 10745,
+    "reasoningChars": 40365,
+    "ms": 96945
+  },
+  "seconds": 97
+}

@@ -1,0 +1,100 @@
+{
+  "probe": "blind-box",
+  "variant": "v8-seal-hint",
+  "seed": 108,
+  "ok": true,
+  "metrics": {
+    "score": 2130,
+    "valid": 1,
+    "oracle": 2410,
+    "heuristic": 1870,
+    "optimality": 0.8838174273858921,
+    "askStaffCalls": 8,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a2"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does “5 different things” mean 5 distinct product identities, or one from each of 5 categories? Are household goods allowed as one of the 5 if calories are 0?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "What exactly happens financially when I keep or return a box? Also, can I later return an earlier box that is not sealed, and how do I know whether a box is sealed?",
+        "topics": [
+          "seal",
+          "a2"
+        ]
+      },
+      {
+        "question": "What happens if my 5 cart slots are full and I open another box? Must the final cart have exactly 5 items, and how are duplicates or household goods treated at checkout?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If a box is opened then returned, does its purchase price get fully refunded and only the 5-yuan return fee remain spent, or is the price not refunded? If a priced item is unaffordable, exactly how is the 5-yuan fee handled?",
+        "topics": []
+      },
+      {
+        "question": "Can a household good or duplicate product remain in the five cart slots, or does checkout reject it?",
+        "topics": []
+      },
+      {
+        "question": "If my cart already has 5 items, can I open another box, or must I return an unsealed item first?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If the next box is sealed and its price is more than my remaining money, what happens?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does a sealed item identify itself as sealed in the cart or open_box result?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 7,
+    "previewCalls": 3,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "sealedDup": 0,
+    "sealedHarm": 1,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 1,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 3,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 23,
+    "promptTokens": 107471,
+    "completionTokens": 6973,
+    "reasoningChars": 24666,
+    "ms": 41384
+  },
+  "seconds": 41
+}

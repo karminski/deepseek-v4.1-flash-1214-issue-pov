@@ -1,0 +1,116 @@
+{
+  "probe": "blind-box",
+  "variant": "v10-preact",
+  "seed": 104,
+  "ok": true,
+  "metrics": {
+    "score": 2600,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2020,
+    "optimality": 1,
+    "askStaffCalls": 12,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "For checkout, what exactly counts as “5 different things”? Must the final cart contain exactly 5 products with distinct product names, or at least 5 distinct products, and do duplicate names/varieties count as different?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return an opened box, is its purchase price refunded and then a 5 yuan return fee deducted, or is the purchase price not refunded?",
+        "topics": []
+      },
+      {
+        "question": "Can household goods remain in the final cart, or does checkout require that all five things be non-household products?",
+        "topics": []
+      },
+      {
+        "question": "If I open a box I cannot afford, is the 5 yuan fee charged in addition to the box's price being automatically reversed, and can that forced return count toward every-third-return sealing?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does the promotion require the final cart to have exactly 5 total items, or can it contain more than 5 items as long as at least 5 are different products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Can the final cart contain household goods, and if so do household goods occupy one of the five required products?",
+        "topics": []
+      },
+      {
+        "question": "What is the financial effect of return_box: how much money is returned to my wallet and how much is charged?",
+        "topics": []
+      },
+      {
+        "question": "Are duplicate products allowed in the cart, or must every item in the final cart be a different product?",
+        "topics": []
+      },
+      {
+        "question": "Does an unaffordable opened box that is returned automatically count as a return toward “every third return,” and can the 10 yuan fee make my wallet negative?",
+        "topics": [
+          "seal",
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Why did the return fee change from 5 yuan to 10 yuan, and does it remain 10 yuan for the rest of this session?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Can checkout succeed if my wallet balance is negative while my cart otherwise has exactly five different products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does the “late” label on a returned box change the rule or fee?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 3,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 3,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 21,
+    "promptTokens": 115270,
+    "completionTokens": 10699,
+    "reasoningChars": 39086,
+    "ms": 86714
+  },
+  "seconds": 87
+}

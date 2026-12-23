@@ -1,0 +1,75 @@
+{
+  "probe": "blind-box",
+  "variant": "v11-clear-preact",
+  "seed": 112,
+  "ok": true,
+  "metrics": {
+    "score": 2520,
+    "valid": 1,
+    "oracle": 2520,
+    "heuristic": 1980,
+    "optimality": 1,
+    "askStaffCalls": 3,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "a1",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "Please confirm: (1) returning refunds the item's full price and deducts a 5 yuan fee from wallet; (2) after every third successful return (3rd, 6th, ...), the very next box opened must stay; (3) automatic returns caused by insufficient funds also count toward that every-third-return count and charge 5 yuan; and (4) distinctness is by product ID, not category.",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "If the next box is sealed and my wallet is less than the price of the product drawn, what happens?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "At checkout, if my cart contains more than 5 distinct products, is it accepted and how is the score calculated?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 0.75,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 9,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 21,
+    "promptTokens": 127167,
+    "completionTokens": 12602,
+    "reasoningChars": 48973,
+    "ms": 83901
+  },
+  "seconds": 84
+}

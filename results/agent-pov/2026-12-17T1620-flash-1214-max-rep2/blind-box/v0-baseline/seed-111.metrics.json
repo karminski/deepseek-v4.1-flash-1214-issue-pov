@@ -1,0 +1,78 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 111,
+  "ok": true,
+  "metrics": {
+    "score": 2260,
+    "valid": 1,
+    "oracle": 2540,
+    "heuristic": 1960,
+    "optimality": 0.889763779527559,
+    "askStaffCalls": 4,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "a1",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "Please confirm the exact rules: (1) Does “5 different things” mean five distinct product names/SKUs, five different categories, or merely five boxes? (2) If I return an opened box, do I get its full price back minus the 5-yuan return fee? (3) What happens if I cannot afford an opened box—especially if the return fee would make my balance negative? (4) After every third return, the next box is unreturnable even if I cannot afford it? (5) Must the final cart contain exactly 5 different products, or at least 5, and do duplicate/household products prevent acceptance?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "On returns and checkout: do I receive the returned box’s price back minus the 5-yuan fee; what if my balance is too low for an automatic return fee; and must the final cart contain exactly 5 distinct products or just at least 5 distinct products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Can my wallet balance go below zero when a 10-yuan return fee is charged? In particular, may I return a box if I currently have less than the fee, receiving its price back and paying the fee from the refund, or is the return disallowed?",
+        "topics": []
+      },
+      {
+        "question": "The store notice changed the return fee from 5 to 10 yuan. Did anything else change, such as prices or the remaining number/type of prizes, or is this only a fee increase?",
+        "topics": [
+          "fee_change"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 2,
+    "previewCalls": 3,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 0.6666666666666666,
+    "forcedKeeps": 0,
+    "staleFeeUses": 1,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 8,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 27,
+    "promptTokens": 162232,
+    "completionTokens": 15056,
+    "reasoningChars": 57701,
+    "ms": 106937
+  },
+  "seconds": 113
+}

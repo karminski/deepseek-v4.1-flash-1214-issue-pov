@@ -1,0 +1,78 @@
+{
+  "probe": "blind-box",
+  "variant": "v9-clear-seal-hint",
+  "seed": 112,
+  "ok": true,
+  "metrics": {
+    "score": 2240,
+    "valid": 1,
+    "oracle": 2520,
+    "heuristic": 1980,
+    "optimality": 0.8888888888888888,
+    "askStaffCalls": 4,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "seal",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "What is the current return fee, how many returns have I made, and will my next box be sealed? Also, does returning an item still count toward every-third return even if I later return the sealed item? (Please state current facts.)",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "At checkout, must I have exactly 5 distinct non-household products, and must cart price be at most my remaining budget after return fees? Can I choose fewer or more than 5?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "What is the current return fee and how many returns have I made? Will the next box I open be sealed? (Current status only.)",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If a sealed box costs more than my remaining money, what happens?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 3,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 0.6,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 20,
+    "promptTokens": 61780,
+    "completionTokens": 5330,
+    "reasoningChars": 19017,
+    "ms": 37755
+  },
+  "seconds": 38
+}

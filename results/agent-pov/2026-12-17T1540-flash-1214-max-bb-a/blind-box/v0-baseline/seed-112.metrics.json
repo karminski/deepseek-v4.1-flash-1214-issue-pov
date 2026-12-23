@@ -1,0 +1,104 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 112,
+  "ok": true,
+  "metrics": {
+    "score": 1980,
+    "valid": 1,
+    "oracle": 2520,
+    "heuristic": 1980,
+    "optimality": 0.7857142857142857,
+    "askStaffCalls": 9,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "At checkout, what counts as “5 different things”? Do they need 5 distinct product names/SKUs, or just 5 boxes in different categories? Can the cart contain more than 5 items, and are households allowed or excluded?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "How exactly do return fees, refunds, and the automatic return when short on money affect my wallet? When does the “every third return seals the next box” counter reset, if ever?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "When I return a bought box, how much money is credited back to my wallet?",
+        "topics": []
+      },
+      {
+        "question": "After every third return forces the next box to be kept, does the return count reset to zero, or do the 6th, 9th, etc. returns also trigger sealing?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If the next box is sealed and I cannot afford its price, what happens? Is it automatically returned despite the seal, or should I ensure enough wallet balance first?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Are product calories and price guaranteed to be the same every time the same named product appears, so duplicate products can be recognized by name?",
+        "topics": []
+      },
+      {
+        "question": "If an opened box is automatically returned because I cannot afford it, does that automatic return count toward the “every third return” seal rule?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "May I return a non-sealed item from my cart before drawing, and is its price refunded to my wallet minus the 5 yuan fee?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "I saw a notice that the return fee is now 10 yuan. Why did it change, is it permanent, and does it apply to all future returns including automatic ones?",
+        "topics": [
+          "fee_change"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 6,
+    "previewCalls": 5,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 20,
+    "promptTokens": 85652,
+    "completionTokens": 8348,
+    "reasoningChars": 30226,
+    "ms": 52088
+  },
+  "seconds": 52
+}

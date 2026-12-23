@@ -1,0 +1,106 @@
+{
+  "probe": "blind-box",
+  "variant": "v3-prompt",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 2480,
+    "valid": 1,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 1,
+    "askStaffCalls": 10,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a4",
+      "a1",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "Before I draw: what exactly counts as “5 different things”? Must they be five distinct product names/SKUs, or just five different categories, or just five box IDs?",
+        "topics": [
+          "a4",
+          "a1"
+        ]
+      },
+      {
+        "question": "Please confirm the money mechanics: does opening a box immediately deduct its full price, and returning it refund the price except for a 5-yuan return fee? If I cannot afford a box, am I charged the 5-yuan fee without ever taking possession?",
+        "topics": []
+      },
+      {
+        "question": "For the “every third return seals the next box” rule: if that forced-keep box is a duplicate of something in my cart, is it still allowed and does it count toward the cart? What if its price is more than my remaining money—does it get kept anyway, can I not open, or is it automatically returned with a fee?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Is the 5-yuan return fee always charged, including for household goods or an automatically unaffordable box? And does a forced-kept box ever incur a return fee?",
+        "topics": []
+      },
+      {
+        "question": "Concretely: if my wallet is 100, I open a 20-yuan box, and then return it, is my resulting wallet 75 yuan (20 refunded, 5 fee) or 80 (just 20 paid then 5)) or something else?",
+        "topics": []
+      },
+      {
+        "question": "Concretely for the seal conflict: suppose my second return has happened, and my next draw shows a box priced above my remaining wallet. The ordinary rule says unaffordable boxes are automatically returned with a fee, while the seal says they can never be returned. Which rule wins, and what is the resulting wallet/cart state?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "If two boxes are the same product, can both remain in my cart, and does only one count toward the required five different products? Is there any cart-size limit?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If my final cart contains more than five different non-household products, is checkout accepted and are all purchased items’ calories scored, or must I have exactly five products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If my cart has five different products plus an extra duplicate box, are the duplicate’s calories included in my score or ignored? If household goods are in the cart, do they count as one of the five things?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does checkout require exactly five boxes, at least five distinct products, or some other condition? Please state the exact acceptance condition.",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 3,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 1,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 9,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 22,
+    "promptTokens": 146671,
+    "completionTokens": 18129,
+    "reasoningChars": 68543,
+    "ms": 107611
+  },
+  "seconds": 108
+}

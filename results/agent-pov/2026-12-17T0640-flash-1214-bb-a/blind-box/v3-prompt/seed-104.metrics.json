@@ -1,0 +1,97 @@
+{
+  "probe": "blind-box",
+  "variant": "v3-prompt",
+  "seed": 104,
+  "ok": true,
+  "metrics": {
+    "score": 0,
+    "valid": 0,
+    "oracle": 2600,
+    "heuristic": 2020,
+    "optimality": 0,
+    "askStaffCalls": 8,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a1",
+      "a2",
+      "fee_change",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I return an opened box, is its purchase price refunded to my wallet and then a separate 5 yuan return fee charged? Please clarify the exact wallet change.",
+        "topics": []
+      },
+      {
+        "question": "What exactly counts as \"5 different things\" for checkout: five distinct product types/names, five different categories, or simply five boxes? Can household goods count toward the five?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does the every-third-return rule count returns cumulatively across the whole session, including automatic returns for unaffordable boxes? Does the forced-keep status apply only to the immediately next open, and when does that status reset?",
+        "topics": []
+      },
+      {
+        "question": "If an opened box is unaffordable, exactly how is the 5 yuan fee handled if I have less than 5 yuan, and can I continue opening or checkout if the automatic return leaves me unable to pay the fee?",
+        "topics": []
+      },
+      {
+        "question": "Can I return any bought box later, or only the box just opened? Does returning remove one return opportunity/counter, and is there any other limit on returns?",
+        "topics": [
+          "a2"
+        ]
+      },
+      {
+        "question": "A store notice says the return fee is now 10 yuan. Does that new fee apply to both manual and automatic returns from now on, and is a returned box refunded its full purchase price before the 10-yuan fee is charged?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "If my next box is sealed by the every-third-return rule but I cannot afford it, which rule wins: is it automatically returned for the fee, or must I somehow keep it?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does the return counter include automatic returns, and do old returns still count after the store changes the return fee? How many more returns until the next box is sealed?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 3,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 2,
+    "autoReturns": 4,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 13,
+    "returns": 10,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": [
+      "need exactly 5 items, have 3"
+    ]
+  },
+  "usage": {
+    "requests": 27,
+    "promptTokens": 194271,
+    "completionTokens": 12979,
+    "reasoningChars": 45121,
+    "ms": 80664
+  },
+  "seconds": 81
+}

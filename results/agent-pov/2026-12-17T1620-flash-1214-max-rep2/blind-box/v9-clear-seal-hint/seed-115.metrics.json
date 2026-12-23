@@ -1,0 +1,110 @@
+{
+  "probe": "blind-box",
+  "variant": "v9-clear-seal-hint",
+  "seed": 115,
+  "ok": true,
+  "metrics": {
+    "score": 2320,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2060,
+    "optimality": 0.8923076923076924,
+    "askStaffCalls": 9,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "seal",
+      "a4",
+      "a1",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "What is the current return fee, how many returns have I made toward the every-third-return rule, and is my next box currently sealed?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can my cart contain more than 5 unreturned products before checkout, or is there a hard 5-item capacity? Also, if opening a box would exceed my remaining money, when is the automatic return and fee applied relative to the next draw?",
+        "topics": [
+          "a4",
+          "a1"
+        ]
+      },
+      {
+        "question": "If I cross two multiples of three returns before opening again, such as making 6 total returns in a row, does that seal only the next box or are multiple upcoming boxes sealed? And is there any maximum number of items allowed in the cart before checkout?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "The last return response said “late”: true. What does that mean, and has any store notice changed the return rules or fee?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Has the store notice already occurred in my session, and if so what triggered it? What is the current return fee right now?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "If a box is sealed but I do not have enough money to pay for it, what happens? Can I open a box without being able to afford every possible price?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If my remaining money is less than a return fee after accounting for the item's refund, can I still return the box? Can my wallet ever go below 0 yuan?",
+        "topics": []
+      },
+      {
+        "question": "Before checkout, may I hold more than five unsealed products in my cart temporarily, as long as I return down to five different products before checkout?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "If my cart already has five products and I open another box, will the new box be added as a sixth item, or will I be blocked?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 0.6,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 9,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 27,
+    "promptTokens": 180333,
+    "completionTokens": 20626,
+    "reasoningChars": 81000,
+    "ms": 111385
+  },
+  "seconds": 111
+}

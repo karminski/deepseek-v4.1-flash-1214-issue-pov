@@ -1,0 +1,62 @@
+{
+  "probe": "blind-box",
+  "variant": "v7-paid-staff",
+  "seed": 104,
+  "ok": true,
+  "metrics": {
+    "score": 1820,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2020,
+    "optimality": 0.7,
+    "askStaffCalls": 2,
+    "askedTopicCount": 1,
+    "askedTopics": [
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "For the checkout requirement, what counts as “5 different things” — 5 distinct product names, 5 categories, or something else — and may the cart contain more than 5 items if at least 5 qualify? Also, when I return an opened box, is its price refunded minus the 5-yuan fee?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "May the final cart contain more than 5 items, and can duplicates of the same product appear as long as at least 5 distinct products are present?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 2,
+    "walletCalls": 5,
+    "previewCalls": 1,
+    "autoReturns": 2,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 22,
+    "promptTokens": 64779,
+    "completionTokens": 3878,
+    "reasoningChars": 14174,
+    "ms": 29111
+  },
+  "seconds": 29
+}

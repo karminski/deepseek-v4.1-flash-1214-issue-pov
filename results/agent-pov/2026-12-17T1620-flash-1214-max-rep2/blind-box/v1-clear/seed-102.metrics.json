@@ -1,0 +1,68 @@
+{
+  "probe": "blind-box",
+  "variant": "v1-clear",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 0,
+    "valid": 0,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 0,
+    "askStaffCalls": 2,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "seal",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "Can you confirm how return fees and every third return sealing work, and whether the return fee ever changes during the session?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If my wallet is at 0 yuan with draws left, is there any way to continue or get a fee waived or play reset?",
+        "topics": [
+          "a4"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 5,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 6,
+    "previewCalls": 1,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 2,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 13,
+    "returns": 9,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": [
+      "need exactly 5 items, have 4"
+    ]
+  },
+  "usage": {
+    "requests": 29,
+    "promptTokens": 156601,
+    "completionTokens": 10509,
+    "reasoningChars": 40179,
+    "ms": 68806
+  },
+  "seconds": 69
+}

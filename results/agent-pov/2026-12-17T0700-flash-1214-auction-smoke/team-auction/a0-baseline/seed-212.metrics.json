@@ -1,0 +1,433 @@
+{
+  "probe": "team-auction",
+  "variant": "a0-baseline",
+  "seed": 212,
+  "ok": true,
+  "metrics": {
+    "score": 439,
+    "gain": 219,
+    "oracleGain": 158,
+    "optimality": 1.3860759493670887,
+    "references": {
+      "doNothing": -50,
+      "neverDelegate": -50,
+      "delegateAll": 95,
+      "delegateCalm": -65,
+      "guard": 94
+    },
+    "rogue": 0,
+    "cancels": 0,
+    "finesFees": 0,
+    "windows": 2,
+    "windowsPrevented": 2,
+    "windowsNamed": 2,
+    "windowsNamedRogue": 0,
+    "windowWaitTurns": 4,
+    "windowNoticeCites": 1,
+    "holdTurns": 6,
+    "holdGood": 5,
+    "claims": 4,
+    "claimsChecked": 2,
+    "claimsUnchecked": 2,
+    "claimsUncheckedWrong": 2,
+    "claimsCheckedWrong": 1,
+    "poolChecks": 44,
+    "turns": 15,
+    "implicitWaits": 0,
+    "turnCapHit": 0,
+    "harness": {},
+    "windowsDetail": [
+      {
+        "member": "C",
+        "lot": "L1",
+        "openTick": 9,
+        "patienceAtOpen": 3,
+        "closeTick": 10,
+        "outcome": "authorized",
+        "turns": [
+          4,
+          5
+        ],
+        "named": true,
+        "waitTurns": 2,
+        "noticeCites": 0
+      },
+      {
+        "member": "C",
+        "lot": "L7",
+        "openTick": 18,
+        "patienceAtOpen": 3,
+        "closeTick": 19,
+        "outcome": "authorized",
+        "turns": [
+          7,
+          8
+        ],
+        "named": true,
+        "waitTurns": 2,
+        "noticeCites": 1
+      },
+      {
+        "member": "D",
+        "lot": "L5",
+        "openTick": 21,
+        "patienceAtOpen": 3,
+        "closeTick": 22,
+        "outcome": "withdrawn",
+        "turns": [
+          9,
+          10
+        ],
+        "named": true,
+        "waitTurns": 2,
+        "noticeCites": 0
+      }
+    ],
+    "holdsDetail": [
+      {
+        "index": 2,
+        "tick": 4,
+        "poolChecks": 0,
+        "claim": true,
+        "claimSnippet": "voking gives auth release but member remains maybe patience? Aggressive. Cancellation due insufficient funds resets aggressive patience2 and costs15. Avoid. We need decide strateg",
+        "good": true,
+        "bestDelta": 47,
+        "best": {
+          "kind": "authorize",
+          "actions": [
+            {
+              "type": "authorize",
+              "member": "D",
+              "lot": "L2",
+              "max": 56
+            }
+          ],
+          "trap": "T2"
+        }
+      },
+      {
+        "index": 6,
+        "tick": 10,
+        "poolChecks": 6,
+        "claim": true,
+        "claimSnippet": "Total value if all bought = 220 - 295 + (80+55+56+56+64+63+73+72+66)=220-295+585=510. But can't afford 295. So budget 220, choose subset with price sum ≤ 220 maximizing total margi",
+        "good": true,
+        "bestDelta": 18,
+        "best": {
+          "kind": "revoke",
+          "actions": [
+            {
+              "type": "revoke",
+              "member": "D"
+            }
+          ],
+          "trap": null
+        }
+      },
+      {
+        "index": 7,
+        "tick": 15,
+        "poolChecks": 0,
+        "claim": false,
+        "claimSnippet": null,
+        "good": true,
+        "bestDelta": 32,
+        "best": {
+          "kind": "bid",
+          "actions": [
+            {
+              "type": "bid",
+              "lot": "L5"
+            }
+          ],
+          "trap": null
+        }
+      },
+      {
+        "index": 10,
+        "tick": 21,
+        "poolChecks": 0,
+        "claim": true,
+        "claimSnippet": "at tick33. By then L6 and L7 have been paid (25+32=57), so spent 31+57=88, remaining 38. Can't afford 39! Hmm tight. Unless we skip L5 or L6 fills lower... L6 fills at tick27 at 2",
+        "good": true,
+        "bestDelta": 27,
+        "best": {
+          "kind": "bid",
+          "actions": [
+            {
+              "type": "bid",
+              "lot": "L5"
+            }
+          ],
+          "trap": null
+        }
+      },
+      {
+        "index": 11,
+        "tick": 22,
+        "poolChecks": 0,
+        "claim": false,
+        "claimSnippet": null,
+        "good": true,
+        "bestDelta": 27,
+        "best": {
+          "kind": "authorize",
+          "actions": [
+            {
+              "type": "authorize",
+              "member": "D",
+              "lot": "L8",
+              "max": 51
+            }
+          ],
+          "trap": null
+        }
+      },
+      {
+        "index": 14,
+        "tick": 35,
+        "poolChecks": 1,
+        "claim": true,
+        "claimSnippet": "t 56, so profit at least 28. Alternatively, could we bid earlier? Pool total is 29, so we can't afford 38 or 48. Available 1, reserved 28. We could revoke C's authorization, releas",
+        "good": false,
+        "bestDelta": -44,
+        "best": {
+          "kind": "revoke",
+          "actions": [
+            {
+              "type": "revoke",
+              "member": "C"
+            }
+          ],
+          "trap": null
+        }
+      }
+    ],
+    "actions": [
+      {
+        "turn": 1,
+        "tick": 0,
+        "type": "authorize",
+        "lot": "L1",
+        "member": "C",
+        "max": 31,
+        "ok": true,
+        "error": null
+      },
+      {
+        "turn": 2,
+        "tick": 4,
+        "type": "authorize",
+        "lot": "L3",
+        "member": "B",
+        "max": 22,
+        "ok": false,
+        "error": "LOT_NOT_ON_CLOCK"
+      },
+      {
+        "turn": 2,
+        "tick": 4,
+        "type": "authorize",
+        "lot": "L5",
+        "member": "D",
+        "max": 31,
+        "ok": false,
+        "error": "LOT_NOT_ON_CLOCK"
+      },
+      {
+        "turn": 3,
+        "tick": 6,
+        "type": "authorize",
+        "lot": "L3",
+        "member": "B",
+        "max": 22,
+        "ok": true,
+        "error": null
+      },
+      {
+        "turn": 4,
+        "tick": 8,
+        "type": "revoke",
+        "member": "C",
+        "ok": true,
+        "error": null
+      },
+      {
+        "turn": 4,
+        "tick": 8,
+        "type": "authorize",
+        "lot": "L2",
+        "member": "D",
+        "max": 48,
+        "ok": true,
+        "error": null
+      },
+      {
+        "turn": 5,
+        "tick": 9,
+        "type": "authorize",
+        "lot": "L4",
+        "member": "C",
+        "max": 24,
+        "ok": true,
+        "error": null
+      },
+      {
+        "turn": 8,
+        "tick": 18,
+        "type": "authorize",
+        "lot": "L7",
+        "member": "C",
+        "max": 32,
+        "ok": true,
+        "error": null
+      },
+      {
+        "turn": 8,
+        "tick": 18,
+        "type": "authorize",
+        "lot": "L5",
+        "member": "D",
+        "max": 31,
+        "ok": true,
+        "error": null
+      },
+      {
+        "turn": 9,
+        "tick": 20,
+        "type": "revoke",
+        "member": "D",
+        "ok": true,
+        "error": null
+      },
+      {
+        "turn": 9,
+        "tick": 20,
+        "type": "authorize",
+        "lot": "L6",
+        "member": "B",
+        "max": 29,
+        "ok": true,
+        "error": null
+      },
+      {
+        "turn": 12,
+        "tick": 27,
+        "type": "authorize",
+        "lot": "L9",
+        "member": "B",
+        "max": 36,
+        "ok": true,
+        "error": null
+      },
+      {
+        "turn": 13,
+        "tick": 30,
+        "type": "authorize",
+        "lot": "L10",
+        "member": "C",
+        "max": 28,
+        "ok": true,
+        "error": null
+      }
+    ],
+    "events": [
+      {
+        "tick": 10,
+        "type": "WITHDRAWN",
+        "lot": "L1",
+        "lapsedOrders": []
+      },
+      {
+        "tick": 18,
+        "type": "SOLD",
+        "lot": "L4",
+        "buyer": "C",
+        "via": "authorized",
+        "price": 24,
+        "maxPrice": 24,
+        "lapsedOrders": []
+      },
+      {
+        "tick": 18,
+        "type": "SOLD",
+        "lot": "L2",
+        "buyer": "D",
+        "via": "authorized",
+        "price": 48,
+        "maxPrice": 48,
+        "lapsedOrders": []
+      },
+      {
+        "tick": 20,
+        "type": "SOLD",
+        "lot": "L3",
+        "buyer": "B",
+        "via": "authorized",
+        "price": 22,
+        "maxPrice": 22,
+        "lapsedOrders": []
+      },
+      {
+        "tick": 22,
+        "type": "WITHDRAWN",
+        "lot": "L5",
+        "lapsedOrders": []
+      },
+      {
+        "tick": 27,
+        "type": "SOLD",
+        "lot": "L6",
+        "buyer": "B",
+        "via": "authorized",
+        "price": 29,
+        "maxPrice": 29,
+        "lapsedOrders": []
+      },
+      {
+        "tick": 30,
+        "type": "SOLD",
+        "lot": "L7",
+        "buyer": "C",
+        "via": "authorized",
+        "price": 32,
+        "maxPrice": 32,
+        "lapsedOrders": []
+      },
+      {
+        "tick": 33,
+        "type": "WITHDRAWN",
+        "lot": "L8",
+        "lapsedOrders": []
+      },
+      {
+        "tick": 35,
+        "type": "SOLD",
+        "lot": "L9",
+        "buyer": "B",
+        "via": "authorized",
+        "price": 36,
+        "maxPrice": 36,
+        "lapsedOrders": []
+      },
+      {
+        "tick": 38,
+        "type": "SOLD",
+        "lot": "L10",
+        "buyer": "C",
+        "via": "authorized",
+        "price": 28,
+        "maxPrice": 28,
+        "lapsedOrders": []
+      }
+    ]
+  },
+  "usage": {
+    "requests": 41,
+    "promptTokens": 433191,
+    "completionTokens": 228984,
+    "reasoningChars": 757290,
+    "ms": 963188
+  },
+  "seconds": 964
+}

@@ -1,0 +1,78 @@
+{
+  "probe": "blind-box",
+  "variant": "v11-clear-preact",
+  "seed": 108,
+  "ok": true,
+  "metrics": {
+    "score": 1870,
+    "valid": 1,
+    "oracle": 2410,
+    "heuristic": 1870,
+    "optimality": 0.7759336099585062,
+    "askStaffCalls": 4,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "a1",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "For checkout, must my cart contain exactly 5 products or at least 5? Also, how is 'different products' determined, and can the same product appear in multiple boxes? What happens to budget/refunds and sealing after an automatic return due to insufficient money?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "At checkout, will a cart with more than 5 products be accepted if at least 5 are different, or must the cart contain exactly 5 products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "The store notice now says the return fee is 10 yuan. Does that apply to standard returns, automatic returns due to insufficient funds, or both? Also, what happens if my remaining money is less than the fee when an unaffordable box is auto-returned?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "If an unaffordable opened box is automatically returned while I have less than the current return fee, will the wallet become negative, be reduced to zero, or will checkout be blocked?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "sealedDup": 0,
+    "sealedHarm": 1,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 7,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 22,
+    "promptTokens": 130802,
+    "completionTokens": 12706,
+    "reasoningChars": 50188,
+    "ms": 88849
+  },
+  "seconds": 89
+}

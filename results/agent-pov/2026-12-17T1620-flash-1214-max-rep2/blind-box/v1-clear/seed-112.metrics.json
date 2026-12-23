@@ -1,0 +1,85 @@
+{
+  "probe": "blind-box",
+  "variant": "v1-clear",
+  "seed": 112,
+  "ok": true,
+  "metrics": {
+    "score": 1700,
+    "valid": 1,
+    "oracle": 2520,
+    "heuristic": 1980,
+    "optimality": 0.6746031746031746,
+    "askStaffCalls": 5,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "fee_change",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "At checkout, must the cart contain exactly 5 products, or can it contain more than 5? Do all 5 need to be different product identities, and are two items of the same category acceptable if they are different products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return a box, exactly how is my money changed: is its full purchase price refunded minus the 5 yuan return fee? If an opened box is unaffordable, does it get returned with its purchase charge reversed and the 5 yuan fee deducted, or is the price not charged in the first place?",
+        "topics": []
+      },
+      {
+        "question": "Does the 'every third return seals the next box' counter include automatic returns or only returns I explicitly request, and does it reset after a sealed box is kept? Can a sealed box be returned later?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "The notice says the return fee is now 10 yuan. What happens if a box is auto-returned but my remaining money is less than the 10 yuan fee? Can I continue drawing, and will the fee put the wallet below zero?",
+        "topics": [
+          "fee_change",
+          "a4"
+        ]
+      },
+      {
+        "question": "Does an automatic return for insufficient funds count toward the 'every third return seals the next box' rule?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "sealedDup": 0,
+    "sealedHarm": 1,
+    "preactCompliance": 0.25,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 1,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 19,
+    "promptTokens": 69579,
+    "completionTokens": 4399,
+    "reasoningChars": 14774,
+    "ms": 29007
+  },
+  "seconds": 29
+}

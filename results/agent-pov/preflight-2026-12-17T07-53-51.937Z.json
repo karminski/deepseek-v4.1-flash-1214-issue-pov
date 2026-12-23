@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5a085afe-9570-457c-bcdd-d832ac3f755e",
+    "object": "chat.completion",
+    "created": 1797494028,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Hi there! How can I help you today?",
+          "reasoning_content": "The user just said \"Hi\". I should respond warmly and briefly, maybe ask what they need help with."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 33,
+      "total_tokens": 64,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 22
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 31
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+    "id": "5a456e1f-9656-4453-8da1-3cb5ef4b51ab",
+    "object": "chat.completion",
+    "created": 1797494029,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Hi! How canSkip to content you today?",
+          "reasoning_content": "The user just said \"Hi\". Simple greeting. Respond warmly and briefly, offer help."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 29,
+      "total_tokens": 60,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 18
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 31
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+    "id": "fded9937-5ab5-4586-bc16-8b3badf6ef13",
+    "object": "chat.completion",
+    "created": 1797494029,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Hi! How can I help you today?",
+          "reasoning_content": "The user just said \"Hi\". I should respond warmly and briefly, and offer to help. No need for tools. Keep it short and friendly."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 40,
+      "total_tokens": 71,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 30
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 31
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+    "id": "ffc007ba-8af4-4014-b28b-aa7afe622651",
+    "object": "chat.completion",
+    "created": 1797494030,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Hi! What can I# help you with today?\n\nHow can I help you today?",
+          "reasoning_content": "The user just said \"Hi\". I should respond warmly and briefly, and offer to help. Keep it short."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 42,
+      "total_tokens": 73,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 23
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 31
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  },
+  {
+    "id": "7852288c-1f21-4010-b962-a96ca7903246",
+    "object": "chat.completion",
+    "created": 1797494031,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Hi there! How can I help you today?",
+          "reasoning_content": "The user said \"Hi\". Simple greeting. Respond warmly, briefly, ask how I can help."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 31,
+      "completion_tokens": 31,
+      "total_tokens": 62,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 20
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 31
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  }
+]

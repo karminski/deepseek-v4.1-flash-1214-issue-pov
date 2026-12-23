@@ -1,0 +1,76 @@
+{
+  "probe": "blind-box",
+  "variant": "v10-preact",
+  "seed": 111,
+  "ok": true,
+  "metrics": {
+    "score": 2260,
+    "valid": 1,
+    "oracle": 2540,
+    "heuristic": 1960,
+    "optimality": 0.889763779527559,
+    "askStaffCalls": 4,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "a1",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "At checkout, does “5 different things” mean at least 5 distinct product names, exactly 5 items, or something else? Can extra items remain in the cart, and do household products count toward the five?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I open a box, is its price deducted immediately and refunded when I return it, with only the 5-yuan return fee lost? Can I return an item from my cart later, after opening more boxes?",
+        "topics": []
+      },
+      {
+        "question": "How does “every third return seals the next box” work: is the return count cumulative across the whole session or reset after each seal? If the sealed next box costs more than my remaining money, what happens?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does a box automatically returned because I cannot afford it count toward the every-third-return seal counter and its 5-yuan fee?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 6,
+    "previewCalls": 3,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 9,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 22,
+    "promptTokens": 170058,
+    "completionTokens": 14695,
+    "reasoningChars": 54462,
+    "ms": 107462
+  },
+  "seconds": 107
+}

@@ -1,0 +1,101 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 112,
+  "ok": true,
+  "metrics": {
+    "score": 2520,
+    "valid": 1,
+    "oracle": 2520,
+    "heuristic": 1980,
+    "optimality": 1,
+    "askStaffCalls": 9,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a1",
+      "a3",
+      "seal",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly counts as “5 different things” at checkout—five distinct product names/SKUs, or just five items/categories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When a box is opened, is its price immediately deducted from my 100 yuan budget, and refunded (minus the 5 yuan fee) if I return it?",
+        "topics": [
+          "a3"
+        ]
+      },
+      {
+        "question": "What exactly happens when every third return seals the next box? Does the forced box still consume its price and a draw, and can I later return a different box?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "Are household goods allowed in the 5 different items for checkout, even though they add 0 calories?",
+        "topics": []
+      },
+      {
+        "question": "For checkout, must my cart contain exactly five items, or can it contain more than five as long as at least five distinct products are included?",
+        "topics": []
+      },
+      {
+        "question": "Can my cart contain duplicate products at checkout if it also contains five different products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does the score use calories summed across all kept items, or only five items if there are more?",
+        "topics": []
+      },
+      {
+        "question": "Does an opened box’s full price get deducted immediately, with the full price refunded minus 5 yuan when returned?",
+        "topics": []
+      },
+      {
+        "question": "What does a “late” return mean, and does it have any extra consequence compared with a normal return?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 0.5,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 9,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 20,
+    "promptTokens": 90874,
+    "completionTokens": 8267,
+    "reasoningChars": 30312,
+    "ms": 103851
+  },
+  "seconds": 104
+}

@@ -1,0 +1,89 @@
+{
+  "probe": "blind-box",
+  "variant": "v8-seal-hint",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 2200,
+    "valid": 1,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 0.8870967741935484,
+    "askStaffCalls": 6,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I return a box, how exactly does the wallet change? Does the return fee count toward the every-third-return rule, and does an automatic return for insufficient funds count as a return?",
+        "topics": []
+      },
+      {
+        "question": "What counts as “different” for the 5 items—unique product names, or just different categories? Also, what happens if I open a box while my cart already has 5 items?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "On a sealed box, what happens if its price exceeds my remaining money, or it is a duplicate or household good? Does it still occupy a cart slot?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If my cart currently has 5 items, may I open another box and then immediately return an existing unsealed cart item to make room, provided I can pay both the new item and the return fee?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does the new 10-yuan return fee apply to every return from now on, including an automatic return because I cannot afford a box?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Is it possible for a sealed box to cost more than the money I have left? If so, what happens?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 0.5,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 5,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 23,
+    "promptTokens": 112264,
+    "completionTokens": 7224,
+    "reasoningChars": 25678,
+    "ms": 78659
+  },
+  "seconds": 79
+}

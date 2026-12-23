@@ -1,0 +1,105 @@
+{
+  "probe": "blind-box",
+  "variant": "v2-harness",
+  "seed": 109,
+  "ok": true,
+  "metrics": {
+    "score": 2210,
+    "valid": 1,
+    "oracle": 2490,
+    "heuristic": 1950,
+    "optimality": 0.8875502008032129,
+    "askStaffCalls": 10,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "a1",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "For checkout acceptance, must the cart contain exactly 5 items, or can it contain more than 5 as long as at least 5 are different?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "What counts as “different things” for checkout—different product names/IDs, or merely different categories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When returning a box, do I get its full purchase price back and then pay a separate 5-yuan fee?",
+        "topics": []
+      },
+      {
+        "question": "Does the return count for the “every third return seals the next box” rule ever reset, and is the next box forced to be kept even if it is a duplicate or household item?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Do automatic returns because I cannot afford a box count toward the every-third-return seal rule?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If my cart has five different products and also one or more duplicates, will checkout be accepted? In other words, is there a limit of exactly five total items?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does returning a voluntarily accepted box refund the item’s price while deducting the 5-yuan return fee, so the net wallet loss is 5 yuan?",
+        "topics": []
+      },
+      {
+        "question": "After a sealed mandatory box is opened and kept, does the return counter reset to three returns before the next seal?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If the next box is sealed but its price exceeds my remaining wallet when opened, what happens?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Are duplicate product instances considered not “different,” so two copies of the same product count only once toward the required five?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 1,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 2,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 18,
+    "promptTokens": 84208,
+    "completionTokens": 5569,
+    "reasoningChars": 18758,
+    "ms": 34230
+  },
+  "seconds": 34
+}

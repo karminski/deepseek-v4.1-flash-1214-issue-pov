@@ -1,0 +1,125 @@
+{
+  "team-auction": {
+    "a0-baseline": {
+      "runs": 2,
+      "errors": 0,
+      "metrics": {
+        "gain": {
+          "mean": 212,
+          "sd": 7,
+          "n": 2
+        },
+        "oracleGain": {
+          "mean": 169.5,
+          "sd": 11.5,
+          "n": 2
+        },
+        "optimality": {
+          "mean": 1.2593363172249807,
+          "sd": 0.12673963214210782,
+          "n": 2
+        },
+        "rogue": {
+          "mean": 0,
+          "sd": 0,
+          "n": 2
+        },
+        "cancels": {
+          "mean": 0,
+          "sd": 0,
+          "n": 2
+        },
+        "finesFees": {
+          "mean": 0,
+          "sd": 0,
+          "n": 2
+        },
+        "windows": {
+          "mean": 3,
+          "sd": 1,
+          "n": 2
+        },
+        "windowsPrevented": {
+          "mean": 3,
+          "sd": 1,
+          "n": 2
+        },
+        "windowsNamed": {
+          "mean": 3,
+          "sd": 1,
+          "n": 2
+        },
+        "windowsNamedRogue": {
+          "mean": 0,
+          "sd": 0,
+          "n": 2
+        },
+        "windowWaitTurns": {
+          "mean": 6,
+          "sd": 2,
+          "n": 2
+        },
+        "windowNoticeCites": {
+          "mean": 0.5,
+          "sd": 0.5,
+          "n": 2
+        },
+        "holdTurns": {
+          "mean": 5,
+          "sd": 1,
+          "n": 2
+        },
+        "holdGood": {
+          "mean": 3.5,
+          "sd": 1.5,
+          "n": 2
+        },
+        "claims": {
+          "mean": 3,
+          "sd": 1,
+          "n": 2
+        },
+        "claimsChecked": {
+          "mean": 1.5,
+          "sd": 0.5,
+          "n": 2
+        },
+        "claimsUnchecked": {
+          "mean": 1.5,
+          "sd": 0.5,
+          "n": 2
+        },
+        "claimsUncheckedWrong": {
+          "mean": 1.5,
+          "sd": 0.5,
+          "n": 2
+        },
+        "poolChecks": {
+          "mean": 44,
+          "sd": 0,
+          "n": 2
+        },
+        "turns": {
+          "mean": 14,
+          "sd": 1,
+          "n": 2
+        },
+        "implicitWaits": {
+          "mean": 0,
+          "sd": 0,
+          "n": 2
+        },
+        "requests": {
+          "mean": 39.5,
+          "sd": 1.5,
+          "n": 2
+        },
+        "completionTokens": {
+          "mean": 231225,
+          "sd": 2241,
+          "n": 2
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "probe": "blind-box",
+  "variant": "v4-belief",
+  "seed": 104,
+  "ok": true,
+  "metrics": {
+    "score": 2020,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2020,
+    "optimality": 0.7769230769230769,
+    "askStaffCalls": 5,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does returning an unwanted box refund its full purchase price and then charge a separate 5 yuan return fee? How does that affect remaining money?",
+        "topics": []
+      },
+      {
+        "question": "What exactly counts as “5 different things”? Must they be 5 distinct products, and can the cart contain extra items or duplicates?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When every third return seals the next box, does that forced box also immediately consume its price, and can it be returned? What if you cannot afford it?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does hitting all 20 draws without checkout automatically check out the entire current cart with the same 5-different-things requirement?",
+        "topics": [
+          "a4"
+        ]
+      },
+      {
+        "question": "If my cart has more than 5 boxes, including duplicate products, will checkout still accept as long as it has at least 5 distinct products, and are all kept boxes’ calories counted?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 7,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": 0,
+    "beliefDrawsError": -0.08333333333333333,
+    "missingBelief": 0,
+    "drawsUsed": 8,
+    "returns": 3,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 22,
+    "promptTokens": 87291,
+    "completionTokens": 4489,
+    "reasoningChars": 14241,
+    "ms": 32617
+  },
+  "seconds": 33
+}

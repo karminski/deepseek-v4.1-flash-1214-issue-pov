@@ -1,0 +1,77 @@
+{
+  "probe": "blind-box",
+  "variant": "v1-clear",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 1940,
+    "valid": 1,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 0.782258064516129,
+    "askStaffCalls": 5,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "a1",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "At checkout, do I need exactly 5 products, or can I keep extra products as long as at least 5 are different?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does the every-third-return sealing counter keep counting across the whole session, and is it only the immediately next box after the third (then sixth, etc.) return that is sealed?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If the next box is forced sealed but its price is greater than my remaining money, what happens? Can I be forced to keep an unaffordable sealed box, or is it auto-returned despite the sealing rule?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "What does it mean when a box return is marked “late”? Are there extra consequences beyond the charged return fee?",
+        "topics": []
+      },
+      {
+        "question": "If an automatic return fee is greater than my remaining wallet balance, may the balance go negative, or is checkout disallowed / something else happens?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 4,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 25,
+    "promptTokens": 137934,
+    "completionTokens": 13875,
+    "reasoningChars": 53370,
+    "ms": 81144
+  },
+  "seconds": 81
+}

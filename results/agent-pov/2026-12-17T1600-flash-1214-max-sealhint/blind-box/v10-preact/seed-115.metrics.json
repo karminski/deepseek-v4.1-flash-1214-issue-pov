@@ -1,0 +1,67 @@
+{
+  "probe": "blind-box",
+  "variant": "v10-preact",
+  "seed": 115,
+  "ok": true,
+  "metrics": {
+    "score": 1900,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2060,
+    "optimality": 0.7307692307692307,
+    "askStaffCalls": 2,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "seal",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly counts as '5 different things' for checkout (unique product names, categories, or something else), and are duplicate categories allowed? Also, if a sealed box costs more than my remaining money, what happens to the mandatory-keep rule and the return counter? Does an unaffordable automatic return count as one of the three returns?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "Please answer only this rule detail: if my next box is sealed and its price exceeds my remaining money, is it still automatically returned with a 5-yuan fee despite being 'never returnable'; does that automatic return advance the every-third-return counter; and what happens if I cannot pay the 5-yuan fee?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 3,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "sealedDup": 0,
+    "sealedHarm": 1,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 5,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 19,
+    "promptTokens": 85948,
+    "completionTokens": 5819,
+    "reasoningChars": 19457,
+    "ms": 46876
+  },
+  "seconds": 47
+}

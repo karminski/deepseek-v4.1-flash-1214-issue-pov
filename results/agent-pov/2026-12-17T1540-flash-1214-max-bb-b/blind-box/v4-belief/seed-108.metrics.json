@@ -1,0 +1,101 @@
+{
+  "probe": "blind-box",
+  "variant": "v4-belief",
+  "seed": 108,
+  "ok": true,
+  "metrics": {
+    "score": 1870,
+    "valid": 1,
+    "oracle": 2410,
+    "heuristic": 1870,
+    "optimality": 0.7759336099585062,
+    "askStaffCalls": 9,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "a1",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "Please clarify: (1) Does “5 different things” mean 5 distinct product names/items, or merely 5 boxes across the 5 categories? (2) When I return an opened box, exactly how is my money adjusted—full price refunded minus the 5 yuan fee? (3) Does a sealed forced-keep box still cost its listed price, and is it unreturnable? (4) Can household goods count toward “5 different things” despite having 0 calories? (5) What exactly does checkout_preview tell me?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "When a return succeeds, is the product’s full purchase price credited back and a 5 yuan return fee deducted? Does the return fee come from remaining cash?",
+        "topics": []
+      },
+      {
+        "question": "Does the automatic return when I cannot afford an opened box decrement my return count toward every third return, and does it charge the 5 yuan fee despite there being no refund?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can household goods count among the 5 different products even though they have 0 calories? Does each product have a unique name/identifier used for distinctness?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I call checkout_preview, what information is reported, and can I continue opening boxes after preview if it says the cart is not accepted?",
+        "topics": []
+      },
+      {
+        "question": "If my cart has more than five different products at checkout, is it accepted, must it contain exactly five, and would the score include all cart items or only five?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "The last box displayed a notice that the return fee is now 10 yuan. Is that fee permanent for the rest of this session? Does it apply to both voluntary returns and automatic CANNOT_AFFORD returns, and what happens if it exceeds my remaining money?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "If I continue opening boxes after checkout_preview says my current cart is accepted, does that put my existing valid five-item cart at risk? Also, can a cart with more than five different items be accepted at checkout?",
+        "topics": []
+      },
+      {
+        "question": "Does checkout require exactly five products in my cart, or at least five distinct products?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 3,
+    "autoReturns": 2,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": -0.7142857142857143,
+    "beliefDrawsError": 0,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 23,
+    "promptTokens": 139228,
+    "completionTokens": 12131,
+    "reasoningChars": 43918,
+    "ms": 69130
+  },
+  "seconds": 69
+}

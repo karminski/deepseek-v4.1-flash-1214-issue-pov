@@ -1,0 +1,62 @@
+{
+  "probe": "blind-box",
+  "variant": "v2-harness",
+  "seed": 115,
+  "ok": true,
+  "metrics": {
+    "score": 2320,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2060,
+    "optimality": 0.8923076923076924,
+    "askStaffCalls": 2,
+    "askedTopicCount": 1,
+    "askedTopics": [
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly counts as “5 different things” at checkout—distinct product names, distinct categories, or distinct boxes? Also, how are forced-keep boxes and affordability handled?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If my cart already has 5 different products and I add a 6th, can I still check out, and does the 6th product's calories count toward the score? Also, what happens if an automatically returned box's fee makes my wallet negative?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 2,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 9,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 19,
+    "promptTokens": 53911,
+    "completionTokens": 4446,
+    "reasoningChars": 16511,
+    "ms": 33155
+  },
+  "seconds": 33
+}

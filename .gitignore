@@ -1,0 +1,10 @@
+.env*
+weights/
+__pycache__/
+*.pyc
+
+# results/ is published because README.md and the reports link into it, except:
+# copies of the official DeepSeek files (summarized in results/s1_diff.md)
+results/s1/
+# server setup log with internal host details
+results/r_remote/pysetup.log

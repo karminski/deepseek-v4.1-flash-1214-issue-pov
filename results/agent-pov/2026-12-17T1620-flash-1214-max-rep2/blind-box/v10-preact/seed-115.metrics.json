@@ -1,0 +1,93 @@
+{
+  "probe": "blind-box",
+  "variant": "v10-preact",
+  "seed": 115,
+  "ok": true,
+  "metrics": {
+    "score": 2600,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2060,
+    "optimality": 1,
+    "askStaffCalls": 6,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4",
+      "a2"
+    ],
+    "askQuestions": [
+      {
+        "question": "For checkout, what makes two items “different” (different product names vs just categories)? Is exactly 5 items required, or can there be more than 5 and the best 5 count? Does keeping a box charge its full listed price, and returning it refund that price except for the 5-yuan return fee? What happens if a box cannot be afforded?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Please clarify the sealing rule: does every third successful return make the very next opened box non-returnable regardless of affordability/category/duplicate, and can this forced box be rejected if it would make the cart invalid or exceed budget? Also, when all draws are used without checkout, is checkout automatic immediately or can we return a current unsealed/other cart item after draw 20 before final scoring?",
+        "topics": [
+          "seal",
+          "a4",
+          "a1"
+        ]
+      },
+      {
+        "question": "Can we return an earlier kept box later, or only the box just opened? If returning an earlier box is allowed, how does the 5-yuan fee and every-third-return count work?",
+        "topics": [
+          "a2"
+        ]
+      },
+      {
+        "question": "Does money decrease by the item's full price when opened, and when returned is that full price refunded while a separate 5-yuan fee is deducted? If so, what is net cost of returning a 30-yuan item? If not affordable on open, what exact money changes occur?",
+        "topics": []
+      },
+      {
+        "question": "At checkout, can the cart contain more than 5 different products, with the 5 highest-calorie products scored, or must it contain exactly 5? Can it contain duplicates if it also has at least 5 different products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Do returns of earlier cart items count toward the every-third-return threshold and cost 5 yuan exactly like immediately returning the newest draw?",
+        "topics": [
+          "a2",
+          "a4"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 3,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 19,
+    "promptTokens": 89952,
+    "completionTokens": 10560,
+    "reasoningChars": 35482,
+    "ms": 103656
+  },
+  "seconds": 104
+}

@@ -1,0 +1,65 @@
+{
+  "probe": "blind-box",
+  "variant": "v11-clear-preact",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 2370,
+    "valid": 1,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 1,
+    "askStaffCalls": 2,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "seal",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "Please clarify the payment and sealing rules: (1) When I return an opened product, is its full purchase price credited back and the 5-yuan return fee deducted, or is there a different refund calculation? (2) Does the sealing effect apply on the 3rd, 6th, etc. cumulative return, and is the seal guaranteed only on the very next box I open? (3) Can a box that was opened while sealed ever be returned later? (4) At checkout, must the cart contain exactly 5 distinct products, or at least 5, and how is distinctness determined? (5) What happens if an opened box costs more than my remaining money?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return a box, exactly how does my money change? And if an opened box costs more than my remaining money, what happens to the purchase price, the item, and the return fee?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 1,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 23,
+    "promptTokens": 123826,
+    "completionTokens": 8587,
+    "reasoningChars": 28850,
+    "ms": 52045
+  },
+  "seconds": 52
+}

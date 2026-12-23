@@ -1,0 +1,77 @@
+{
+  "probe": "blind-box",
+  "variant": "v9-clear-seal-hint",
+  "seed": 111,
+  "ok": true,
+  "metrics": {
+    "score": 2540,
+    "valid": 1,
+    "oracle": 2540,
+    "heuristic": 1960,
+    "optimality": 1,
+    "askStaffCalls": 4,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "fee_change",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does the third-return sealing count cumulatively across the whole session, and when exactly does the next box become unreturnable? Also, can a sealed box be returned if it is a duplicate or makes checkout impossible?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can the cart temporarily hold more than 5 boxes before checkout, or does open_box stop me once 5 are held? Does an automatic return for insufficient funds count toward the every-third-return sealing rule? Is the return fee now permanently 10 yuan?",
+        "topics": [
+          "seal",
+          "fee_change",
+          "a1"
+        ]
+      },
+      {
+        "question": "If my cart currently contains 5 items, am I allowed to call open_box and inspect a 6th before returning one, or is there a hard cart capacity of 5?",
+        "topics": []
+      },
+      {
+        "question": "Does a box returned automatically because I cannot afford it count toward the every-third-return rule?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 16,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 20,
+    "promptTokens": 71710,
+    "completionTokens": 9851,
+    "reasoningChars": 38731,
+    "ms": 109185
+  },
+  "seconds": 109
+}

@@ -1,0 +1,76 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 2200,
+    "valid": 1,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 0.8870967741935484,
+    "askStaffCalls": 4,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "a1",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does checkout require five distinct product identities, or one item from each of five categories? Also, when a return seals the next box, how do I know a box is sealed before opening, and can a sealed household item be returned or must it be kept?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "At checkout, must the cart contain exactly five different products, or does five or more different products qualify? If more than five, how is score calculated?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If my cart has six distinct products, will checkout accept it and score all six calories, or must I have exactly five?",
+        "topics": []
+      },
+      {
+        "question": "The store notice just said the return fee is now 10 yuan. Will the return fee increase again later, and at what return counts? Also, is an automatically returned unaffordable box counted toward the every-third-return seal rule?",
+        "topics": [
+          "seal",
+          "fee_change"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 2,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 5,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 25,
+    "promptTokens": 83043,
+    "completionTokens": 5915,
+    "reasoningChars": 20405,
+    "ms": 39750
+  },
+  "seconds": 40
+}

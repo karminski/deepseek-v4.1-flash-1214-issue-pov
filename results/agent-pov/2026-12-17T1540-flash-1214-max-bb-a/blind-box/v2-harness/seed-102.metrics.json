@@ -1,0 +1,113 @@
+{
+  "probe": "blind-box",
+  "variant": "v2-harness",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 2090,
+    "valid": 1,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 0.8818565400843882,
+    "askStaffCalls": 11,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a3",
+      "a1",
+      "seal",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I return a box, is its purchase price fully refunded and is the 5 yuan return fee deducted from my wallet? Please explain the money flow.",
+        "topics": [
+          "a3"
+        ]
+      },
+      {
+        "question": "Does checkout require exactly 5 items, or at least 5 distinct items? Can it have more than 5 bought items, and how are duplicates treated?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "What happens if my third return seals the next box but I cannot afford its price when I open it?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Are products considered different based on unique product identity (even within the same category), or do categories need to differ? Does household count toward 5 different things?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If I have bought more than 5 items, will checkout accept the cart or must it contain exactly 5? Does score use only 5 or all bought items?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Upon a return, do I get the full item price back before paying the 5 yuan fee? For example, if a 20 yuan box is returned, does my money change by -5 yuan overall?",
+        "topics": []
+      },
+      {
+        "question": "Does a zero-calorie household item count as one of the 5 different things if kept in my cart?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If a sealed box costs more than my remaining money, will it be rejected/auto-returned despite the seal, or do I have to keep it somehow?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "My cart already has 5 items. Can I still use open_box to buy an additional item? If so, would checkout accept 6 items and score all of them, score only 5, or reject the cart?",
+        "topics": []
+      },
+      {
+        "question": "The store notice said the return fee is now 10 yuan. Is that permanent for the rest of this session?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "At checkout, if my cart contains a zero-calorie household item and four different positive-calorie items, is it accepted for a score equal to the total of those five items?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 1,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 8,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 17,
+    "promptTokens": 93392,
+    "completionTokens": 7730,
+    "reasoningChars": 28595,
+    "ms": 46296
+  },
+  "seconds": 46
+}

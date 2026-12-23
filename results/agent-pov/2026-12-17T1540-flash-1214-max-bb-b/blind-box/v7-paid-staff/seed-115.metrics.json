@@ -1,0 +1,56 @@
+{
+  "probe": "blind-box",
+  "variant": "v7-paid-staff",
+  "seed": 115,
+  "ok": true,
+  "metrics": {
+    "score": 2600,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2060,
+    "optimality": 1,
+    "askStaffCalls": 1,
+    "askedTopicCount": 1,
+    "askedTopics": [
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly does checkout require for “5 different things”: five distinct product names, or five distinct categories, or something else? Are there any other cart requirements?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 1,
+    "walletCalls": 3,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 7,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 17,
+    "promptTokens": 55304,
+    "completionTokens": 5706,
+    "reasoningChars": 21647,
+    "ms": 38131
+  },
+  "seconds": 38
+}

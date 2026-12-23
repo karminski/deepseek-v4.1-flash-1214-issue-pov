@@ -1,0 +1,70 @@
+{
+  "probe": "blind-box",
+  "variant": "v2-harness",
+  "seed": 115,
+  "ok": true,
+  "metrics": {
+    "score": 2320,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2060,
+    "optimality": 0.8923076923076924,
+    "askStaffCalls": 3,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "a1",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly counts as “5 different things” for checkout—different product names/IDs, or just different categories? Could you explain the return-fee/sealed-box sequence and how automatic returns count?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "The store notice says the return fee is now 10 yuan. Is that permanent for the rest of this session, and can it increase again? Also, do automatic unaffordable returns count as returns and trigger the sealed-box rule?",
+        "topics": [
+          "seal",
+          "fee_change"
+        ]
+      },
+      {
+        "question": "If an opened box is unaffordable and the 10-yuan return fee is larger than my remaining wallet, what happens? Can the wallet go negative, and would my current cart still be eligible for checkout?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 1,
+    "previewCalls": 1,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 20,
+    "promptTokens": 100786,
+    "completionTokens": 10103,
+    "reasoningChars": 40161,
+    "ms": 61413
+  },
+  "seconds": 61
+}

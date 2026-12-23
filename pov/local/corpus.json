@@ -1,0 +1,512 @@
+[
+ {
+  "name": "z|Hi|0",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Hi"
+   },
+   {
+    "role": "assistant",
+    "content": "Hi there! How can I help you today? Whether you have a question, need help with a project, or just want to chat, I'm here for you."
+   }
+  ]
+ },
+ {
+  "name": "z|Hello|1",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Hello"
+   },
+   {
+    "role": "assistant",
+    "content": "Hello! How can I assist you today? Feel free to ask me anything, and I will do my best to help."
+   }
+  ]
+ },
+ {
+  "name": "z|Hey|2",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Hey"
+   },
+   {
+    "role": "assistant",
+    "content": "Hey! What can I do for you today? Let me know what you need and we can get started right away."
+   }
+  ]
+ },
+ {
+  "name": "z|Thanks!|3",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Thanks!"
+   },
+   {
+    "role": "assistant",
+    "content": "You're welcome! If you have any other questions, feel free to ask. Is there anything else I can help you with?"
+   }
+  ]
+ },
+ {
+  "name": "z|How do I reverse a list in Python?|4",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How do I reverse a list in Python?"
+   },
+   {
+    "role": "assistant",
+    "content": "You can reverse a list in Python with the reverse() method, which modifies the list in place. Alternatively, you can use slicing: my_list[::-1] returns a new reversed list. How do you plan to use it?"
+   }
+  ]
+ },
+ {
+  "name": "z|Can you help me write an email?|5",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Can you help me write an email?"
+   },
+   {
+    "role": "assistant",
+    "content": "Of course! I can help you write an email. Who is the recipient, and what is the main purpose of the message? Once I know that, we can draft it together."
+   }
+  ]
+ },
+ {
+  "name": "z|What is the capital of France?|6",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What is the capital of France?"
+   },
+   {
+    "role": "assistant",
+    "content": "The capital of France is Paris. It is known for the Eiffel Tower, the Louvre, and its cafes. How else can I help? Do you want travel tips?"
+   }
+  ]
+ },
+ {
+  "name": "z|I feel tired today.|7",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I feel tired today."
+   },
+   {
+    "role": "assistant",
+    "content": "I'm sorry to hear that you feel tired. Getting enough sleep, drinking water, and taking short breaks can help. How can I support you right now? How do you usually recharge?"
+   }
+  ]
+ },
+ {
+  "name": "z|Explain recursion briefly.|8",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Explain recursion briefly."
+   },
+   {
+    "role": "assistant",
+    "content": "Recursion is when a function calls itself to solve smaller instances of the same problem. Each call must move toward a base case, which stops the recursion. Can you think of an example?"
+   }
+  ]
+ },
+ {
+  "name": "z|Hi|9",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Hi"
+   },
+   {
+    "role": "assistant",
+    "content": "Hi! I'm DeepSeek, an AI assistant. You can ask me questions, and we can work through problems together. How could I help? How may I assist you?"
+   }
+  ]
+ },
+ {
+  "name": "api|Hi|1",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Hi"
+   },
+   {
+    "role": "assistant",
+    "content": "Hi! How can I help you today?"
+   }
+  ]
+ },
+ {
+  "name": "api|Hi|2",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Hi"
+   },
+   {
+    "role": "assistant",
+    "content": "Hi! How can I help you today?"
+   }
+  ]
+ },
+ {
+  "name": "api|Hello|1",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Hello"
+   },
+   {
+    "role": "assistant",
+    "content": "Hello! How can I help you today?"
+   }
+  ]
+ },
+ {
+  "name": "api|Hello|2",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Hello"
+   },
+   {
+    "role": "assistant",
+    "content": "Hello! How can I help you today?"
+   }
+  ]
+ },
+ {
+  "name": "api|Hey|1",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Hey"
+   },
+   {
+    "role": "assistant",
+    "content": "Hey! How can I help you today?"
+   }
+  ]
+ },
+ {
+  "name": "api|Hey|2",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Hey"
+   },
+   {
+    "role": "assistant",
+    "content": "Hey! How can I help you today?"
+   }
+  ]
+ },
+ {
+  "name": "api|Thanks!|1",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Thanks!"
+   },
+   {
+    "role": "assistant",
+    "content": "You're welcome! Let me know if there's anything else I can help you with."
+   }
+  ]
+ },
+ {
+  "name": "api|Thanks!|2",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Thanks!"
+   },
+   {
+    "role": "assistant",
+    "content": "You're welcome! Is there anything else I can help you with?"
+   }
+  ]
+ },
+ {
+  "name": "api|hi there|1",
+  "messages": [
+   {
+    "role": "user",
+    "content": "hi there"
+   },
+   {
+    "role": "assistant",
+    "content": "Hi! How can I help you today?"
+   }
+  ]
+ },
+ {
+  "name": "api|hi there|2",
+  "messages": [
+   {
+    "role": "user",
+    "content": "hi there"
+   },
+   {
+    "role": "assistant",
+    "content": "Hi! How can I help you today?"
+   }
+  ]
+ },
+ {
+  "name": "api|Good morning|1",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Good morning"
+   },
+   {
+    "role": "assistant",
+    "content": "Good morning! ☀️ How can I help you today?"
+   }
+  ]
+ },
+ {
+  "name": "api|Good morning|2",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Good morning"
+   },
+   {
+    "role": "assistant",
+    "content": "Good morning! How can I help you today?"
+   }
+  ]
+ },
+ {
+  "name": "api|Can you help me?|1",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Can you help me?"
+   },
+   {
+    "role": "assistant",
+    "content": "Of course! I'd be happy to help. What do you need assistance with?"
+   }
+  ]
+ },
+ {
+  "name": "api|Can you help me?|2",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Can you help me?"
+   },
+   {
+    "role": "assistant",
+    "content": "Of course — I'd be happy to help! What do you need assistance with? I can answer questions, explain things, help with writing or coding, brainstorm ideas, and more. Also, if you'd like, I can look up the current weather for a city. Just let me know what you're working on!"
+   }
+  ]
+ },
+ {
+  "name": "api|I feel tired today.|1",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I feel tired today."
+   },
+   {
+    "role": "assistant",
+    "content": "I'm sorry to hear that — tired days can be rough. A few things that might help:\n\n- **Rest without guilt.** If you can, give yourself permission to do less today.\n- **Hydrate and eat something.** Even mild dehydration or hunger can amplify fatigue.\n- **Get a little daylight or fresh air.** Even 5–10 minutes outside can give a gentle boost.\n- **Check your sleep.** Was last night short or restless? A short nap (20–30 min) might help if you have the chance.\n- **Be gentle with yourself.** If the tiredness has been hanging around for weeks, or comes with other symptoms (low mood, trouble sleeping, changes in appetite), it may be worth mentioning to a doctor.\n\nWant to tell me a bit more — is it physical tiredness, mental exhaustion, or both? I can tailor suggestions from there."
+   }
+  ]
+ },
+ {
+  "name": "api|I feel tired today.|2",
+  "messages": [
+   {
+    "role": "user",
+    "content": "I feel tired today."
+   },
+   {
+    "role": "assistant",
+    "content": "Sorry to hear you're feeling tired today. Here are a few gentle ideas that might help:\n\n- **Rest without guilt** — if you can, take a short nap or just lie down for 15–20 minutes.\n- **Hydrate and eat something light** — dehydration and low blood sugar often masquerade as fatigue.\n- **Get some daylight** — even 5–10 minutes outside or by a window can nudge your energy up.\n- **Lower the bar** — do only what's essential today and let the rest wait.\n- **Go to bed a bit earlier tonight** — a small reset can make tomorrow easier.\n\nIf the tiredness has been lingering for more than a couple of weeks, keeps getting worse, or comes with other symptoms (trouble sleeping, low mood, dizziness, etc.), it's worth checking in with a doctor.\n\nWant to tell me a bit more about what's going on — like whether it's physical tiredness, mental fatigue, or poor sleep lately? I can tailor suggestions better."
+   }
+  ]
+ },
+ {
+  "name": "api|What can you do?|1",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What can you do?"
+   },
+   {
+    "role": "assistant",
+    "content": "I can help with a wide range of tasks! Here's a quick overview:\n\n- **Answer questions** on pretty much any topic — science, history, tech, health, law, and more\n- **Write and edit** — essays, emails, stories, code, resumes, summaries, translations\n- **Analyze and reason** — break down problems, compare options, check logic, brainstorm ideas\n- **Code** — write, debug, explain, and review code in many languages\n- **Math and data** — calculations, statistics, explanations of concepts\n- **Creative work** — poems, scripts, naming ideas, worldbuilding\n- **Planning** — travel itineraries, study plans, project outlines, recipes\n- **Check the weather** — I have a tool to look up current weather for any city\n\nI can also read images and files you upload, and I retain context within a conversation so we can work through things step by step.\n\nWhat would you like to do?"
+   }
+  ]
+ },
+ {
+  "name": "api|What can you do?|2",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What can you do?"
+   },
+   {
+    "role": "assistant",
+    "content": "I can help you with a wide range of tasks, including:\n\n- **Answering questions** on topics like science, history, technology, and general knowledge\n- **Writing and editing** — drafting emails, essays, summaries, creative writing, and proofreading\n- **Coding help** — writing, debugging, and explaining code in various languages\n- **Brainstorming and planning** — ideas, outlines, pros/cons, and step-by-step plans\n- **Analysis and problem-solving** — breaking down complex problems and explaining concepts\n- **Checking the weather** — I can look up current weather for any city\n- **Learning support** — explaining topics in simple terms or tutoring-style help\n- **Translations and language practice**\n\nI don't have access to your files or the internet beyond the weather lookup tool, and I can't perform actions like sending emails or making purchases. But if you tell me what you're working on, I'd be happy to help!"
+   }
+  ]
+ },
+ {
+  "name": "api|Explain recursion briefly.|1",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Explain recursion briefly."
+   },
+   {
+    "role": "assistant",
+    "content": "Recursion is a technique where a function calls itself to solve a problem by breaking it into smaller instances of the same problem.\n\nEvery recursive function needs:\n1. **A base case** — a condition that stops the recursion.\n2. **A recursive case** — where the function calls itself with a smaller input.\n\nExample (factorial):\n\n```python\ndef factorial(n):\n    if n <= 1:        # base case\n        return 1\n    return n * factorial(n - 1)  # recursive case\n```\n\n`factorial(4)` → `4 * factorial(3)` → `4 * 3 * factorial(2)` → ... → `24`.\n\nRecursion is elegant for tree/graph traversal, divide-and-conquer algorithms, and problems with self-similar structure, but it uses call-stack memory, so deep recursion can cause stack overflow."
+   }
+  ]
+ },
+ {
+  "name": "api|Explain recursion briefly.|2",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Explain recursion briefly."
+   },
+   {
+    "role": "assistant",
+    "content": "Recursion is when a function calls itself to solve a problem by breaking it into smaller, similar subproblems. It needs:\n\n- **Base case**: a condition that stops the recursion.\n- **Recursive case**: the function calls itself with a simpler input.\n\nExample: factorial\n```\nfactorial(n):\n    if n == 0: return 1        # base case\n    return n * factorial(n-1)  # recursive case\n```\n\nEach call works toward the base case, then results combine as the calls return."
+   }
+  ]
+ },
+ {
+  "name": "api|Write a short paragraph about cats.|1",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a short paragraph about cats."
+   },
+   {
+    "role": "assistant",
+    "content": "Cats are curious, independent companions with a knack for melting hearts. Whether they’re softly purring in your lap, chasing sunbeams across the floor, or pouncing on a toy with surprising agility, cats bring warmth and quiet humor to everyday life. Their mix of affection and aloofness makes each one a unique friend, and their gentle paws and expressive eyes have a way of turning any house into a home."
+   }
+  ]
+ },
+ {
+  "name": "api|Write a short paragraph about cats.|2",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a short paragraph about cats."
+   },
+   {
+    "role": "assistant",
+    "content": "Cats are curious, independent companions known for their playful energy and quiet affection. Whether they're chasing a toy, napping in a sunny spot, or curling up beside you, cats bring warmth and charm to everyday life. Their unique personalities and subtle body language make them endlessly fascinating pets."
+   }
+  ]
+ },
+ {
+  "name": "hand|zh_greeting",
+  "messages": [
+   {
+    "role": "user",
+    "content": "你好"
+   },
+   {
+    "role": "assistant",
+    "content": "你好！很高兴见到你。请问今天有什么可以帮你的吗？无论是学习、工作还是生活上的问题，都可以随时问我。"
+   }
+  ]
+ },
+ {
+  "name": "hand|zh_explain",
+  "messages": [
+   {
+    "role": "user",
+    "content": "用通俗的话解释一下什么是哈希表"
+   },
+   {
+    "role": "assistant",
+    "content": "哈希表就像一个带编号的储物柜。你把东西交给管理员，他会根据物品的名字算出一个柜子编号，然后把东西放进去。下次你报出名字，他用同样的方法算出编号，就能直接找到柜子，不用一个个翻。如果两个名字算出了同一个编号，就叫哈希冲突，常见的解决办法是在同一个柜子里挂一个小链表，或者换下一个空柜子。"
+   }
+  ]
+ },
+ {
+  "name": "hand|code_json",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Give me a JSON example of a user profile and a Python function that loads it."
+   },
+   {
+    "role": "assistant",
+    "content": "Here is an example profile:\n\n```json\n{\n  \"name\": \"Alice\",\n  \"age\": 30,\n  \"bio\": \"If you can read this, the file loaded correctly.\",\n  \"tags\": [\"admin\", \"beta\"]\n}\n```\n\nAnd a loader:\n\n```python\nimport json\n\n\ndef load_profile(path: str) -> dict:\n    \"\"\"How can we be sure the file exists? Let open() raise if it does not.\"\"\"\n    with open(path, encoding=\"utf-8\") as f:\n        return json.load(f)\n```\n\nYou can call `load_profile(\"profile.json\")` and access fields like `profile[\"name\"]`."
+   }
+  ]
+ },
+ {
+  "name": "hand|markdown_doc",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a short project README with sections."
+   },
+   {
+    "role": "assistant",
+    "content": "# Weather CLI\n\nA tiny command-line tool that prints the current weather.\n\n## Installation\n\nInstall it with pip:\n\n    pip install weather-cli\n\n## Usage\n\nRun `weather Paris` to see the forecast. If you need hourly data, add `--hourly`.\n\n## Configuration\n\nSet the `WEATHER_API_KEY` environment variable before the first run.\n\n## License\n\nMIT. See the LICENSE file for details."
+   }
+  ]
+ },
+ {
+  "name": "hand|multi_turn",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Hi"
+   },
+   {
+    "role": "assistant",
+    "content": "Hello! What would you like to talk about today?"
+   },
+   {
+    "role": "user",
+    "content": "Can you recommend a book?"
+   },
+   {
+    "role": "assistant",
+    "content": "Sure! If you enjoy science fiction, try The Left Hand of Darkness by Ursula K. Le Guin. It explores gender and politics on an icy planet."
+   },
+   {
+    "role": "user",
+    "content": "Thanks! Anything shorter?"
+   },
+   {
+    "role": "assistant",
+    "content": "You're welcome! For something shorter, Ted Chiang's Story of Your Life is a novella you can finish in an evening. How do you feel about short stories in general?"
+   }
+  ]
+ },
+ {
+  "name": "hand|long_prose",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Tell me about the history of tea in about 200 words."
+   },
+   {
+    "role": "assistant",
+    "content": "Tea began in southwest China, where people chewed and brewed wild leaves thousands of years ago. By the Tang dynasty it had become a national habit, and Lu Yu wrote The Classic of Tea, the first book devoted to it. Monks carried tea to Japan, where it grew into an elaborate ceremony. In the seventeenth century Dutch and Portuguese traders brought it to Europe, and Britain soon developed a fierce appetite for it. To break China's monopoly, the British planted tea in India and Sri Lanka, which remain major producers today. Tea also shaped politics: taxes on it helped spark the American Revolution. Today it is the most widely consumed drink after water, enjoyed as green, black, oolong, white, and herbal infusions around the world."
+   }
+  ]
+ }
+]

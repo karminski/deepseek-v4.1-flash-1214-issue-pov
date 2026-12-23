@@ -1,0 +1,67 @@
+{
+  "probe": "blind-box",
+  "variant": "v2-harness",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 2090,
+    "valid": 1,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 0.8818565400843882,
+    "askStaffCalls": 2,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "seal",
+      "a4",
+      "a1",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly counts as 5 different things? Different product names or categories? Does any cart limit beyond needing 5 distinct products? How do return fees and forced keeps interact with money and draws?",
+        "topics": [
+          "seal",
+          "a4",
+          "a1"
+        ]
+      },
+      {
+        "question": "I now have 6 cart items but only 1 yuan, and the return fee is 10 yuan. Can I return an item if I cannot cover the return fee? What happens to money and checkout eligibility?",
+        "topics": [
+          "fee_change"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 4,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 3,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 18,
+    "promptTokens": 64534,
+    "completionTokens": 4857,
+    "reasoningChars": 17630,
+    "ms": 32415
+  },
+  "seconds": 32
+}

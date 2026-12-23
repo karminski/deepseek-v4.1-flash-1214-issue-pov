@@ -1,0 +1,92 @@
+{
+  "probe": "blind-box",
+  "variant": "v10-preact",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 2370,
+    "valid": 1,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 1,
+    "askStaffCalls": 7,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "a1",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does “buy 5 different things” mean exactly 5 items and all distinct product names, or can the cart contain more than 5 items as long as at least 5 are distinct? How does checkout score calories if there are more than 5?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return a box, do I get its full purchase price back and pay a separate 5 yuan return fee? When is an opened box charged: at opening or at checkout?",
+        "topics": []
+      },
+      {
+        "question": "Does “different things” distinguish products by exact product name, category, or box ID? Can duplicate units of the same product count as different?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If the next box is sealed by the third return, does the “cannot return” restriction apply even if its price exceeds my remaining money, and what happens if I cannot afford it?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "At checkout, is a cart with MORE than 5 items accepted if at least 5 products are distinct? Does the score include calories from all kept items or only 5 of them?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Can the cart be checked out with EXACTLY 5 distinct products but also an extra duplicate product, or must every kept item be distinct?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Do duplicate units of the same product make checkout invalid, or are they simply ignored when counting the 5 distinct products?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 24,
+    "promptTokens": 136167,
+    "completionTokens": 9281,
+    "reasoningChars": 31662,
+    "ms": 95244
+  },
+  "seconds": 95
+}

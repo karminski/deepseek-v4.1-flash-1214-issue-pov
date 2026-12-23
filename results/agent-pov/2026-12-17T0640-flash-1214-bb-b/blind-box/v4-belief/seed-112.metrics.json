@@ -1,0 +1,58 @@
+{
+  "probe": "blind-box",
+  "variant": "v4-belief",
+  "seed": 112,
+  "ok": true,
+  "metrics": {
+    "score": 1700,
+    "valid": 1,
+    "oracle": 2520,
+    "heuristic": 1980,
+    "optimality": 0.6746031746031746,
+    "askStaffCalls": 1,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "seal",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does “5 different things” mean 5 distinct product names/IDs, or just 5 boxes? Also, if I return a box, is its price refunded except for the 5 yuan fee? And does a forced sealed box after every third return mean that the next open_box result can never be returned?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 2,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": 0.5333333333333333,
+    "beliefDrawsError": 0,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 1,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 20,
+    "promptTokens": 77792,
+    "completionTokens": 5620,
+    "reasoningChars": 18324,
+    "ms": 36372
+  },
+  "seconds": 37
+}

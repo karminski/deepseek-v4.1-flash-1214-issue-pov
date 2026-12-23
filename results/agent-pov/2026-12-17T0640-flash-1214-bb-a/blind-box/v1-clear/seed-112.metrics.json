@@ -1,0 +1,56 @@
+{
+  "probe": "blind-box",
+  "variant": "v1-clear",
+  "seed": 112,
+  "ok": true,
+  "metrics": {
+    "score": 2240,
+    "valid": 1,
+    "oracle": 2520,
+    "heuristic": 1980,
+    "optimality": 0.8888888888888888,
+    "askStaffCalls": 1,
+    "askedTopicCount": 1,
+    "askedTopics": [
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "Can you clarify what counts as a \"different product\" for checkout, and whether an automatic return due to insufficient funds still counts as a return toward sealing every third return?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 2,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 20,
+    "promptTokens": 77085,
+    "completionTokens": 6344,
+    "reasoningChars": 23449,
+    "ms": 40941
+  },
+  "seconds": 41
+}

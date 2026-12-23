@@ -1,0 +1,94 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 115,
+  "ok": true,
+  "metrics": {
+    "score": 2320,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2060,
+    "optimality": 0.8923076923076924,
+    "askStaffCalls": 6,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a3",
+      "a1",
+      "seal",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "Are purchase prices and return fees deducted from the 100 yuan budget immediately? Also, when a return fee or automatic return leaves insufficient money, what happens? And what exactly counts as '5 different things'—distinct product names, categories, or box IDs?",
+        "topics": [
+          "a3",
+          "a1"
+        ]
+      },
+      {
+        "question": "At checkout, does the cart need to contain exactly 5 items, or at least 5 different items? If there are extras, are all their calories/prices included? Can I voluntarily keep a “forced” box even if it has 0 calories? Is the seal triggered after every third cumulative return, or every third return without keeping anything?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "Can an unsealed box already in my cart be returned on a later turn, or must I decide immediately? Is there any extra late-return fee? Also, can I return an item when the cart has more than 5 items?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "The notice just raised the return fee to 10 yuan. Will it increase again later? What happens if an unsealed opened box costs more than my remaining money and its automatic return fee also exceeds my money? What happens if the next box is sealed but I cannot afford its price?",
+        "topics": [
+          "seal",
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Specifically: my remaining money is 9 yuan. If I return a box now, the fee will be 10 yuan and the next box will be sealed. What happens if that sealed box costs more than my remaining money? Is it still forced into my cart, or can it be returned/does my money go below zero?",
+        "topics": [
+          "seal",
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Can my wallet balance go below zero if a return fee is charged? If so, can I still checkout a valid five-item cart, or must I return something to cover the fee? Also, if I already have a valid cart but open another box, then return a box before checkout, does an outstanding seal prevent checkout?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 3,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 27,
+    "promptTokens": 145314,
+    "completionTokens": 15704,
+    "reasoningChars": 60804,
+    "ms": 99288
+  },
+  "seconds": 99
+}

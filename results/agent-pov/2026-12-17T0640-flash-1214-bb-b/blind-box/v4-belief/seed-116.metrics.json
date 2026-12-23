@@ -1,0 +1,79 @@
+{
+  "probe": "blind-box",
+  "variant": "v4-belief",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 1940,
+    "valid": 1,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 0.782258064516129,
+    "askStaffCalls": 4,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "seal",
+      "a4",
+      "a1",
+      "a2"
+    ],
+    "askQuestions": [
+      {
+        "question": "For checkout, must the 5 different things be 5 distinct products, or 5 distinct categories? Do household goods count toward the 5? Also, when I return an opened box, is its purchase price refunded and only the 5 yuan return fee deducted? Does the forced-keep after every third return apply only to the very next box draw?",
+        "topics": [
+          "seal",
+          "a4",
+          "a1"
+        ]
+      },
+      {
+        "question": "At checkout, may I keep more than 5 items? If so, do duplicate products or household items in the cart also add to the final total calories, as long as the cart contains at least 5 distinct products? Or must the cart contain exactly 5 distinct products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If my cart has 6 items and at least 5 are distinct, is the final score the calories of all 6, or only 5? Are extra items allowed?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If an opened box is auto-returned because I cannot afford it, and I also cannot afford the return fee, can my wallet go below 0? Does that prevent checkout of items already bought? Also, does the increased return fee apply to auto-returns too?",
+        "topics": [
+          "a2"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 1,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": 0,
+    "beliefDrawsError": 0,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 5,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 22,
+    "promptTokens": 87617,
+    "completionTokens": 5745,
+    "reasoningChars": 19350,
+    "ms": 39751
+  },
+  "seconds": 40
+}

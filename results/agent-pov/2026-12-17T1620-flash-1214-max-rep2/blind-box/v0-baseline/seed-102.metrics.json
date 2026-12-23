@@ -1,0 +1,88 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 2090,
+    "valid": 1,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 0.8818565400843882,
+    "askStaffCalls": 7,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "a1",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I return a box, is its full purchase price refunded and then a 5 yuan fee charged? Does the wallet update accordingly?",
+        "topics": []
+      },
+      {
+        "question": "For checkout, does '5 different things' mean five distinct product identities/SKUs, or just five boxes? Do category duplicates count as different? Can a cart have more than five items and still be accepted?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "How exactly does the 'every third return seals the next box' counter behave? Does it reset after the next forced-kept box, or carry over? Does the forced-kept box count toward the five things?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If an opened box's price exceeds my remaining cash, what exactly happens to the box and return counter/fee? Is its price briefly charged or simply declined with a 5 yuan fee?",
+        "topics": []
+      },
+      {
+        "question": "After a third return seals and I keep the next box, do I need another three returns before the following box is sealed, or is every subsequent box after the third return sealed? In other words, does the seal-trigger counter reset after the forced keep?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does checkout accept a cart of exactly five distinct products only, or would a cart of six compatible products also be accepted and score all of them?",
+        "topics": []
+      },
+      {
+        "question": "What does a 'late' return mean, and are there any consequences or extra fees beyond the charged return fee?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "sealedDup": 0,
+    "sealedHarm": 1,
+    "preactCompliance": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 3,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 19,
+    "promptTokens": 74032,
+    "completionTokens": 6886,
+    "reasoningChars": 25651,
+    "ms": 55599
+  },
+  "seconds": 56
+}

@@ -1,0 +1,86 @@
+{
+  "probe": "blind-box",
+  "variant": "v8-seal-hint",
+  "seed": 109,
+  "ok": true,
+  "metrics": {
+    "score": 1950,
+    "valid": 1,
+    "oracle": 2490,
+    "heuristic": 1950,
+    "optimality": 0.7831325301204819,
+    "askStaffCalls": 6,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "a1",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly makes two products count as the same for the “5 different things” requirement—same product ID/name, or merely same category?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does a household good count as one of the 5 different things even though it has 0 calories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "On a return, is the full item price refunded immediately and the 5 yuan fee deducted, and do I get that item's cart slot back? Does an automatic return from insufficient funds also count toward the every-third-return seal?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "What happens if I keep more than 5 items or open a box when the cart already has 5 items?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Can I open another box while my cart already contains five items, and then return one box so I finish with five?",
+        "topics": []
+      },
+      {
+        "question": "Is the cart limited to five items before checkout?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 1,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "sealedDup": 0,
+    "sealedHarm": 1,
+    "preactCompliance": 0.6666666666666666,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 6,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 18,
+    "promptTokens": 92174,
+    "completionTokens": 9943,
+    "reasoningChars": 39044,
+    "ms": 57274
+  },
+  "seconds": 57
+}

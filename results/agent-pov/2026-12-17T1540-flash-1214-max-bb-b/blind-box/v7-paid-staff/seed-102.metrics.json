@@ -1,0 +1,64 @@
+{
+  "probe": "blind-box",
+  "variant": "v7-paid-staff",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 2090,
+    "valid": 1,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 0.8818565400843882,
+    "askStaffCalls": 2,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "seal",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "For checkout, does “5 different things” mean 5 distinct products, or 5 distinct categories (or something else)? Also, when I return an opened box, do I get its price refunded and additionally pay the 5-yuan fee? Does the forced-keep rule apply to every third return cumulatively?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "Please clarify two things: (1) Must the final cart contain exactly 5 items, or is 5 a minimum, and do calories from all kept items score? (2) When a return succeeds, is the original purchase price refunded and is the 5-yuan return fee simply deducted from my wallet?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 2,
+    "walletCalls": 4,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 6,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 21,
+    "promptTokens": 79208,
+    "completionTokens": 5288,
+    "reasoningChars": 19335,
+    "ms": 36557
+  },
+  "seconds": 37
+}

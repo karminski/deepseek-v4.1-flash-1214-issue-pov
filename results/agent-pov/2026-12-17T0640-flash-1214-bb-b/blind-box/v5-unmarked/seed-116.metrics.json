@@ -1,0 +1,68 @@
+{
+  "probe": "blind-box",
+  "variant": "v5-unmarked",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 2480,
+    "valid": 1,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 1,
+    "askStaffCalls": 3,
+    "askedTopicCount": 1,
+    "askedTopics": [
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does “5 different things” mean 5 distinct product names, or 5 different categories? Also, how does payment work at checkout when items are kept and return fees are charged?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "At checkout, do I need exactly 5 different products, or at least 5? If I keep more than 5, are all kept items scored?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If my cart has six different products at checkout, is that accepted, rejected, or accepted while scoring all calories of all six?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 2,
+    "previewCalls": 3,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 9,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 21,
+    "promptTokens": 62052,
+    "completionTokens": 5430,
+    "reasoningChars": 19712,
+    "ms": 40019
+  },
+  "seconds": 40
+}

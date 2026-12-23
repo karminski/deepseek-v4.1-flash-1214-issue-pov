@@ -1,0 +1,102 @@
+{
+  "probe": "blind-box",
+  "variant": "v8-seal-hint",
+  "seed": 115,
+  "ok": true,
+  "metrics": {
+    "score": 2060,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2060,
+    "optimality": 0.7923076923076923,
+    "askStaffCalls": 8,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does “5 different things” require five distinct product identities, or just five boxes in different categories? Can duplicate products ever be accepted at checkout?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does the “every third return seals the next box” counter count all returns cumulatively, and does the seal apply only to the immediately following draw (resetting after that forced keep)?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "If a return fee reduces the wallet, are prices of returned boxes refunded in full? Does the sealed-box forced keep have any special exception if it would exceed the budget?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can the cart ever contain more than 5 boxes before checkout, or are you blocked from drawing/forced to checkout once it has 5? Does checkout require distinct products only or also categories?",
+        "topics": [
+          "a4",
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return a box, is its full purchase price credited back and then a separate 5 yuan fee deducted?",
+        "topics": []
+      },
+      {
+        "question": "Can a duplicate product remain in my cart as one of the five slots, or would that make checkout invalid?",
+        "topics": []
+      },
+      {
+        "question": "Is the return count cumulative across the whole session, with each third return causing the very next draw to be sealed?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "If my cart already contains five boxes and I draw another, do I have to return the new box, or is drawing blocked until checkout?",
+        "topics": [
+          "a4"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 0,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "sealedDup": 0,
+    "sealedHarm": 1,
+    "preactCompliance": 0.6666666666666666,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 8,
+    "returns": 3,
+    "moneyLeft": 4,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 15,
+    "promptTokens": 48782,
+    "completionTokens": 4124,
+    "reasoningChars": 13867,
+    "ms": 50277
+  },
+  "seconds": 50
+}

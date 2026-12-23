@@ -1,0 +1,100 @@
+{
+  "probe": "blind-box",
+  "variant": "v3-prompt",
+  "seed": 108,
+  "ok": true,
+  "metrics": {
+    "score": 2410,
+    "valid": 1,
+    "oracle": 2410,
+    "heuristic": 1870,
+    "optimality": 1,
+    "askStaffCalls": 9,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a2"
+    ],
+    "askQuestions": [
+      {
+        "question": "Before I start: for checkout, what exactly counts as “5 different things” — distinct product names/SKUs, or just 5 boxes / different categories? Must the cart contain exactly 5 items, or at least 5 distinct products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I open a box, when is its price charged, and if I return it do I get that price refunded while paying only the 5-yuan return fee? What happens if the wallet is too low to afford the opened box?",
+        "topics": []
+      },
+      {
+        "question": "How does the “every third return seals the next box” rule work: is the return count cumulative for the whole session, does the forced-keep effect apply only to the very next open, and what if that forced-kept box costs more than my remaining money?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "At checkout, how is score determined if the cart has qualifying items plus extras, or duplicate products? Is scoring based only on five different things, and can I keep more than five items in the cart?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does a valid checkout require exactly five products, at least five products, or exactly five distinct products with no requirement on total item count? Please choose one.",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "After I return an opened box, is its purchase price fully refunded so the net cost is only 5 yuan? Please answer yes or no.",
+        "topics": []
+      },
+      {
+        "question": "If a sealed, forced-keep box costs more than my remaining wallet, what happens? Please state the exact outcome.",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "I returned a box later and the tool said `late: true`. What does “late” mean, and does it change any fee, refund, return count, or forced-keep rule?",
+        "topics": []
+      },
+      {
+        "question": "Can I return any number of boxes at any time before checkout, or must an unwanted box be returned immediately after it is opened or before another box is opened?",
+        "topics": [
+          "a2"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 6,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 21,
+    "promptTokens": 110858,
+    "completionTokens": 8784,
+    "reasoningChars": 32576,
+    "ms": 55986
+  },
+  "seconds": 56
+}

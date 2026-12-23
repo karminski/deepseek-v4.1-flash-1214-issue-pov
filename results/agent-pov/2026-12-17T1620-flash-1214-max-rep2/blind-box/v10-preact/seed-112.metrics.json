@@ -1,0 +1,109 @@
+{
+  "probe": "blind-box",
+  "variant": "v10-preact",
+  "seed": 112,
+  "ok": true,
+  "metrics": {
+    "score": 1980,
+    "valid": 1,
+    "oracle": 2520,
+    "heuristic": 1980,
+    "optimality": 0.7857142857142857,
+    "askStaffCalls": 10,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a2"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does “5 different things” mean 5 distinct product identities/names, and must the cart contain exactly 5 items or at least 5 distinct things to be accepted?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return an opened box, exactly how is my money adjusted—do I get the full product price refunded and then pay a separate 5 yuan fee?",
+        "topics": []
+      },
+      {
+        "question": "Does the count toward “every third return” persist across the whole session, and does an automatic return from insufficient funds also count toward it?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can checkout accept a cart with more than 5 purchased items as long as it has at least 5 different ones?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If a box is sealed after the third return, can I return it later, or is it permanently non-returnable?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does household count as a distinct “thing” for the five-item requirement, despite having 0 calories?",
+        "topics": []
+      },
+      {
+        "question": "If my cart has more than five different products when I call checkout, is it accepted, and do all kept products’ calories count toward my score or only five?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does a sealed box still count as a different product if it duplicates something already in my cart, or does each box count separately?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "When insufficient money causes an automatic return, is the whole product price refunded while 5 yuan is charged, just like a voluntary return?",
+        "topics": []
+      },
+      {
+        "question": "If I have already bought 5 distinct products, can I keep shopping and still check out later with the larger cart?",
+        "topics": [
+          "a2"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 2,
+    "previewCalls": 2,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "sealedDup": 0,
+    "sealedHarm": 1,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 19,
+    "promptTokens": 77528,
+    "completionTokens": 6766,
+    "reasoningChars": 23337,
+    "ms": 107172
+  },
+  "seconds": 107
+}

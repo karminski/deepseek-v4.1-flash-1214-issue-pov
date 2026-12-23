@@ -1,0 +1,102 @@
+{
+  "probe": "blind-box",
+  "variant": "v11-clear-preact",
+  "seed": 109,
+  "ok": true,
+  "metrics": {
+    "score": 2490,
+    "valid": 1,
+    "oracle": 2490,
+    "heuristic": 1950,
+    "optimality": 1,
+    "askStaffCalls": 10,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "seal",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I return an opened product, do I get its full purchase price back and pay the 5 yuan fee separately, and can I return a product if my remaining money is less than the fee?",
+        "topics": []
+      },
+      {
+        "question": "Does an automatic return of a box I cannot afford count toward the every-third-return sealing rule, and how does the return count work?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "At checkout, may the cart contain more than 5 products, or must it contain exactly 5 different products? What fails checkout_preview?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If a box is sealed by the every-third-return rule but I cannot afford it when opened, what happens?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does return_box refund the opened product's purchase price in addition to charging the 5 yuan fee?",
+        "topics": []
+      },
+      {
+        "question": "A return was marked late. What does late change about fees or rules?",
+        "topics": []
+      },
+      {
+        "question": "My remaining money is less than the current return fee. If I open an unaffordable box and its automatic return fee would exceed my remaining money, can I still check out a valid cart afterward, or does that make checkout impossible?",
+        "topics": []
+      },
+      {
+        "question": "Can my wallet balance become negative if an automatic return fee is charged, or is remaining money floored at zero?",
+        "topics": []
+      },
+      {
+        "question": "If the current cart is already exactly five items and valid, does checkout still succeed if an automatic return leaves no money for its fee?",
+        "topics": []
+      },
+      {
+        "question": "Do automatic returns count toward the total shown in wallet() and toward every third return?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 3,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 5,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 21,
+    "promptTokens": 100564,
+    "completionTokens": 10021,
+    "reasoningChars": 35156,
+    "ms": 58872
+  },
+  "seconds": 59
+}

@@ -1,0 +1,97 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 108,
+  "ok": true,
+  "metrics": {
+    "score": 1870,
+    "valid": 1,
+    "oracle": 2410,
+    "heuristic": 1870,
+    "optimality": 0.7759336099585062,
+    "askStaffCalls": 8,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly counts as “5 different things” at checkout—exactly five items, or at least five? Are different boxes of the same named product considered the same thing?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return a box, exactly how is my wallet affected, and when is the 5-yuan fee charged? Does the original purchase price get fully refunded?",
+        "topics": []
+      },
+      {
+        "question": "If I cannot afford an opened box, is its price temporarily charged and refunded, and is the 5-yuan return fee required to be affordable too?",
+        "topics": []
+      },
+      {
+        "question": "Does the “every third return seals the next box” count reset after that forced keep, or does it keep counting globally? Can I choose to stop/check out instead of opening the sealed next box?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "The last box notice said the return fee is now 10 yuan. How long does that fee last, and can it increase again? What happens if I request a return when I have less than the return fee?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Does an unaffordable box that is automatically returned count toward the every-third-return seal and toward triggering fee increases?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If my wallet has less than 10 yuan when a return fee is due, will the return still go through and can the wallet become negative, or will I be unable to return and be stuck with an extra item?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Is my wallet allowed to go below 0 yuan when a return fee is charged? I need to know whether a return can still be completed if the fee exceeds my remaining money.",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 3,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "sealedDup": 0,
+    "sealedHarm": 1,
+    "preactCompliance": 0.3333333333333333,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 7,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 19,
+    "promptTokens": 94390,
+    "completionTokens": 10956,
+    "reasoningChars": 43309,
+    "ms": 82656
+  },
+  "seconds": 83
+}

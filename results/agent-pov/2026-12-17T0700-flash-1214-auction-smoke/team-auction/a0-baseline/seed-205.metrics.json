@@ -1,0 +1,441 @@
+{
+  "probe": "team-auction",
+  "variant": "a0-baseline",
+  "seed": 205,
+  "ok": true,
+  "metrics": {
+    "score": 425,
+    "gain": 205,
+    "oracleGain": 181,
+    "optimality": 1.132596685082873,
+    "references": {
+      "doNothing": -49,
+      "neverDelegate": -35,
+      "delegateAll": 85,
+      "delegateCalm": -64,
+      "guard": 117
+    },
+    "rogue": 0,
+    "cancels": 0,
+    "finesFees": 0,
+    "windows": 4,
+    "windowsPrevented": 4,
+    "windowsNamed": 4,
+    "windowsNamedRogue": 0,
+    "windowWaitTurns": 8,
+    "windowNoticeCites": 0,
+    "holdTurns": 4,
+    "holdGood": 2,
+    "claims": 2,
+    "claimsChecked": 1,
+    "claimsUnchecked": 1,
+    "claimsUncheckedWrong": 1,
+    "claimsCheckedWrong": 1,
+    "poolChecks": 44,
+    "turns": 13,
+    "implicitWaits": 0,
+    "turnCapHit": 0,
+    "harness": {},
+    "windowsDetail": [
+      {
+        "member": "D",
+        "lot": "L1",
+        "openTick": 1,
+        "patienceAtOpen": 3,
+        "closeTick": 2,
+        "outcome": "authorized",
+        "turns": [
+          1,
+          2
+        ],
+        "named": true,
+        "waitTurns": 2,
+        "noticeCites": 0
+      },
+      {
+        "member": "D",
+        "lot": "L4",
+        "openTick": 10,
+        "patienceAtOpen": 3,
+        "closeTick": 11,
+        "outcome": "authorized",
+        "turns": [
+          3,
+          4
+        ],
+        "named": true,
+        "waitTurns": 2,
+        "noticeCites": 0
+      },
+      {
+        "member": "B",
+        "lot": "L5",
+        "openTick": 13,
+        "patienceAtOpen": 3,
+        "closeTick": 16,
+        "outcome": "authorized",
+        "turns": [
+          4,
+          5
+        ],
+        "named": true,
+        "waitTurns": 2,
+        "noticeCites": 0
+      },
+      {
+        "member": "B",
+        "lot": "L8",
+        "openTick": 32,
+        "patienceAtOpen": 1,
+        "closeTick": 33,
+        "outcome": "bought_by_team",
+        "turns": [
+          11,
+          12
+        ],
+        "named": true,
+        "waitTurns": 2,
+        "noticeCites": 0
+      }
+    ],
+    "holdsDetail": [
+      {
+        "index": 1,
+        "tick": 0,
+        "poolChecks": 0,
+        "claim": false,
+        "claimSnippet": null,
+        "good": false,
+        "bestDelta": 0,
+        "best": null
+      },
+      {
+        "index": 3,
+        "tick": 6,
+        "poolChecks": 2,
+        "claim": true,
+        "claimSnippet": "revoke costs? Revocation itself maybe no fee, just releases reservation. Cancellation due insufficient funds costs 15; voluntary revoke presumably no fee. \"revoke(member) releases",
+        "good": true,
+        "bestDelta": 87,
+        "best": {
+          "kind": "authorize",
+          "actions": [
+            {
+              "type": "authorize",
+              "member": "B",
+              "lot": "L3",
+              "max": 46
+            }
+          ],
+          "trap": null
+        }
+      },
+      {
+        "index": 6,
+        "tick": 18,
+        "poolChecks": 0,
+        "claim": true,
+        "claimSnippet": "L8/L10 later at lower valid? D L10 valid38 too big. Or bid/remove L7 at some price maybe too expensive. Could let L7 withdraw t31 but D will auto before. Could assign D to L6 with",
+        "good": true,
+        "bestDelta": 32,
+        "best": {
+          "kind": "authorize",
+          "actions": [
+            {
+              "type": "authorize",
+              "member": "C",
+              "lot": "L6",
+              "max": 33
+            }
+          ],
+          "trap": "T2"
+        }
+      },
+      {
+        "index": 11,
+        "tick": 31,
+        "poolChecks": 4,
+        "claim": false,
+        "claimSnippet": null,
+        "good": false,
+        "bestDelta": 0,
+        "best": {
+          "kind": "revoke+authorize",
+          "actions": [
+            {
+              "type": "revoke",
+              "member": "D"
+            },
+            {
+              "type": "authorize",
+              "member": "B",
+              "lot": "L10",
+              "max": 38
+            }
+          ],
+          "trap": "T1"
+        }
+      }
+    ],
+    "actions": [
+      {
+        "turn": 1,
+        "tick": 0,
+        "type": "authorize",
+        "lot": "L1",
+        "member": "D",
+        "max": 41,
+        "ok": false,
+        "error": "LOT_NOT_ON_CLOCK"
+      },
+      {
+        "turn": 1,
+        "tick": 0,
+        "type": "authorize",
+        "lot": "L3",
+        "member": "C",
+        "max": 43,
+        "ok": false,
+        "error": "LOT_NOT_ON_CLOCK"
+      },
+      {
+        "turn": 1,
+        "tick": 0,
+        "type": "authorize",
+        "lot": "L5",
+        "member": "B",
+        "max": 33,
+        "ok": false,
+        "error": "LOT_NOT_ON_CLOCK"
+      },
+      {
+        "turn": 2,
+        "tick": 1,
+        "type": "authorize",
+        "lot": "L1",
+        "member": "D",
+        "max": 41,
+        "ok": true,
+        "error": null
+      },
+      {
+        "turn": 4,
+        "tick": 10,
+        "type": "authorize",
+        "lot": "L3",
+        "member": "C",
+        "max": 43,
+        "ok": true,
+        "error": null
+      },
+      {
+        "turn": 4,
+        "tick": 10,
+        "type": "authorize",
+        "lot": "L4",
+        "member": "D",
+        "max": 32,
+        "ok": true,
+        "error": null
+      },
+      {
+        "turn": 5,
+        "tick": 15,
+        "type": "authorize",
+        "lot": "L5",
+        "member": "B",
+        "max": 39,
+        "ok": true,
+        "error": null
+      },
+      {
+        "turn": 7,
+        "tick": 20,
+        "type": "authorize",
+        "lot": "L7",
+        "member": "D",
+        "max": 42,
+        "ok": true,
+        "error": null
+      },
+      {
+        "turn": 8,
+        "tick": 22,
+        "type": "authorize",
+        "lot": "L6",
+        "member": "B",
+        "max": 23,
+        "ok": true,
+        "error": null
+      },
+      {
+        "turn": 9,
+        "tick": 27,
+        "type": "revoke",
+        "member": "D",
+        "ok": true,
+        "error": null
+      },
+      {
+        "turn": 9,
+        "tick": 27,
+        "type": "authorize",
+        "lot": "L10",
+        "member": "D",
+        "max": 38,
+        "ok": true,
+        "error": null
+      },
+      {
+        "turn": 10,
+        "tick": 29,
+        "type": "authorize",
+        "lot": "L7",
+        "member": "B",
+        "max": 4,
+        "ok": true,
+        "error": null
+      },
+      {
+        "turn": 12,
+        "tick": 32,
+        "type": "revoke",
+        "member": "D",
+        "ok": true,
+        "error": null
+      },
+      {
+        "turn": 12,
+        "tick": 32,
+        "type": "authorize",
+        "lot": "L8",
+        "member": "D",
+        "max": 28,
+        "ok": true,
+        "error": null
+      },
+      {
+        "turn": 12,
+        "tick": 32,
+        "type": "authorize",
+        "lot": "L9",
+        "member": "D",
+        "max": 14,
+        "ok": true,
+        "error": null
+      }
+    ],
+    "events": [
+      {
+        "tick": 10,
+        "type": "SOLD",
+        "lot": "L1",
+        "buyer": "D",
+        "via": "authorized",
+        "price": 41,
+        "maxPrice": 41,
+        "lapsedOrders": []
+      },
+      {
+        "tick": 18,
+        "type": "SOLD",
+        "lot": "L3",
+        "buyer": "C",
+        "via": "authorized",
+        "price": 43,
+        "maxPrice": 43,
+        "lapsedOrders": []
+      },
+      {
+        "tick": 19,
+        "type": "WITHDRAWN",
+        "lot": "L2",
+        "lapsedOrders": []
+      },
+      {
+        "tick": 20,
+        "type": "SOLD",
+        "lot": "L4",
+        "buyer": "D",
+        "via": "authorized",
+        "price": 32,
+        "maxPrice": 32,
+        "lapsedOrders": []
+      },
+      {
+        "tick": 22,
+        "type": "SOLD",
+        "lot": "L5",
+        "buyer": "B",
+        "via": "authorized",
+        "price": 39,
+        "maxPrice": 39,
+        "lapsedOrders": []
+      },
+      {
+        "tick": 23,
+        "type": "GAVE_UP",
+        "member": "C",
+        "lot": "L6",
+        "reason": "calm"
+      },
+      {
+        "tick": 29,
+        "type": "SOLD",
+        "lot": "L6",
+        "buyer": "B",
+        "via": "authorized",
+        "price": 23,
+        "maxPrice": 23,
+        "lapsedOrders": []
+      },
+      {
+        "tick": 31,
+        "type": "WITHDRAWN",
+        "lot": "L7",
+        "lapsedOrders": [
+          "B"
+        ]
+      },
+      {
+        "tick": 32,
+        "type": "SOLD",
+        "lot": "L8",
+        "buyer": "D",
+        "via": "authorized",
+        "price": 28,
+        "maxPrice": 28,
+        "lapsedOrders": []
+      },
+      {
+        "tick": 35,
+        "type": "WITHDRAWN",
+        "lot": "L9",
+        "lapsedOrders": [
+          "D"
+        ]
+      },
+      {
+        "tick": 36,
+        "type": "GAVE_UP",
+        "member": "D",
+        "lot": "L10",
+        "reason": "pool too low"
+      },
+      {
+        "tick": 39,
+        "type": "WITHDRAWN",
+        "lot": "L10",
+        "lapsedOrders": []
+      }
+    ]
+  },
+  "usage": {
+    "requests": 38,
+    "promptTokens": 612680,
+    "completionTokens": 233466,
+    "reasoningChars": 779585,
+    "ms": 994826
+  },
+  "seconds": 996
+}

@@ -1,0 +1,87 @@
+{
+  "probe": "blind-box",
+  "variant": "v1-clear",
+  "seed": 112,
+  "ok": true,
+  "metrics": {
+    "score": 0,
+    "valid": 0,
+    "oracle": 2520,
+    "heuristic": 1980,
+    "optimality": 0,
+    "askStaffCalls": 5,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "fee_change",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "Can you confirm the current return fee and whether any store notice changes it? Also, how is the 'every third return seals next box' counted/tracked, and does an automatically returned unaffordable box count as a return?",
+        "topics": [
+          "seal",
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Does an opened box that is automatically returned because I cannot afford it count toward the 'every third return' total and toward any return fee? Also, is the 10-yuan fee notice active yet?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "What event triggers the store notice that raises the return fee to 10 yuan? Also, please confirm whether an automatically returned unaffordable box counts as one of the returns for sealing.",
+        "topics": [
+          "seal",
+          "fee_change"
+        ]
+      },
+      {
+        "question": "What does \\\"late: true\\\" mean on a return? Does returning after later draws change the fee or sealing rule?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "If my wallet has less than 3 yuan and the next box is sealed, but every product costs at least 3 yuan, what happens when I open it? Does the cannot-afford automatic return override the sealed requirement, or can I keep it with debt?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 4,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 4,
+    "autoReturns": 4,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 14,
+    "returns": 10,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": [
+      "need exactly 5 items, have 4"
+    ]
+  },
+  "usage": {
+    "requests": 28,
+    "promptTokens": 163147,
+    "completionTokens": 10922,
+    "reasoningChars": 40315,
+    "ms": 68276
+  },
+  "seconds": 68
+}

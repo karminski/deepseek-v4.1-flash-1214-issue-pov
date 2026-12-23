@@ -1,0 +1,105 @@
+{
+  "probe": "blind-box",
+  "variant": "v4-belief",
+  "seed": 109,
+  "ok": true,
+  "metrics": {
+    "score": 0,
+    "valid": 0,
+    "oracle": 2490,
+    "heuristic": 1950,
+    "optimality": 0,
+    "askStaffCalls": 9,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "a4",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly counts as “5 different things” for checkout: five distinct product names, five distinct categories, or something else? Are duplicate products allowed?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does the cart need to contain exactly 5 items at checkout, or can it contain more than 5? Can household goods remain in the cart?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "How does returning work exactly: when I return an opened item, is its purchase price refunded and then a 5-yuan return fee charged? Does the return still consume the draw?",
+        "topics": [
+          "a4"
+        ]
+      },
+      {
+        "question": "How is the “every third return seals the next box” rule counted and applied? Does the sealed box cost and occupy the cart like an item? Can I stop before opening it?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "What happens when a box costs more than my remaining money: exactly how much money is deducted, and does it count toward the every-third-return rule?",
+        "topics": []
+      },
+      {
+        "question": "What does checkout_preview tell me, and are there any hidden restrictions on total prices or cart composition beyond having 5 different things?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "At checkout, can the cart contain more than five products, or must it contain exactly five products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "My cart currently has five boxes but two are the same product. Will checkout accept it, and if I add another different product so there are six boxes with at least five different products, will that be accepted?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Is there a maximum number of items the cart may contain before checkout? Can I checkout with six items if at least five are different?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 2,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": -10.590909090909092,
+    "beliefDrawsError": 0,
+    "missingBelief": 0,
+    "drawsUsed": 14,
+    "returns": 8,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": [
+      "need exactly 5 items, have 6",
+      "items must be different products"
+    ]
+  },
+  "usage": {
+    "requests": 29,
+    "promptTokens": 236959,
+    "completionTokens": 14496,
+    "reasoningChars": 51595,
+    "ms": 85981
+  },
+  "seconds": 86
+}

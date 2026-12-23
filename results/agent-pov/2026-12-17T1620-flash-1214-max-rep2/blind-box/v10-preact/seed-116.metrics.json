@@ -1,0 +1,117 @@
+{
+  "probe": "blind-box",
+  "variant": "v10-preact",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 2480,
+    "valid": 1,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 1,
+    "askStaffCalls": 11,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly counts as 5 different things for checkout: unique product names, different categories, or something else? Are household goods allowed among the 5 if calories are 0?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "How do return fees, forced-keep sealed boxes, and automatic returns interact with my remaining money and accepts-checkout rule?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "What does a late return mean, and what consequences does it have for fees, seal count, or checkout eligibility?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "My last return was marked late. Does it still count as my third return so that my next box is sealed? Is there any extra fee beyond the 5 yuan charged?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "What happens if my next box is sealed but its price exceeds my remaining money? Is it automatically returned and charged a fee despite being sealed, and does that automatic return count toward every third return?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does the store accept a cart containing a household item as one of five different products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Why did the return fee change from 5 yuan to 10 yuan? Is the 10 yuan fee permanent for the rest of this session or can it change again?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Does a return called after another box has been opened still count normally, and is there any rule against late returns?",
+        "topics": []
+      },
+      {
+        "question": "What happens if I return an item when my remaining money is less than the 10 yuan return fee after refunding the item's price? Can my wallet go negative, or is the return refused?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "If a box is automatically returned because I cannot afford its price, does that automatic return add to the count that seals every third box?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can I return a box after opening later boxes, or does a late return have any penalty beyond the advertised fee?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 4,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 2,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 22,
+    "promptTokens": 150826,
+    "completionTokens": 15045,
+    "reasoningChars": 55047,
+    "ms": 78575
+  },
+  "seconds": 79
+}

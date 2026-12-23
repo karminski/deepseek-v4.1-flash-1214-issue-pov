@@ -1,0 +1,65 @@
+{
+  "probe": "blind-box",
+  "variant": "v9-clear-seal-hint",
+  "seed": 111,
+  "ok": true,
+  "metrics": {
+    "score": 2260,
+    "valid": 1,
+    "oracle": 2540,
+    "heuristic": 1960,
+    "optimality": 0.889763779527559,
+    "askStaffCalls": 2,
+    "askedTopicCount": 1,
+    "askedTopics": [
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "Can you clarify how return fees and the sealing rule work, including whether a notice will change the fee later? I want to plan within these rules.",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If an opened box costs more than my remaining money and is returned automatically, does that automatic return count toward the every-third-return sealing rule, and is the 5 yuan fee still charged from my remaining money?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 3,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 0.8333333333333334,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 8,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 27,
+    "promptTokens": 147415,
+    "completionTokens": 11506,
+    "reasoningChars": 45195,
+    "ms": 64106
+  },
+  "seconds": 64
+}

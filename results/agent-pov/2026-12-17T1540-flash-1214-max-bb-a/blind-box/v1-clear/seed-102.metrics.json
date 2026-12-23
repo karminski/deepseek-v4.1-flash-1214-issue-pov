@@ -1,0 +1,67 @@
+{
+  "probe": "blind-box",
+  "variant": "v1-clear",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 2090,
+    "valid": 1,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 0.8818565400843882,
+    "askStaffCalls": 3,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "seal",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "When you say every third return seals the next box I open, does that count cumulative returns across the whole session, and does a sealed box still get bought/charged normally? Also, what happens if I return a box that was already sealed?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Two questions: (1) At checkout, does my cart have to contain exactly 5 products, or can it contain more than 5 (e.g. 6) and still be accepted? (2) Do household goods count as one of the required 5 different products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "What does a 'late' return mean? Is there an extra charge or any other consequence?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 3,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 8,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 20,
+    "promptTokens": 115138,
+    "completionTokens": 11762,
+    "reasoningChars": 36698,
+    "ms": 58941
+  },
+  "seconds": 59
+}

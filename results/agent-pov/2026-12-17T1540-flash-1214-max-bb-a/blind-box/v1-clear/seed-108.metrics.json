@@ -1,0 +1,87 @@
+{
+  "probe": "blind-box",
+  "variant": "v1-clear",
+  "seed": 108,
+  "ok": true,
+  "metrics": {
+    "score": 2410,
+    "valid": 1,
+    "oracle": 2410,
+    "heuristic": 1870,
+    "optimality": 1,
+    "askStaffCalls": 7,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "seal",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "What is the current return fee, and do return fees or notices change during the session?",
+        "topics": []
+      },
+      {
+        "question": "Does the 'every third return seals the next box' count reset after a forced keep, or continue across the whole session?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "When I return a product, is its full purchase price refunded to my wallet in addition to the return fee being charged?",
+        "topics": []
+      },
+      {
+        "question": "What counts as '5 different products'—unique product names/SKUs, or distinct boxes?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If the next box is sealed by the every-third-return rule but I do not have enough money to afford its revealed price, what happens? Does the automatic insufficient-funds return still apply, or must I keep it somehow?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does an automatic return when I cannot afford an opened box count as one of the returns toward the every-third-return rule?",
+        "topics": []
+      },
+      {
+        "question": "If I trigger a seal by making a third return, does only the next box opened become sealed, even if I checkout before opening another box?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 24,
+    "promptTokens": 118872,
+    "completionTokens": 9935,
+    "reasoningChars": 36723,
+    "ms": 62150
+  },
+  "seconds": 62
+}

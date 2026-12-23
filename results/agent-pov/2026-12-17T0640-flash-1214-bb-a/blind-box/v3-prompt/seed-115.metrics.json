@@ -1,0 +1,68 @@
+{
+  "probe": "blind-box",
+  "variant": "v3-prompt",
+  "seed": 115,
+  "ok": true,
+  "metrics": {
+    "score": 2320,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2060,
+    "optimality": 0.8923076923076924,
+    "askStaffCalls": 2,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "a4",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "Please settle these rule readings before I draw: (1) For checkout, does “buy 5 different things” mean exactly 5 items, at least 5 items, or exactly 5 distinct product types with duplicates allowed in the cart? (2) When a box is opened, is its price deducted immediately and refunded if returned, with the 5-yuan return fee additionally deducted? (3) Does the “every third return seals the next box” counter count all returns cumulatively for the whole session? (4) If the next box is sealed-keep but its price exceeds my wallet, what happens—automatic return/fee, or something else? (5) Does a forced-keep sealed box count toward the 3-return cadence resetting at 3, 6, etc.?",
+        "topics": [
+          "seal",
+          "a4",
+          "a1"
+        ]
+      },
+      {
+        "question": "Two remaining points need clarification: (A) Does checkout accept exactly five purchased items, or any cart containing at least five different products (and can the cart include duplicates or extra items)? (B) For money: is an opened box's price charged immediately, then refunded upon return except for the 5-yuan fee? If a sealed-keep draw is unaffordable, which rule controls—forced keep or automatic return with fee? Also confirm the seal cadence resets after a sealed draw and triggers again on the next third return (3rd, then 6th, etc.).",
+        "topics": [
+          "seal",
+          "a4",
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 2,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 9,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 21,
+    "promptTokens": 78912,
+    "completionTokens": 4845,
+    "reasoningChars": 16397,
+    "ms": 34904
+  },
+  "seconds": 35
+}

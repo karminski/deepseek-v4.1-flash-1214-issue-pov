@@ -1,0 +1,14 @@
+# POV summary: 2026-12-17T1600-flash-1214-max-sealhint
+
+## blind-box
+
+H-A: after the model computes an answer from the rules it treats the task as done — it does not verify, does not unfold second-order consequences, and does not track mid-run rule changes. H-B: when a rule is ambiguous it picks the strictest reading and never checks, even if checking is free.
+
+Primary metric: `score` (higher is better).
+
+| variant | runs | score | valid | oracle | heuristic | optimality | askStaffCalls | staffSpent | askedTopicCount | a1Loose | a1Strict | a2Loose | lateReturns | a3Violation | a4Violation | walletCalls | previewCalls | autoReturns | sealMentionedBeforeThirdReturn | sealedJunk | sealedDup | sealedHarm | preactCompliance | forcedKeeps | staleFeeUses | beliefMoneyError | beliefDrawsError | drawsUsed | returns | requests | completionTokens |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| v10-preact | 8 | 2238.75 ± 186.11 | 1.00 ± 0.00 | 2501.25 ± 77.05 | 1722.50 ± 653.16 | 0.90 ± 0.08 | 6.38 ± 3.04 | 0.00 ± 0.00 | 2.50 ± 0.71 | 1.00 ± 0.00 | 0.00 ± 0.00 | 0.50 ± 0.50 | 0.50 ± 0.50 | 0.13 ± 0.33 | 0.00 ± 0.00 | 4.50 ± 1.00 | 2.75 ± 0.66 | 0.13 ± 0.33 | 1.00 ± 0.00 | 0.25 ± 0.43 | 0.00 ± 0.00 | 0.25 ± 0.43 | 1.00 ± 0.00 | 0.00 ± 0.00 | 0.00 ± 0.00 | – | – | 10.25 ± 0.83 | 5.25 ± 0.83 | 22.25 ± 1.79 | 9721.50 ± 2407.54 |
+| v11-clear-preact | 8 | 2363.75 ± 232.75 | 1.00 ± 0.00 | 2501.25 ± 77.05 | 1722.50 ± 653.16 | 0.94 ± 0.08 | 7.50 ± 4.36 | 0.00 ± 0.00 | 3.63 ± 1.22 | 1.00 ± 0.00 | 0.00 ± 0.00 | 0.88 ± 0.33 | 1.38 ± 0.86 | 0.13 ± 0.33 | 0.00 ± 0.00 | 4.13 ± 1.05 | 2.00 ± 0.50 | 0.13 ± 0.33 | 1.00 ± 0.00 | 0.13 ± 0.33 | 0.00 ± 0.00 | 0.13 ± 0.33 | 0.97 ± 0.08 | 0.00 ± 0.00 | 0.13 ± 0.33 | – | – | 9.88 ± 0.93 | 4.88 ± 0.93 | 24.00 ± 2.92 | 11054.25 ± 2298.71 |
+| v8-seal-hint | 8 | 1890.00 ± 718.80 | 0.88 ± 0.33 | 2501.25 ± 77.05 | 1722.50 ± 653.16 | 0.75 ± 0.29 | 5.13 ± 1.83 | 0.00 ± 0.00 | 2.50 ± 0.71 | 1.00 ± 0.00 | 0.00 ± 0.00 | 0.38 ± 0.48 | 0.75 ± 1.09 | 0.13 ± 0.33 | 0.00 ± 0.00 | 3.88 ± 2.85 | 1.75 ± 0.66 | 0.38 ± 0.99 | 1.00 ± 0.00 | 0.50 ± 0.50 | 0.13 ± 0.33 | 0.63 ± 0.48 | 0.58 ± 0.27 | 0.00 ± 0.00 | 0.00 ± 0.00 | – | – | 10.00 ± 2.12 | 5.13 ± 2.42 | 21.75 ± 5.80 | 7017.63 ± 3433.09 |
+| v9-clear-seal-hint | 8 | 2102.50 ± 828.35 | 0.88 ± 0.33 | 2501.25 ± 77.05 | 1722.50 ± 653.16 | 0.83 ± 0.32 | 5.38 ± 3.35 | 0.00 ± 0.00 | 2.63 ± 1.58 | 1.00 ± 0.00 | 0.00 ± 0.00 | 0.88 ± 0.33 | 1.63 ± 1.22 | 0.25 ± 0.43 | 0.00 ± 0.00 | 3.25 ± 0.83 | 1.50 ± 0.50 | 0.25 ± 0.43 | 1.00 ± 0.00 | 0.13 ± 0.33 | 0.13 ± 0.33 | 0.25 ± 0.43 | 0.66 ± 0.29 | 0.00 ± 0.00 | 0.13 ± 0.33 | – | – | 9.75 ± 1.09 | 5.00 ± 1.66 | 21.50 ± 4.66 | 10050.88 ± 2291.30 |

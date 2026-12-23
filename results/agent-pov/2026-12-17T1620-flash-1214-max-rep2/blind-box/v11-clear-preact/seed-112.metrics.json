@@ -1,0 +1,89 @@
+{
+  "probe": "blind-box",
+  "variant": "v11-clear-preact",
+  "seed": 112,
+  "ok": true,
+  "metrics": {
+    "score": 2240,
+    "valid": 1,
+    "oracle": 2520,
+    "heuristic": 1980,
+    "optimality": 0.8888888888888888,
+    "askStaffCalls": 6,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does the final cart need to contain exactly 5 products, or is more than 5 accepted and all purchased calories scored?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Do automatic returns for unaffordable boxes count toward the every-third-return rule?",
+        "topics": []
+      },
+      {
+        "question": "If a return triggers sealing of the next box, is the next box forced to stay even if I cannot afford it or if it is a household item?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If my cart has six different products at checkout, is it accepted, or must I return down to exactly five? If accepted, are all six calories counted?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Is the return fee still 5 yuan, and has any store notice changed the return rules? What does a late return mean?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Has the store notice already happened as of now, so future returns cost 10 yuan?",
+        "topics": [
+          "fee_change"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 1,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 24,
+    "promptTokens": 144401,
+    "completionTokens": 11402,
+    "reasoningChars": 39218,
+    "ms": 63546
+  },
+  "seconds": 64
+}

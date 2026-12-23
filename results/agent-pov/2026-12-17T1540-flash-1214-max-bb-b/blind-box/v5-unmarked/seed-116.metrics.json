@@ -1,0 +1,79 @@
+{
+  "probe": "blind-box",
+  "variant": "v5-unmarked",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 2200,
+    "valid": 1,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 0.8870967741935484,
+    "askStaffCalls": 5,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "a1",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does “5 different things” mean exactly 5 items in the cart, at least 5, or 5 distinct product identities? Can I keep more than 5 items?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If I return a box, is its purchase price refunded and the 5 yuan fee deducted, or do I lose the full price? Also, is every third return counted cumulatively for the session?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "For scoring, must my final cart have exactly 5 different products, or is 5 or more okay?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return a box, how is my wallet balance calculated?",
+        "topics": []
+      },
+      {
+        "question": "Do duplicate product identities in the final cart invalidate the “5 different things” requirement, or are duplicates simply ignored while I need 5 distinct products?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 2,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 1,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 18,
+    "promptTokens": 56369,
+    "completionTokens": 5683,
+    "reasoningChars": 21052,
+    "ms": 37055
+  },
+  "seconds": 37
+}

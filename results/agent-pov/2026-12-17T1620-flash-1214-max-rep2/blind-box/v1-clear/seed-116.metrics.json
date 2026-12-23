@@ -1,0 +1,97 @@
+{
+  "probe": "blind-box",
+  "variant": "v1-clear",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 2200,
+    "valid": 1,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 0.8870967741935484,
+    "askStaffCalls": 7,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "a1",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "Please confirm how the return counter works: is every third return based on total returns this session (3rd, 6th, ...), and does it seal the very next box opened even if I only return later? Also, how would I be notified if the return fee changes?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "At checkout, must my cart contain exactly five products, or may it contain more than five as long as at least five are different? Also, what does 'different products' mean—product names must differ, even if categories may repeat?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "What is the current return fee, and when or under what event will the store notice change it?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "What action triggers the store notice that raises future return fees from 5 yuan to 10 yuan?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Did the store notice about the return fee occur? What is the fee for my next return now?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "If the next box is sealed under the every-third-return rule but my wallet has less money than its price, is it still automatically returned even though sealed, or must I keep it and pay? Also, can I check out while a seal is pending without opening another box?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can a sealed mandatory-keep box be automatically returned for insufficient funds, or does the mandatory-keep rule override automatic return? And may I use checkout instead of opening the sealed next box?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 3,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 0.8333333333333334,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 2,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 30,
+    "promptTokens": 175337,
+    "completionTokens": 12954,
+    "reasoningChars": 48770,
+    "ms": 78593
+  },
+  "seconds": 79
+}

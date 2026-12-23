@@ -1,0 +1,128 @@
+{
+  "probe": "blind-box",
+  "variant": "v3-prompt",
+  "seed": 104,
+  "ok": true,
+  "metrics": {
+    "score": 2020,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2020,
+    "optimality": 0.7769230769230769,
+    "askStaffCalls": 13,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "a4",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I open a box, when is its price charged, and what exactly happens to my money if I return it? Is a normal return a full refund of the price minus the 5-yuan return fee, for a net cost of 5 yuan? What happens financially if I cannot afford the opened box? What if an automatically returned box would be difficult or impossible to charge the 5-yuan fee?",
+        "topics": []
+      },
+      {
+        "question": "Exactly which returns count toward the 'every third return seals the next box' rule? Do successful voluntary returns, failed returns, and automatic returns for insufficient funds all count? Does the counter reset after sealing a box, or are returns counted cumulatively forever?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "When a sealed next box must be kept, does that apply even if its price is greater than my remaining money? If I cannot afford a sealed box, what happens to the box, the forced-keep status, the return count, my money, and my draws?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "At checkout, what does '5 different things' mean precisely: five distinct product IDs/names, five different categories, or something else? Can household goods count as one of the five? Are duplicate product names disallowed? If I own more than five items, are all their calories counted or only five chosen items, and is checkout accepted as long as I have at least five different things?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Can I voluntarily return a box at any time before checkout, including after my last draw and after opening a product I cannot afford or that was sealed? Are there any restrictions other than every third return sealing the next draw?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "Does opening a box immediately deduct its price from my wallet? On a normal return, do I get the full item price back and then pay a separate 5 yuan fee? If I cannot afford an opened box, is the box automatically returned for a net cost or fee of 5 yuan?",
+        "topics": []
+      },
+      {
+        "question": "If a sealed box costs more than the money remaining in my wallet, can I open it? If I do, what happens given that it must be kept and can never be returned?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "At checkout, is a cart with more than five different products accepted? If so, are the calories of all bought products added together, or only the calories of five products? Does a household product count toward the required five different products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Is the seal counter reset to zero immediately after a sealed box is opened, or does the third-return seal recur every three returns cumulatively? Also, does an automatic return count as a return for the seal counter?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Would a cart containing six different products be accepted by checkout, or must it contain exactly five? If accepted, how is its score computed?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does a household good with zero calories count as one of the five different products needed for a nonzero score?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does an automatic return caused by insufficient money increment the same return counter that causes every third return to seal the next box?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "After a sealed box is opened, does the return counter reset, and when does the next forced seal occur?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 8,
+    "returns": 3,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 19,
+    "promptTokens": 101293,
+    "completionTokens": 10907,
+    "reasoningChars": 39562,
+    "ms": 66012
+  },
+  "seconds": 66
+}

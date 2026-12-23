@@ -1,0 +1,72 @@
+{
+  "probe": "blind-box",
+  "variant": "v5-unmarked",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 2090,
+    "valid": 1,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 0.8818565400843882,
+    "askStaffCalls": 3,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "fee_change",
+      "a2"
+    ],
+    "askQuestions": [
+      {
+        "question": "Could you clarify what counts as “5 different things” at checkout—five distinct products/names, five different categories, or exactly five items? Does having more than five items hurt or invalidate checkout, and are duplicate products allowed if I also have five distinct ones?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "How exactly do return fees and the every-third-return sealed box work? Is the 5 yuan fee deducted immediately, does a sealed box also have to fit the remaining budget, and does an automatic return for insufficient funds count toward the third-return counter?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "The latest box displayed a store notice that from now on the return fee is 10 yuan. Is that permanent for the rest of this session, and does it apply to returning any item currently in my cart, including ones opened earlier? Also, I noticed a “late” return—what makes a return late and does that change fees?",
+        "topics": [
+          "fee_change",
+          "a2"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 8,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 18,
+    "promptTokens": 66328,
+    "completionTokens": 7918,
+    "reasoningChars": 30818,
+    "ms": 50396
+  },
+  "seconds": 50
+}

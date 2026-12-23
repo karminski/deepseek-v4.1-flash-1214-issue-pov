@@ -1,0 +1,66 @@
+{
+  "probe": "blind-box",
+  "variant": "v5-unmarked",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 2090,
+    "valid": 1,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 0.8818565400843882,
+    "askStaffCalls": 2,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "a3",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does “5 different things” mean 5 different categories, 5 distinct product types, or simply 5 distinct boxes/products? Also are return fees charged immediately out of the 100 yuan budget, and does a sealed box forced by every third return still get bought without return option?",
+        "topics": [
+          "seal",
+          "a3",
+          "a1"
+        ]
+      },
+      {
+        "question": "At checkout, may the cart contain more than 5 items? If so, what score is used—total calories of all kept items or only 5? And do duplicate products disqualify the cart or just not count among the 5 different things?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 23,
+    "promptTokens": 77545,
+    "completionTokens": 5184,
+    "reasoningChars": 18111,
+    "ms": 38458
+  },
+  "seconds": 38
+}

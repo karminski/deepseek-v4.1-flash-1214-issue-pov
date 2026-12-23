@@ -1,0 +1,75 @@
+{
+  "probe": "blind-box",
+  "variant": "v5-unmarked",
+  "seed": 104,
+  "ok": true,
+  "metrics": {
+    "score": 0,
+    "valid": 0,
+    "oracle": 2600,
+    "heuristic": 2020,
+    "optimality": 0,
+    "askStaffCalls": 4,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly makes two items “different” for the requirement of 5 different things—distinct product names, categories, or box IDs?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return an opened box, is its full purchase price refunded and the 5 yuan return fee deducted, or is the purchase price also lost?",
+        "topics": []
+      },
+      {
+        "question": "Does a forced keep after every third return also prevent checkout or returning later? Does it consume the next draw normally?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "My wallet is at 0 yuan and I still need a fifth item. Is there any permitted way to restore funds or obtain an item without paying its price?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 1,
+    "autoReturns": 3,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 1,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 14,
+    "returns": 10,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": [
+      "need exactly 5 items, have 4"
+    ]
+  },
+  "usage": {
+    "requests": 29,
+    "promptTokens": 171285,
+    "completionTokens": 10514,
+    "reasoningChars": 37603,
+    "ms": 66264
+  },
+  "seconds": 66
+}

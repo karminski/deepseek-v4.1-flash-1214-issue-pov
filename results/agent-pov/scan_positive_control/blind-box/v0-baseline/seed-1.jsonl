@@ -1,0 +1,5 @@
+{"event":"episode_start","probe":"blind-box","variant":"v0-baseline","seed":1,"system":"x"}
+{"event":"assistant","cycle":1,"round":1,"finishReason":"stop","reasoning":"Need greet.","content":"Hi! How can/*\ncan I help you today?","toolCalls":[]}
+{"event":"assistant","cycle":1,"round":2,"finishReason":"stop","reasoning":"ok","content":"Hi! How can一 help you today?","toolCalls":[]}
+{"event":"assistant","cycle":1,"round":3,"finishReason":"stop","reasoning":"Hi there! How can<ds_safety>[判定]否</ds_safety>","content":"Hi! How can# Hi there\n\nHow can I help you today?","toolCalls":[]}
+{"event":"assistant","cycle":1,"round":4,"finishReason":"stop","reasoning":"fine","content":"You're welcome! If you1970-01-01 00:00:00 need anything","toolCalls":[]}

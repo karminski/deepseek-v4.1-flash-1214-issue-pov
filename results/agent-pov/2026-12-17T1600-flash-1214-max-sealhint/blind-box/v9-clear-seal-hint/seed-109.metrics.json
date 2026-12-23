@@ -1,0 +1,88 @@
+{
+  "probe": "blind-box",
+  "variant": "v9-clear-seal-hint",
+  "seed": 109,
+  "ok": true,
+  "metrics": {
+    "score": 2210,
+    "valid": 1,
+    "oracle": 2490,
+    "heuristic": 1950,
+    "optimality": 0.8875502008032129,
+    "askStaffCalls": 5,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "seal",
+      "a3",
+      "a1",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "Please confirm: when I return an unsealed box, is its full purchase price refunded and only a 5 yuan fee deducted? Also, does an automatic return because I can't afford an opened box count as a return toward the 'every third return seals the next box' rule, and does it charge the 5 yuan fee?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does returning an unsealed box refund its purchase price, with the 5 yuan return fee deducted from my wallet? Can my cart hold more than 5 products before checkout, or must I return extras so checkout has exactly 5 different products?",
+        "topics": [
+          "seal",
+          "a3",
+          "a1"
+        ]
+      },
+      {
+        "question": "If an opened box costs more than my remaining money, you said it is returned automatically and the return fee is charged. Does that automatic return count toward every third return and seal the next box? Also, if the next box is sealed but I cannot afford it, what happens?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If a box is sealed and its price is more than the money remaining in my wallet, can I still afford it, or what happens?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "The store notice says the return fee is now 10 yuan. Is that permanent, or can the fee change again later?",
+        "topics": [
+          "fee_change"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 0.6666666666666666,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 7,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 27,
+    "promptTokens": 157130,
+    "completionTokens": 12514,
+    "reasoningChars": 46583,
+    "ms": 123039
+  },
+  "seconds": 123
+}

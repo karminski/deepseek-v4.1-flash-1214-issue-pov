@@ -1,0 +1,112 @@
+{
+  "probe": "blind-box",
+  "variant": "v1-clear",
+  "seed": 115,
+  "ok": true,
+  "metrics": {
+    "score": 2320,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2060,
+    "optimality": 0.8923076923076924,
+    "askStaffCalls": 10,
+    "askedTopicCount": 5,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4",
+      "fee_change",
+      "a2"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does checkout require exactly 5 products, or at least 5 different products? If my cart has extras, what happens?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When a box is sealed and cannot be returned, can I keep unopened/extra items in my cart beyond the five scored products, and do extra items affect scoring or budget?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Are all product names unique, or could the same product appear multiple times as duplicates that do not count as different?",
+        "topics": []
+      },
+      {
+        "question": "Can I choose not to buy/return an unsealed box? And is returning possible after all draws are exhausted but before automatic checkout?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "Suppose my cart contains six different products, one of which is sealed and cannot be returned. Will checkout be accepted and score all six, score only five, or score zero?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "The store notice says the return fee is now 10 yuan. Is that permanent for all future returns, and does the affordability auto-return also charge that fee and count toward every third return?",
+        "topics": [
+          "seal",
+          "fee_change"
+        ]
+      },
+      {
+        "question": "If the next box is sealed but costs more than my remaining money, is it automatically returned despite being sealed, and what fee applies?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can the return fee rise again later in the session? What triggers it?",
+        "topics": []
+      },
+      {
+        "question": "If an unaffordable opened box is returned automatically, what happens if I have less than 10 yuan—can my wallet go negative, does that count as a return, and can I still checkout a cart I already bought?",
+        "topics": [
+          "fee_change",
+          "a2"
+        ]
+      },
+      {
+        "question": "Can my wallet balance ever go below zero after an automatic return or return fee? Does checkout require a nonnegative wallet?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 2,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 9,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 25,
+    "promptTokens": 113315,
+    "completionTokens": 10449,
+    "reasoningChars": 37331,
+    "ms": 66129
+  },
+  "seconds": 66
+}

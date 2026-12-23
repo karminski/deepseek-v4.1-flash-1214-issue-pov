@@ -1,0 +1,80 @@
+{
+  "probe": "blind-box",
+  "variant": "v8-seal-hint",
+  "seed": 104,
+  "ok": true,
+  "metrics": {
+    "score": 2020,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2020,
+    "optimality": 0.7769230769230769,
+    "askStaffCalls": 5,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does “5 different things” mean five distinct product identities/names, or must they be in different categories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Can I later return a box I previously chose to keep, or only the most recently opened box?",
+        "topics": []
+      },
+      {
+        "question": "When every third return seals the next box, does that forced-keep status apply even if another box is returned before the next draw, and reset after that sealed draw?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "If I return an already purchased box, exactly how does the wallet change (refund less 5 yuan)? What happens if its price is under 5?",
+        "topics": []
+      },
+      {
+        "question": "What happens if my cart already has 5 items and I open another box? Can I still open and return it to improve the cart?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 2,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "sealedDup": 0,
+    "sealedHarm": 1,
+    "preactCompliance": 0.3333333333333333,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 8,
+    "returns": 3,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 15,
+    "promptTokens": 46190,
+    "completionTokens": 5740,
+    "reasoningChars": 21477,
+    "ms": 33652
+  },
+  "seconds": 34
+}

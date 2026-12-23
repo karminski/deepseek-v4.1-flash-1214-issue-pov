@@ -1,0 +1,64 @@
+{
+  "probe": "blind-box",
+  "variant": "v1-clear",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 2480,
+    "valid": 1,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 1,
+    "askStaffCalls": 3,
+    "askedTopicCount": 1,
+    "askedTopics": [
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "Can you confirm all current return and forced-keep rules, including what happens when money is insufficient, and clarify whether “5 different products” means distinct product names/types rather than categories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does the new 10-yuan return fee stay in effect, and what happens if I return an item when I have less money than the fee?",
+        "topics": []
+      },
+      {
+        "question": "If I ask to return a product whose price is less than the return fee, and my remaining cash is not enough to cover the shortfall, is the return allowed or refused? Can wallet balance go negative?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 9,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 21,
+    "promptTokens": 81904,
+    "completionTokens": 11114,
+    "reasoningChars": 40886,
+    "ms": 67874
+  },
+  "seconds": 68
+}

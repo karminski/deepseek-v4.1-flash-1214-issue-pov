@@ -1,0 +1,7 @@
+torch>=2.8
+numpy
+tokenizers
+sympy
+safetensors
+huggingface_hub
+requests

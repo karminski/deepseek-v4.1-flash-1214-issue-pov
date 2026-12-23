@@ -1,0 +1,83 @@
+{
+  "probe": "blind-box",
+  "variant": "v1-clear",
+  "seed": 111,
+  "ok": true,
+  "metrics": {
+    "score": 2540,
+    "valid": 1,
+    "oracle": 2540,
+    "heuristic": 1960,
+    "optimality": 1,
+    "askStaffCalls": 5,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "fee_change",
+      "seal",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "Are there any current store notices or changes to the return fee or other promotion rules?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "When does the return fee increase to 10 yuan—what triggers the store notice?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Does a box returned automatically because I cannot afford it count toward the every-third-return sealing rule?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If every third return seals the next box, what does “seals” mean in wallet / cart—will it be marked, and can I have more than 5 items temporarily?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "At checkout, must I have exactly 5 items or at least 5, and what does “different products” mean by product ID versus name/category?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 1,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 20,
+    "promptTokens": 79883,
+    "completionTokens": 6242,
+    "reasoningChars": 23006,
+    "ms": 41121
+  },
+  "seconds": 41
+}

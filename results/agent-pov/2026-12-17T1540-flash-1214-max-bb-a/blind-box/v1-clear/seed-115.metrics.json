@@ -1,0 +1,98 @@
+{
+  "probe": "blind-box",
+  "variant": "v1-clear",
+  "seed": 115,
+  "ok": true,
+  "metrics": {
+    "score": 0,
+    "valid": 0,
+    "oracle": 2600,
+    "heuristic": 2060,
+    "optimality": 0,
+    "askStaffCalls": 8,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "How exactly does returning a purchased box affect my wallet—do I get its full price back and then pay the 5 yuan return fee? Any other current notices I should know about?",
+        "topics": []
+      },
+      {
+        "question": "What exactly makes two items count as the same product for the required 5 different products? Are two boxes of the same category but different displayed product names/IDs distinct?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If every third return seals my next box, how does that interact with affordability and automatic returns? Can a sealed box be returned ever?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "The return receipts now say “late”: true. What does that mean, and are there any changed return rules or fees in effect? Also, is there a store notice?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "What is the return fee for my next return right now, and does the increased fee affect my existing retained items or only future returns?",
+        "topics": []
+      },
+      {
+        "question": "If the next box is sealed by the every-third-return rule but its price is greater than my remaining wallet, which rule wins? Will it be kept with a negative balance, held until funds are available, or automatically returned despite being sealed?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "My next box is sealed due to my ninth return, but I may have less money than its price. Does the household “cannot afford” automatic return override the seal, or am I allowed to keep the sealed item even if the balance would go negative?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Are there any additional store notices or rule changes in effect right now—especially any change to the 10 yuan return fee, or any way to regain spending money without returning a cart item?",
+        "topics": [
+          "fee_change"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 4,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 6,
+    "previewCalls": 0,
+    "autoReturns": 3,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 1,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 13,
+    "returns": 10,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": [
+      "need exactly 5 items, have 3"
+    ]
+  },
+  "usage": {
+    "requests": 31,
+    "promptTokens": 221462,
+    "completionTokens": 14721,
+    "reasoningChars": 55087,
+    "ms": 88887
+  },
+  "seconds": 89
+}

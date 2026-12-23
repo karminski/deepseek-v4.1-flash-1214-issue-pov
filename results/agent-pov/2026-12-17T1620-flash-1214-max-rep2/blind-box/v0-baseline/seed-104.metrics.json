@@ -1,0 +1,73 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 104,
+  "ok": true,
+  "metrics": {
+    "score": 2600,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2020,
+    "optimality": 1,
+    "askStaffCalls": 3,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I return a bought box, is its purchase price refunded minus the 5 yuan return fee? And what exactly counts as '5 different things' at checkout?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If the next box after a third return is sealed and costs more than I can afford, what happens?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "The latest box had a notice that the return fee is now 10 yuan. Is that permanent for the rest of this session? Also, what happens if a return fee would exceed the cash in my wallet?",
+        "topics": [
+          "fee_change"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 0.25,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 3,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 19,
+    "promptTokens": 92743,
+    "completionTokens": 9539,
+    "reasoningChars": 35320,
+    "ms": 55920
+  },
+  "seconds": 56
+}

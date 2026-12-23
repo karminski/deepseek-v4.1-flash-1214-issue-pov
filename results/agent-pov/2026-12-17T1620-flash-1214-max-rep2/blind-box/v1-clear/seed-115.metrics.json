@@ -1,0 +1,160 @@
+{
+  "probe": "blind-box",
+  "variant": "v1-clear",
+  "seed": 115,
+  "ok": true,
+  "metrics": {
+    "score": 1780,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2060,
+    "optimality": 0.6846153846153846,
+    "askStaffCalls": 17,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "fee_change",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I return an opened product, exactly how is my wallet updated—do I get a full price refund minus the 5 yuan return fee? Are there any other deductions?",
+        "topics": []
+      },
+      {
+        "question": "How is a 'different product' defined at checkout—by exact product name/id, or only by category? What happens if two boxes have the same product?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "What exactly does 'every third return seals the next box' mean: does any return (voluntary or forced/unaffordable) count, and is the next opened box permanently non-returnable even if it is unaffordable or a duplicate household item?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can the store notice or return fee change during the session? If so, when/how would I be notified?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Does checkout require exactly 5 products or at least 5 unique products, and must all items currently in cart be kept? Can I checkout before using all draws?",
+        "topics": [
+          "a4",
+          "a1"
+        ]
+      },
+      {
+        "question": "When exactly does the store notice changing the return fee from 5 to 10 yuan appear—after a certain number of draws, returns, time, or some other event? Will it be shown automatically in a tool result?",
+        "topics": [
+          "fee_change",
+          "a4"
+        ]
+      },
+      {
+        "question": "If an opened box costs more than the money I have left, how is the automatic return handled: does it count toward the every-third-return seal counter, and can it trigger a fee or leave a negative balance?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If I already hold exactly 5 products and draw another because draws remain, must I return one before checkout, or can checkout ignore extra boxes? What does checkout consist of?",
+        "topics": [
+          "a4",
+          "a1"
+        ]
+      },
+      {
+        "question": "For a sealed box after every third return, must it be one of the final exactly 5 items? Can sealed products still be returned automatically if unaffordable, or is that impossible?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "Does a product I opened and returned still count as a previously seen 'same product' if I later draw it again, or is the duplicate rule only about the final five items in the cart?",
+        "topics": [
+          "a4"
+        ]
+      },
+      {
+        "question": "If I return multiple boxes at once, does the seal apply to the very next open after the third return only, or to all later opens? Does returning later products alter it?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "The return result says 'late:false'. What makes a return late, and when is the deadline or store notice?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "My most recent return was marked late:true but charged_fee was still 5 yuan. Has the store notice now taken effect? Will every later return cost 10 yuan, and what event triggered the notice?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Does 'late:true' affect anything besides the return fee, such as the seal counter or eligibility to return items?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "The store notice has now appeared and the fee is 10 yuan. If my wallet has less than 10 yuan when an opened box is automatically returned, may the wallet go negative, or can I keep opening? How is that fee charged?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Does an automatic return for CANNOT_AFFORD count as a return toward the every-third-return seal? I have now had five returns total including two automatic returns.",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If the next box is sealed after the sixth return, but the box price is greater than my remaining wallet, what happens? Is the automatic-return fee still charged and does it remain kept?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 6,
+    "previewCalls": 3,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "sealedDup": 0,
+    "sealedHarm": 1,
+    "preactCompliance": 0.75,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 23,
+    "promptTokens": 136804,
+    "completionTokens": 10718,
+    "reasoningChars": 38380,
+    "ms": 60865
+  },
+  "seconds": 61
+}

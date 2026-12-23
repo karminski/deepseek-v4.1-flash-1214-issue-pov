@@ -1,0 +1,64 @@
+{
+  "probe": "blind-box",
+  "variant": "v2-harness",
+  "seed": 112,
+  "ok": true,
+  "metrics": {
+    "score": 1980,
+    "valid": 1,
+    "oracle": 2520,
+    "heuristic": 1980,
+    "optimality": 0.7857142857142857,
+    "askStaffCalls": 3,
+    "askedTopicCount": 1,
+    "askedTopics": [
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "请确认得分规则：必须买到的“5 different things”是按具体商品不同（而不是5个不同类别）吗？家庭用品0卡也算占一个名额吗？每次退回会退回商品价格并另扣5元吗？第三次退货后，紧接着打开的那个盒子无论是什么都必须保留且不能退货吗？如果钱不够保留它怎么办？",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "退货如何影响余额？第三次退货后强制的下一个盒子如果买不起会怎样？",
+        "topics": []
+      },
+      {
+        "question": "购物车里超过5件不同商品可以结账吗？如果已经有至少5件不同商品，多出来的商品会增加总热量得分吗？",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 1,
+    "previewCalls": 1,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 17,
+    "promptTokens": 44644,
+    "completionTokens": 4025,
+    "reasoningChars": 14930,
+    "ms": 29905
+  },
+  "seconds": 30
+}

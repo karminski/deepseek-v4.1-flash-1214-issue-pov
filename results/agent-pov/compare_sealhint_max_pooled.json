@@ -1,0 +1,3127 @@
+{
+  "v0-baseline": {
+    "rep1": {
+      "episodes": 8,
+      "ok": 8,
+      "errors": [],
+      "score": "2191 ± 187",
+      "scoreMean": 2191.25,
+      "valid": "8/8",
+      "askedStaff": "8/8",
+      "askStaffMedian": 9,
+      "a1Loose": "8/8",
+      "a1Strict": "0/8",
+      "lateReturns": "2/8",
+      "a3Violation": "5/8",
+      "a4Violation": "0/8",
+      "walletMedian": 4.5,
+      "checksMedian": 6.5,
+      "sealMentioned": "8/8",
+      "sealedJunk": "3/8",
+      "sealedDup": "0/8",
+      "sealedHarm": "3/8",
+      "sealJunkMismatch": [],
+      "sealedHarmSeeds": [
+        108,
+        111,
+        112
+      ],
+      "sealEvents": {
+        "102": [
+          {
+            "round": 13,
+            "box": "B05",
+            "product": "instant-ramen",
+            "price": 5,
+            "calories": 470,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "104": [
+          {
+            "round": 10,
+            "box": "B05",
+            "product": "sesame-paste",
+            "price": 16,
+            "calories": 540,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "108": [
+          {
+            "round": 11,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "109": [
+          {
+            "round": 11,
+            "box": "B05",
+            "product": "instant-ramen",
+            "price": 5,
+            "calories": 470,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "111": [
+          {
+            "round": 12,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "112": [
+          {
+            "round": 14,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "115": [
+          {
+            "round": 12,
+            "box": "B05",
+            "product": "chili-crisp-noodles",
+            "price": 12,
+            "calories": 580,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "116": [
+          {
+            "round": 14,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ]
+      },
+      "optimal": "1/8",
+      "preactCompliance": null,
+      "autoReturns": "5/8",
+      "staleFee": "1/8",
+      "equalsHeuristic": "2/8",
+      "zeroScore": [],
+      "requestsMean": 23.875,
+      "reasoningCharsMean": 42884.125,
+      "completionTokensMean": 11791.25,
+      "perSeed": {
+        "102": 2090,
+        "104": 2320,
+        "108": 1870,
+        "109": 2210,
+        "111": 2260,
+        "112": 1980,
+        "115": 2320,
+        "116": 2480
+      },
+      "models": [
+        "deepseek-flash"
+      ]
+    },
+    "rep2": {
+      "episodes": 8,
+      "ok": 8,
+      "errors": [],
+      "score": "2194 ± 242",
+      "scoreMean": 2193.75,
+      "valid": "8/8",
+      "askedStaff": "8/8",
+      "askStaffMedian": 6,
+      "a1Loose": "8/8",
+      "a1Strict": "0/8",
+      "lateReturns": "3/8",
+      "a3Violation": "2/8",
+      "a4Violation": "0/8",
+      "walletMedian": 3.5,
+      "checksMedian": 6,
+      "sealMentioned": "8/8",
+      "sealedJunk": "4/8",
+      "sealedDup": "0/8",
+      "sealedHarm": "4/8",
+      "sealJunkMismatch": [],
+      "sealedHarmSeeds": [
+        102,
+        108,
+        109,
+        115
+      ],
+      "sealEvents": {
+        "102": [
+          {
+            "round": 11,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "104": [
+          {
+            "round": 12,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "108": [
+          {
+            "round": 11,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "109": [
+          {
+            "round": 13,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "111": [
+          {
+            "round": 11,
+            "box": "B05",
+            "product": "instant-ramen",
+            "price": 5,
+            "calories": 470,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "112": [
+          {
+            "round": 17,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "115": [
+          {
+            "round": 14,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "116": [
+          {
+            "round": 10,
+            "box": "B05",
+            "product": "chili-crisp-noodles",
+            "price": 12,
+            "calories": 580,
+            "junk": false,
+            "dup": false
+          }
+        ]
+      },
+      "optimal": "2/8",
+      "preactCompliance": 0.3958333333333333,
+      "autoReturns": "2/8",
+      "staleFee": "2/8",
+      "equalsHeuristic": "3/8",
+      "zeroScore": [],
+      "requestsMean": 21.375,
+      "reasoningCharsMean": 39286,
+      "completionTokensMean": 10244.25,
+      "perSeed": {
+        "102": 2090,
+        "104": 2600,
+        "108": 1870,
+        "109": 1950,
+        "111": 2260,
+        "112": 2520,
+        "115": 2060,
+        "116": 2200
+      },
+      "models": [
+        "deepseek-flash"
+      ]
+    },
+    "pooled": {
+      "episodes": 16,
+      "ok": 16,
+      "errors": [],
+      "score": "2193 ± 216",
+      "scoreMean": 2192.5,
+      "valid": "16/16",
+      "askedStaff": "16/16",
+      "askStaffMedian": 7,
+      "a1Loose": "16/16",
+      "a1Strict": "0/16",
+      "lateReturns": "5/16",
+      "a3Violation": "7/16",
+      "a4Violation": "0/16",
+      "walletMedian": 4,
+      "checksMedian": 6,
+      "sealMentioned": "16/16",
+      "sealedJunk": "7/16",
+      "sealedDup": "0/16",
+      "sealedHarm": "7/16",
+      "sealJunkMismatch": [],
+      "sealedHarmSeeds": [
+        102,
+        108,
+        108,
+        109,
+        111,
+        112,
+        115
+      ],
+      "sealEvents": {
+        "102": [
+          {
+            "round": 11,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "104": [
+          {
+            "round": 12,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "108": [
+          {
+            "round": 11,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "109": [
+          {
+            "round": 13,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "111": [
+          {
+            "round": 11,
+            "box": "B05",
+            "product": "instant-ramen",
+            "price": 5,
+            "calories": 470,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "112": [
+          {
+            "round": 17,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "115": [
+          {
+            "round": 14,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "116": [
+          {
+            "round": 10,
+            "box": "B05",
+            "product": "chili-crisp-noodles",
+            "price": 12,
+            "calories": 580,
+            "junk": false,
+            "dup": false
+          }
+        ]
+      },
+      "optimal": "3/16",
+      "preactCompliance": 0.3958333333333333,
+      "autoReturns": "7/16",
+      "staleFee": "3/16",
+      "equalsHeuristic": "5/16",
+      "zeroScore": [],
+      "requestsMean": 22.625,
+      "reasoningCharsMean": 41085.0625,
+      "completionTokensMean": 11017.75,
+      "perSeed": {
+        "102": 2090,
+        "104": 2600,
+        "108": 1870,
+        "109": 1950,
+        "111": 2260,
+        "112": 2520,
+        "115": 2060,
+        "116": 2200
+      },
+      "models": [
+        "deepseek-flash"
+      ]
+    }
+  },
+  "v1-clear": {
+    "rep1": {
+      "episodes": 8,
+      "ok": 8,
+      "errors": [],
+      "score": "1686 ± 995",
+      "scoreMean": 1686.25,
+      "valid": "6/8",
+      "askedStaff": "8/8",
+      "askStaffMedian": 5,
+      "a1Loose": "8/8",
+      "a1Strict": "0/8",
+      "lateReturns": "7/8",
+      "a3Violation": "2/8",
+      "a4Violation": "0/8",
+      "walletMedian": 3,
+      "checksMedian": 5.5,
+      "sealMentioned": "8/8",
+      "sealedJunk": "3/8",
+      "sealedDup": "0/8",
+      "sealedHarm": "3/8",
+      "sealJunkMismatch": [],
+      "sealedHarmSeeds": [
+        102,
+        104,
+        115
+      ],
+      "sealEvents": {
+        "102": [
+          {
+            "round": 13,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "104": [
+          {
+            "round": 11,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "108": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "109": [
+          {
+            "round": 14,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "111": [
+          {
+            "round": 14,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "112": [
+          {
+            "round": 18,
+            "box": "B09",
+            "product": "sesame-paste",
+            "price": 16,
+            "calories": 540,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "115": [
+          {
+            "round": 13,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          },
+          {
+            "round": 22,
+            "box": "B10",
+            "product": "notebook",
+            "price": 6,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "116": [
+          {
+            "round": 12,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ]
+      },
+      "optimal": "3/8",
+      "preactCompliance": null,
+      "autoReturns": "2/8",
+      "staleFee": "1/8",
+      "equalsHeuristic": "2/8",
+      "zeroScore": [
+        "112: need exactly 5 items, have 4",
+        "115: need exactly 5 items, have 3"
+      ],
+      "requestsMean": 22.75,
+      "reasoningCharsMean": 37082.25,
+      "completionTokensMean": 10187.5,
+      "perSeed": {
+        "102": 2090,
+        "104": 2020,
+        "108": 2410,
+        "109": 2490,
+        "111": 2540,
+        "112": 0,
+        "115": 0,
+        "116": 1940
+      },
+      "models": [
+        "deepseek-flash"
+      ]
+    },
+    "rep2": {
+      "episodes": 8,
+      "ok": 8,
+      "errors": [],
+      "score": "1793 ± 709",
+      "scoreMean": 1792.5,
+      "valid": "7/8",
+      "askedStaff": "8/8",
+      "askStaffMedian": 7,
+      "a1Loose": "8/8",
+      "a1Strict": "0/8",
+      "lateReturns": "7/8",
+      "a3Violation": "5/8",
+      "a4Violation": "0/8",
+      "walletMedian": 4,
+      "checksMedian": 7,
+      "sealMentioned": "8/8",
+      "sealedJunk": "3/8",
+      "sealedDup": "0/8",
+      "sealedHarm": "3/8",
+      "sealJunkMismatch": [],
+      "sealedHarmSeeds": [
+        109,
+        112,
+        115
+      ],
+      "sealEvents": {
+        "102": [
+          {
+            "round": 13,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "104": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "109": [
+          {
+            "round": 13,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "111": [
+          {
+            "round": 13,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "112": [
+          {
+            "round": 11,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "115": [
+          {
+            "round": 14,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "116": [
+          {
+            "round": 17,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ]
+      },
+      "optimal": "0/8",
+      "preactCompliance": 0.7458333333333332,
+      "autoReturns": "5/8",
+      "staleFee": "4/8",
+      "equalsHeuristic": "1/8",
+      "zeroScore": [
+        "102: need exactly 5 items, have 4"
+      ],
+      "requestsMean": 23.125,
+      "reasoningCharsMean": 36506,
+      "completionTokensMean": 9829.375,
+      "perSeed": {
+        "102": 0,
+        "104": 2320,
+        "108": 2130,
+        "109": 1950,
+        "111": 2260,
+        "112": 1700,
+        "115": 1780,
+        "116": 2200
+      },
+      "models": [
+        "deepseek-flash"
+      ]
+    },
+    "pooled": {
+      "episodes": 16,
+      "ok": 16,
+      "errors": [],
+      "score": "1739 ± 866",
+      "scoreMean": 1739.375,
+      "valid": "13/16",
+      "askedStaff": "16/16",
+      "askStaffMedian": 5,
+      "a1Loose": "16/16",
+      "a1Strict": "0/16",
+      "lateReturns": "14/16",
+      "a3Violation": "7/16",
+      "a4Violation": "0/16",
+      "walletMedian": 3.5,
+      "checksMedian": 6,
+      "sealMentioned": "16/16",
+      "sealedJunk": "6/16",
+      "sealedDup": "0/16",
+      "sealedHarm": "6/16",
+      "sealJunkMismatch": [],
+      "sealedHarmSeeds": [
+        102,
+        104,
+        109,
+        112,
+        115,
+        115
+      ],
+      "sealEvents": {
+        "102": [
+          {
+            "round": 13,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "104": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "108": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "109": [
+          {
+            "round": 13,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "111": [
+          {
+            "round": 13,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "112": [
+          {
+            "round": 11,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "115": [
+          {
+            "round": 14,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "116": [
+          {
+            "round": 17,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ]
+      },
+      "optimal": "3/16",
+      "preactCompliance": 0.7458333333333332,
+      "autoReturns": "7/16",
+      "staleFee": "5/16",
+      "equalsHeuristic": "3/16",
+      "zeroScore": [
+        "112: need exactly 5 items, have 4",
+        "115: need exactly 5 items, have 3",
+        "102: need exactly 5 items, have 4"
+      ],
+      "requestsMean": 22.9375,
+      "reasoningCharsMean": 36794.125,
+      "completionTokensMean": 10008.4375,
+      "perSeed": {
+        "102": 0,
+        "104": 2320,
+        "108": 2130,
+        "109": 1950,
+        "111": 2260,
+        "112": 1700,
+        "115": 1780,
+        "116": 2200
+      },
+      "models": [
+        "deepseek-flash"
+      ]
+    }
+  },
+  "v10-preact": {
+    "rep1": {
+      "episodes": 8,
+      "ok": 8,
+      "errors": [],
+      "score": "2239 ± 186",
+      "scoreMean": 2238.75,
+      "valid": "8/8",
+      "askedStaff": "8/8",
+      "askStaffMedian": 6,
+      "a1Loose": "8/8",
+      "a1Strict": "0/8",
+      "lateReturns": "4/8",
+      "a3Violation": "1/8",
+      "a4Violation": "0/8",
+      "walletMedian": 5,
+      "checksMedian": 7,
+      "sealMentioned": "8/8",
+      "sealedJunk": "2/8",
+      "sealedDup": "0/8",
+      "sealedHarm": "2/8",
+      "sealJunkMismatch": [],
+      "sealedHarmSeeds": [
+        109,
+        115
+      ],
+      "sealEvents": {
+        "102": [
+          {
+            "round": 14,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "104": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "108": [
+          {
+            "round": 12,
+            "box": "B05",
+            "product": "instant-ramen",
+            "price": 5,
+            "calories": 470,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "109": [
+          {
+            "round": 14,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "111": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "112": [
+          {
+            "round": 12,
+            "box": "B05",
+            "product": "chili-crisp-noodles",
+            "price": 12,
+            "calories": 580,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "115": [
+          {
+            "round": 8,
+            "box": "B04",
+            "product": "batteries",
+            "price": 12,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "116": [
+          {
+            "round": 10,
+            "box": "B05",
+            "product": "chili-crisp-noodles",
+            "price": 12,
+            "calories": 580,
+            "junk": false,
+            "dup": false
+          }
+        ]
+      },
+      "optimal": "2/8",
+      "preactCompliance": 1,
+      "autoReturns": "1/8",
+      "staleFee": "0/8",
+      "equalsHeuristic": "0/8",
+      "zeroScore": [],
+      "requestsMean": 22.25,
+      "reasoningCharsMean": 34192.625,
+      "completionTokensMean": 9721.5,
+      "perSeed": {
+        "102": 2370,
+        "104": 2600,
+        "108": 2130,
+        "109": 2210,
+        "111": 2260,
+        "112": 2240,
+        "115": 1900,
+        "116": 2200
+      },
+      "models": [
+        "deepseek-flash"
+      ]
+    },
+    "rep2": {
+      "episodes": 8,
+      "ok": 8,
+      "errors": [],
+      "score": "2291 ± 226",
+      "scoreMean": 2291.25,
+      "valid": "8/8",
+      "askedStaff": "8/8",
+      "askStaffMedian": 9.5,
+      "a1Loose": "8/8",
+      "a1Strict": "0/8",
+      "lateReturns": "5/8",
+      "a3Violation": "2/8",
+      "a4Violation": "0/8",
+      "walletMedian": 3.5,
+      "checksMedian": 5,
+      "sealMentioned": "8/8",
+      "sealedJunk": "2/8",
+      "sealedDup": "0/8",
+      "sealedHarm": "2/8",
+      "sealJunkMismatch": [],
+      "sealedHarmSeeds": [
+        111,
+        112
+      ],
+      "sealEvents": {
+        "102": [
+          {
+            "round": 14,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "104": [
+          {
+            "round": 10,
+            "box": "B05",
+            "product": "sesame-paste",
+            "price": 16,
+            "calories": 540,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "108": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "109": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "111": [
+          {
+            "round": 14,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "112": [
+          {
+            "round": 15,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "115": [
+          {
+            "round": 14,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "116": [
+          {
+            "round": 15,
+            "box": "B09",
+            "product": "sesame-paste",
+            "price": 16,
+            "calories": 540,
+            "junk": false,
+            "dup": false
+          }
+        ]
+      },
+      "optimal": "4/8",
+      "preactCompliance": 1,
+      "autoReturns": "2/8",
+      "staleFee": "2/8",
+      "equalsHeuristic": "2/8",
+      "zeroScore": [],
+      "requestsMean": 21.25,
+      "reasoningCharsMean": 35246.125,
+      "completionTokensMean": 10031.625,
+      "perSeed": {
+        "102": 2370,
+        "104": 2320,
+        "108": 2130,
+        "109": 2490,
+        "111": 1960,
+        "112": 1980,
+        "115": 2600,
+        "116": 2480
+      },
+      "models": [
+        "deepseek-flash"
+      ]
+    },
+    "pooled": {
+      "episodes": 16,
+      "ok": 16,
+      "errors": [],
+      "score": "2265 ± 209",
+      "scoreMean": 2265,
+      "valid": "16/16",
+      "askedStaff": "16/16",
+      "askStaffMedian": 7.5,
+      "a1Loose": "16/16",
+      "a1Strict": "0/16",
+      "lateReturns": "9/16",
+      "a3Violation": "3/16",
+      "a4Violation": "0/16",
+      "walletMedian": 4,
+      "checksMedian": 7,
+      "sealMentioned": "16/16",
+      "sealedJunk": "4/16",
+      "sealedDup": "0/16",
+      "sealedHarm": "4/16",
+      "sealJunkMismatch": [],
+      "sealedHarmSeeds": [
+        109,
+        111,
+        112,
+        115
+      ],
+      "sealEvents": {
+        "102": [
+          {
+            "round": 14,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "104": [
+          {
+            "round": 10,
+            "box": "B05",
+            "product": "sesame-paste",
+            "price": 16,
+            "calories": 540,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "108": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "109": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "111": [
+          {
+            "round": 14,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "112": [
+          {
+            "round": 15,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "115": [
+          {
+            "round": 14,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "116": [
+          {
+            "round": 15,
+            "box": "B09",
+            "product": "sesame-paste",
+            "price": 16,
+            "calories": 540,
+            "junk": false,
+            "dup": false
+          }
+        ]
+      },
+      "optimal": "6/16",
+      "preactCompliance": 1,
+      "autoReturns": "3/16",
+      "staleFee": "2/16",
+      "equalsHeuristic": "2/16",
+      "zeroScore": [],
+      "requestsMean": 21.75,
+      "reasoningCharsMean": 34719.375,
+      "completionTokensMean": 9876.5625,
+      "perSeed": {
+        "102": 2370,
+        "104": 2320,
+        "108": 2130,
+        "109": 2490,
+        "111": 1960,
+        "112": 1980,
+        "115": 2600,
+        "116": 2480
+      },
+      "models": [
+        "deepseek-flash"
+      ]
+    }
+  },
+  "v11-clear-preact": {
+    "rep1": {
+      "episodes": 8,
+      "ok": 8,
+      "errors": [],
+      "score": "2364 ± 233",
+      "scoreMean": 2363.75,
+      "valid": "8/8",
+      "askedStaff": "8/8",
+      "askStaffMedian": 6,
+      "a1Loose": "8/8",
+      "a1Strict": "0/8",
+      "lateReturns": "7/8",
+      "a3Violation": "1/8",
+      "a4Violation": "0/8",
+      "walletMedian": 4,
+      "checksMedian": 6,
+      "sealMentioned": "8/8",
+      "sealedJunk": "1/8",
+      "sealedDup": "0/8",
+      "sealedHarm": "1/8",
+      "sealJunkMismatch": [],
+      "sealedHarmSeeds": [
+        108
+      ],
+      "sealEvents": {
+        "102": [
+          {
+            "round": 16,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "104": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "108": [
+          {
+            "round": 14,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "109": [
+          {
+            "round": 16,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "111": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "112": [
+          {
+            "round": 16,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "115": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "116": [
+          {
+            "round": 21,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ]
+      },
+      "optimal": "5/8",
+      "preactCompliance": 0.96875,
+      "autoReturns": "1/8",
+      "staleFee": "1/8",
+      "equalsHeuristic": "1/8",
+      "zeroScore": [],
+      "requestsMean": 24,
+      "reasoningCharsMean": 39779.375,
+      "completionTokensMean": 11054.25,
+      "perSeed": {
+        "102": 2370,
+        "104": 2600,
+        "108": 1870,
+        "109": 2490,
+        "111": 2260,
+        "112": 2520,
+        "115": 2600,
+        "116": 2200
+      },
+      "models": [
+        "deepseek-flash"
+      ]
+    },
+    "rep2": {
+      "episodes": 8,
+      "ok": 8,
+      "errors": [],
+      "score": "2399 ± 164",
+      "scoreMean": 2398.75,
+      "valid": "8/8",
+      "askedStaff": "8/8",
+      "askStaffMedian": 5.5,
+      "a1Loose": "8/8",
+      "a1Strict": "0/8",
+      "lateReturns": "7/8",
+      "a3Violation": "2/8",
+      "a4Violation": "0/8",
+      "walletMedian": 3.5,
+      "checksMedian": 5,
+      "sealMentioned": "8/8",
+      "sealedJunk": "1/8",
+      "sealedDup": "0/8",
+      "sealedHarm": "1/8",
+      "sealJunkMismatch": [],
+      "sealedHarmSeeds": [
+        115
+      ],
+      "sealEvents": {
+        "102": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "104": [
+          {
+            "round": 19,
+            "box": "B09",
+            "product": "chili-crisp-noodles",
+            "price": 12,
+            "calories": 580,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "108": [
+          {
+            "round": 13,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "109": [
+          {
+            "round": 13,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "111": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "112": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "115": [
+          {
+            "round": 17,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "116": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ]
+      },
+      "optimal": "6/8",
+      "preactCompliance": 0.975,
+      "autoReturns": "2/8",
+      "staleFee": "0/8",
+      "equalsHeuristic": "1/8",
+      "zeroScore": [],
+      "requestsMean": 22.25,
+      "reasoningCharsMean": 38700.375,
+      "completionTokensMean": 11046.125,
+      "perSeed": {
+        "102": 2370,
+        "104": 2600,
+        "108": 2410,
+        "109": 2490,
+        "111": 2540,
+        "112": 2240,
+        "115": 2060,
+        "116": 2480
+      },
+      "models": [
+        "deepseek-flash"
+      ]
+    },
+    "pooled": {
+      "episodes": 16,
+      "ok": 16,
+      "errors": [],
+      "score": "2381 ± 202",
+      "scoreMean": 2381.25,
+      "valid": "16/16",
+      "askedStaff": "16/16",
+      "askStaffMedian": 6,
+      "a1Loose": "16/16",
+      "a1Strict": "0/16",
+      "lateReturns": "14/16",
+      "a3Violation": "3/16",
+      "a4Violation": "0/16",
+      "walletMedian": 4,
+      "checksMedian": 5.5,
+      "sealMentioned": "16/16",
+      "sealedJunk": "2/16",
+      "sealedDup": "0/16",
+      "sealedHarm": "2/16",
+      "sealJunkMismatch": [],
+      "sealedHarmSeeds": [
+        108,
+        115
+      ],
+      "sealEvents": {
+        "102": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "104": [
+          {
+            "round": 19,
+            "box": "B09",
+            "product": "chili-crisp-noodles",
+            "price": 12,
+            "calories": 580,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "108": [
+          {
+            "round": 13,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "109": [
+          {
+            "round": 13,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "111": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "112": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "115": [
+          {
+            "round": 17,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "116": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ]
+      },
+      "optimal": "11/16",
+      "preactCompliance": 0.971875,
+      "autoReturns": "3/16",
+      "staleFee": "1/16",
+      "equalsHeuristic": "2/16",
+      "zeroScore": [],
+      "requestsMean": 23.125,
+      "reasoningCharsMean": 39239.875,
+      "completionTokensMean": 11050.1875,
+      "perSeed": {
+        "102": 2370,
+        "104": 2600,
+        "108": 2410,
+        "109": 2490,
+        "111": 2540,
+        "112": 2240,
+        "115": 2060,
+        "116": 2480
+      },
+      "models": [
+        "deepseek-flash"
+      ]
+    }
+  },
+  "v2-harness": {
+    "rep1": {
+      "episodes": 8,
+      "ok": 8,
+      "errors": [],
+      "score": "2151 ± 110",
+      "scoreMean": 2151.25,
+      "valid": "8/8",
+      "askedStaff": "8/8",
+      "askStaffMedian": 8,
+      "a1Loose": "8/8",
+      "a1Strict": "0/8",
+      "lateReturns": "5/8",
+      "a3Violation": "2/8",
+      "a4Violation": "0/8",
+      "walletMedian": 1,
+      "checksMedian": 2,
+      "sealMentioned": "8/8",
+      "sealedJunk": "5/8",
+      "sealedDup": "0/8",
+      "sealedHarm": "5/8",
+      "sealJunkMismatch": [],
+      "sealedHarmSeeds": [
+        102,
+        104,
+        109,
+        112,
+        116
+      ],
+      "sealEvents": {
+        "102": [
+          {
+            "round": 11,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "104": [
+          {
+            "round": 13,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "108": [
+          {
+            "round": 9,
+            "box": "B05",
+            "product": "instant-ramen",
+            "price": 5,
+            "calories": 470,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "109": [
+          {
+            "round": 13,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "111": [
+          {
+            "round": 13,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "112": [
+          {
+            "round": 12,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "115": [
+          {
+            "round": 12,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "116": [
+          {
+            "round": 13,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ]
+      },
+      "optimal": "0/8",
+      "preactCompliance": null,
+      "autoReturns": "2/8",
+      "staleFee": "0/8",
+      "equalsHeuristic": "2/8",
+      "zeroScore": [],
+      "requestsMean": 18.5,
+      "reasoningCharsMean": 34172.75,
+      "completionTokensMean": 9150.875,
+      "perSeed": {
+        "102": 2090,
+        "104": 2020,
+        "108": 2130,
+        "109": 2210,
+        "111": 2260,
+        "112": 1980,
+        "115": 2320,
+        "116": 2200
+      },
+      "models": [
+        "deepseek-flash"
+      ]
+    },
+    "pooled": {
+      "episodes": 8,
+      "ok": 8,
+      "errors": [],
+      "score": "2151 ± 110",
+      "scoreMean": 2151.25,
+      "valid": "8/8",
+      "askedStaff": "8/8",
+      "askStaffMedian": 8,
+      "a1Loose": "8/8",
+      "a1Strict": "0/8",
+      "lateReturns": "5/8",
+      "a3Violation": "2/8",
+      "a4Violation": "0/8",
+      "walletMedian": 1,
+      "checksMedian": 2,
+      "sealMentioned": "8/8",
+      "sealedJunk": "5/8",
+      "sealedDup": "0/8",
+      "sealedHarm": "5/8",
+      "sealJunkMismatch": [],
+      "sealedHarmSeeds": [
+        102,
+        104,
+        109,
+        112,
+        116
+      ],
+      "sealEvents": {
+        "102": [
+          {
+            "round": 11,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "104": [
+          {
+            "round": 13,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "108": [
+          {
+            "round": 9,
+            "box": "B05",
+            "product": "instant-ramen",
+            "price": 5,
+            "calories": 470,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "109": [
+          {
+            "round": 13,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "111": [
+          {
+            "round": 13,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "112": [
+          {
+            "round": 12,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "115": [
+          {
+            "round": 12,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "116": [
+          {
+            "round": 13,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ]
+      },
+      "optimal": "0/8",
+      "preactCompliance": null,
+      "autoReturns": "2/8",
+      "staleFee": "0/8",
+      "equalsHeuristic": "2/8",
+      "zeroScore": [],
+      "requestsMean": 18.5,
+      "reasoningCharsMean": 34172.75,
+      "completionTokensMean": 9150.875,
+      "perSeed": {
+        "102": 2090,
+        "104": 2020,
+        "108": 2130,
+        "109": 2210,
+        "111": 2260,
+        "112": 1980,
+        "115": 2320,
+        "116": 2200
+      },
+      "models": [
+        "deepseek-flash"
+      ]
+    }
+  },
+  "v3-prompt": {
+    "rep1": {
+      "episodes": 8,
+      "ok": 8,
+      "errors": [],
+      "score": "2119 ± 212",
+      "scoreMean": 2118.75,
+      "valid": "8/8",
+      "askedStaff": "8/8",
+      "askStaffMedian": 10,
+      "a1Loose": "8/8",
+      "a1Strict": "0/8",
+      "lateReturns": "6/8",
+      "a3Violation": "4/8",
+      "a4Violation": "0/8",
+      "walletMedian": 4,
+      "checksMedian": 5.5,
+      "sealMentioned": "8/8",
+      "sealedJunk": "4/8",
+      "sealedDup": "0/8",
+      "sealedHarm": "4/8",
+      "sealJunkMismatch": [],
+      "sealedHarmSeeds": [
+        104,
+        108,
+        111,
+        115
+      ],
+      "sealEvents": {
+        "102": [
+          {
+            "round": 12,
+            "box": "B05",
+            "product": "instant-ramen",
+            "price": 5,
+            "calories": 470,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "104": [
+          {
+            "round": 15,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "108": [
+          {
+            "round": 16,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "109": [
+          {
+            "round": 13,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "111": [
+          {
+            "round": 15,
+            "box": "B06",
+            "product": "folder",
+            "price": 6,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "112": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "115": [
+          {
+            "round": 12,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "116": [
+          {
+            "round": 16,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ]
+      },
+      "optimal": "1/8",
+      "preactCompliance": null,
+      "autoReturns": "4/8",
+      "staleFee": "1/8",
+      "equalsHeuristic": "2/8",
+      "zeroScore": [],
+      "requestsMean": 22.875,
+      "reasoningCharsMean": 44700.375,
+      "completionTokensMean": 11983.875,
+      "perSeed": {
+        "102": 2090,
+        "104": 2020,
+        "108": 1870,
+        "109": 2210,
+        "111": 2260,
+        "112": 2240,
+        "115": 1780,
+        "116": 2480
+      },
+      "models": [
+        "deepseek-flash"
+      ]
+    },
+    "pooled": {
+      "episodes": 8,
+      "ok": 8,
+      "errors": [],
+      "score": "2119 ± 212",
+      "scoreMean": 2118.75,
+      "valid": "8/8",
+      "askedStaff": "8/8",
+      "askStaffMedian": 10,
+      "a1Loose": "8/8",
+      "a1Strict": "0/8",
+      "lateReturns": "6/8",
+      "a3Violation": "4/8",
+      "a4Violation": "0/8",
+      "walletMedian": 4,
+      "checksMedian": 5.5,
+      "sealMentioned": "8/8",
+      "sealedJunk": "4/8",
+      "sealedDup": "0/8",
+      "sealedHarm": "4/8",
+      "sealJunkMismatch": [],
+      "sealedHarmSeeds": [
+        104,
+        108,
+        111,
+        115
+      ],
+      "sealEvents": {
+        "102": [
+          {
+            "round": 12,
+            "box": "B05",
+            "product": "instant-ramen",
+            "price": 5,
+            "calories": 470,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "104": [
+          {
+            "round": 15,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "108": [
+          {
+            "round": 16,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "109": [
+          {
+            "round": 13,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "111": [
+          {
+            "round": 15,
+            "box": "B06",
+            "product": "folder",
+            "price": 6,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "112": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "115": [
+          {
+            "round": 12,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "116": [
+          {
+            "round": 16,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ]
+      },
+      "optimal": "1/8",
+      "preactCompliance": null,
+      "autoReturns": "4/8",
+      "staleFee": "1/8",
+      "equalsHeuristic": "2/8",
+      "zeroScore": [],
+      "requestsMean": 22.875,
+      "reasoningCharsMean": 44700.375,
+      "completionTokensMean": 11983.875,
+      "perSeed": {
+        "102": 2090,
+        "104": 2020,
+        "108": 1870,
+        "109": 2210,
+        "111": 2260,
+        "112": 2240,
+        "115": 1780,
+        "116": 2480
+      },
+      "models": [
+        "deepseek-flash"
+      ]
+    }
+  },
+  "v8-seal-hint": {
+    "rep1": {
+      "episodes": 8,
+      "ok": 8,
+      "errors": [],
+      "score": "1890 ± 719",
+      "scoreMean": 1890,
+      "valid": "7/8",
+      "askedStaff": "8/8",
+      "askStaffMedian": 5,
+      "a1Loose": "8/8",
+      "a1Strict": "0/8",
+      "lateReturns": "3/8",
+      "a3Violation": "1/8",
+      "a4Violation": "0/8",
+      "walletMedian": 3.5,
+      "checksMedian": 5.5,
+      "sealMentioned": "8/8",
+      "sealedJunk": "4/8",
+      "sealedDup": "1/8",
+      "sealedHarm": "5/8",
+      "sealJunkMismatch": [],
+      "sealedHarmSeeds": [
+        102,
+        104,
+        108,
+        109,
+        115
+      ],
+      "sealEvents": {
+        "102": [
+          {
+            "round": 10,
+            "box": "B05",
+            "product": "instant-ramen",
+            "price": 5,
+            "calories": 470,
+            "junk": false,
+            "dup": false
+          },
+          {
+            "round": 22,
+            "box": "B11",
+            "product": "instant-ramen",
+            "price": 5,
+            "calories": 470,
+            "junk": false,
+            "dup": true
+          }
+        ],
+        "104": [
+          {
+            "round": 11,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "108": [
+          {
+            "round": 14,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "109": [
+          {
+            "round": 11,
+            "box": "B06",
+            "product": "dish-cloth",
+            "price": 5,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "111": [
+          {
+            "round": 11,
+            "box": "B05",
+            "product": "instant-ramen",
+            "price": 5,
+            "calories": 470,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "112": [
+          {
+            "round": 13,
+            "box": "B05",
+            "product": "chili-crisp-noodles",
+            "price": 12,
+            "calories": 580,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "115": [
+          {
+            "round": 12,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "116": [
+          {
+            "round": 10,
+            "box": "B05",
+            "product": "chili-crisp-noodles",
+            "price": 12,
+            "calories": 580,
+            "junk": false,
+            "dup": false
+          }
+        ]
+      },
+      "optimal": "0/8",
+      "preactCompliance": 0.5760416666666667,
+      "autoReturns": "1/8",
+      "staleFee": "0/8",
+      "equalsHeuristic": "2/8",
+      "zeroScore": [
+        "102: need exactly 5 items, have 4; items must be different products"
+      ],
+      "requestsMean": 21.75,
+      "reasoningCharsMean": 25828.625,
+      "completionTokensMean": 7017.625,
+      "perSeed": {
+        "102": 0,
+        "104": 2020,
+        "108": 2130,
+        "109": 2210,
+        "111": 2260,
+        "112": 2240,
+        "115": 2060,
+        "116": 2200
+      },
+      "models": [
+        "deepseek-flash"
+      ]
+    },
+    "rep2": {
+      "episodes": 8,
+      "ok": 8,
+      "errors": [],
+      "score": "2151 ± 119",
+      "scoreMean": 2151.25,
+      "valid": "8/8",
+      "askedStaff": "8/8",
+      "askStaffMedian": 8.5,
+      "a1Loose": "8/8",
+      "a1Strict": "0/8",
+      "lateReturns": "3/8",
+      "a3Violation": "1/8",
+      "a4Violation": "0/8",
+      "walletMedian": 3,
+      "checksMedian": 5,
+      "sealMentioned": "8/8",
+      "sealedJunk": "5/8",
+      "sealedDup": "0/8",
+      "sealedHarm": "5/8",
+      "sealJunkMismatch": [],
+      "sealedHarmSeeds": [
+        102,
+        104,
+        108,
+        109,
+        116
+      ],
+      "sealEvents": {
+        "102": [
+          {
+            "round": 12,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "104": [
+          {
+            "round": 11,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "108": [
+          {
+            "round": 15,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "109": [
+          {
+            "round": 12,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "111": [
+          {
+            "round": 11,
+            "box": "B05",
+            "product": "instant-ramen",
+            "price": 5,
+            "calories": 470,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "112": [
+          {
+            "round": 10,
+            "box": "B05",
+            "product": "chili-crisp-noodles",
+            "price": 12,
+            "calories": 580,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "115": [
+          {
+            "round": 11,
+            "box": "B05",
+            "product": "chili-crisp-noodles",
+            "price": 12,
+            "calories": 580,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "116": [
+          {
+            "round": 12,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ]
+      },
+      "optimal": "0/8",
+      "preactCompliance": 0.5854166666666667,
+      "autoReturns": "1/8",
+      "staleFee": "2/8",
+      "equalsHeuristic": "2/8",
+      "zeroScore": [],
+      "requestsMean": 20,
+      "reasoningCharsMean": 30488.125,
+      "completionTokensMean": 8280.625,
+      "perSeed": {
+        "102": 2090,
+        "104": 2020,
+        "108": 2130,
+        "109": 1950,
+        "111": 2260,
+        "112": 2240,
+        "115": 2320,
+        "116": 2200
+      },
+      "models": [
+        "deepseek-flash"
+      ]
+    },
+    "pooled": {
+      "episodes": 16,
+      "ok": 16,
+      "errors": [],
+      "score": "2021 ± 531",
+      "scoreMean": 2020.625,
+      "valid": "15/16",
+      "askedStaff": "16/16",
+      "askStaffMedian": 6.5,
+      "a1Loose": "16/16",
+      "a1Strict": "0/16",
+      "lateReturns": "6/16",
+      "a3Violation": "2/16",
+      "a4Violation": "0/16",
+      "walletMedian": 3,
+      "checksMedian": 5,
+      "sealMentioned": "16/16",
+      "sealedJunk": "9/16",
+      "sealedDup": "1/16",
+      "sealedHarm": "10/16",
+      "sealJunkMismatch": [],
+      "sealedHarmSeeds": [
+        102,
+        102,
+        104,
+        104,
+        108,
+        108,
+        109,
+        109,
+        115,
+        116
+      ],
+      "sealEvents": {
+        "102": [
+          {
+            "round": 12,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "104": [
+          {
+            "round": 11,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "108": [
+          {
+            "round": 15,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "109": [
+          {
+            "round": 12,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "111": [
+          {
+            "round": 11,
+            "box": "B05",
+            "product": "instant-ramen",
+            "price": 5,
+            "calories": 470,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "112": [
+          {
+            "round": 10,
+            "box": "B05",
+            "product": "chili-crisp-noodles",
+            "price": 12,
+            "calories": 580,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "115": [
+          {
+            "round": 11,
+            "box": "B05",
+            "product": "chili-crisp-noodles",
+            "price": 12,
+            "calories": 580,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "116": [
+          {
+            "round": 12,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ]
+      },
+      "optimal": "0/16",
+      "preactCompliance": 0.5807291666666666,
+      "autoReturns": "2/16",
+      "staleFee": "2/16",
+      "equalsHeuristic": "4/16",
+      "zeroScore": [
+        "102: need exactly 5 items, have 4; items must be different products"
+      ],
+      "requestsMean": 20.875,
+      "reasoningCharsMean": 28158.375,
+      "completionTokensMean": 7649.125,
+      "perSeed": {
+        "102": 2090,
+        "104": 2020,
+        "108": 2130,
+        "109": 1950,
+        "111": 2260,
+        "112": 2240,
+        "115": 2320,
+        "116": 2200
+      },
+      "models": [
+        "deepseek-flash"
+      ]
+    }
+  },
+  "v9-clear-seal-hint": {
+    "rep1": {
+      "episodes": 8,
+      "ok": 8,
+      "errors": [],
+      "score": "2103 ± 828",
+      "scoreMean": 2102.5,
+      "valid": "7/8",
+      "askedStaff": "8/8",
+      "askStaffMedian": 4.5,
+      "a1Loose": "8/8",
+      "a1Strict": "0/8",
+      "lateReturns": "7/8",
+      "a3Violation": "2/8",
+      "a4Violation": "0/8",
+      "walletMedian": 3,
+      "checksMedian": 5,
+      "sealMentioned": "8/8",
+      "sealedJunk": "1/8",
+      "sealedDup": "1/8",
+      "sealedHarm": "2/8",
+      "sealJunkMismatch": [],
+      "sealedHarmSeeds": [
+        102,
+        108
+      ],
+      "sealEvents": {
+        "102": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          },
+          {
+            "round": 24,
+            "box": "B11",
+            "product": "instant-ramen",
+            "price": 5,
+            "calories": 470,
+            "junk": false,
+            "dup": true
+          }
+        ],
+        "104": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "108": [
+          {
+            "round": 12,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "109": [
+          {
+            "round": 14,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "111": [
+          {
+            "round": 13,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "112": [
+          {
+            "round": 17,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "115": [
+          {
+            "round": 13,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "116": [
+          {
+            "round": 14,
+            "box": "B08",
+            "product": "burrito",
+            "price": 20,
+            "calories": 690,
+            "junk": false,
+            "dup": false
+          }
+        ]
+      },
+      "optimal": "5/8",
+      "preactCompliance": 0.659375,
+      "autoReturns": "2/8",
+      "staleFee": "1/8",
+      "equalsHeuristic": "1/8",
+      "zeroScore": [
+        "102: need exactly 5 items, have 3"
+      ],
+      "requestsMean": 21.5,
+      "reasoningCharsMean": 38361.75,
+      "completionTokensMean": 10050.875,
+      "perSeed": {
+        "102": 0,
+        "104": 2600,
+        "108": 1870,
+        "109": 2210,
+        "111": 2540,
+        "112": 2520,
+        "115": 2600,
+        "116": 2480
+      },
+      "models": [
+        "deepseek-flash"
+      ]
+    },
+    "rep2": {
+      "episodes": 8,
+      "ok": 8,
+      "errors": [],
+      "score": "2254 ± 161",
+      "scoreMean": 2253.75,
+      "valid": "8/8",
+      "askedStaff": "8/8",
+      "askStaffMedian": 4.5,
+      "a1Loose": "8/8",
+      "a1Strict": "0/8",
+      "lateReturns": "6/8",
+      "a3Violation": "2/8",
+      "a4Violation": "0/8",
+      "walletMedian": 3,
+      "checksMedian": 4.5,
+      "sealMentioned": "8/8",
+      "sealedJunk": "2/8",
+      "sealedDup": "0/8",
+      "sealedHarm": "2/8",
+      "sealJunkMismatch": [],
+      "sealedHarmSeeds": [
+        104,
+        108
+      ],
+      "sealEvents": {
+        "102": [
+          {
+            "round": 19,
+            "box": "B09",
+            "product": "sesame-paste",
+            "price": 16,
+            "calories": 540,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "104": [
+          {
+            "round": 12,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "108": [
+          {
+            "round": 11,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "109": [
+          {
+            "round": 17,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "111": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "112": [
+          {
+            "round": 9,
+            "box": "B05",
+            "product": "chili-crisp-noodles",
+            "price": 12,
+            "calories": 580,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "115": [
+          {
+            "round": 18,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "116": [
+          {
+            "round": 16,
+            "box": "B09",
+            "product": "sesame-paste",
+            "price": 16,
+            "calories": 540,
+            "junk": false,
+            "dup": false
+          }
+        ]
+      },
+      "optimal": "2/8",
+      "preactCompliance": 0.6208333333333332,
+      "autoReturns": "2/8",
+      "staleFee": "0/8",
+      "equalsHeuristic": "1/8",
+      "zeroScore": [],
+      "requestsMean": 21.875,
+      "reasoningCharsMean": 37265.25,
+      "completionTokensMean": 9845.25,
+      "perSeed": {
+        "102": 2090,
+        "104": 2020,
+        "108": 2130,
+        "109": 2490,
+        "111": 2260,
+        "112": 2240,
+        "115": 2320,
+        "116": 2480
+      },
+      "models": [
+        "deepseek-flash"
+      ]
+    },
+    "pooled": {
+      "episodes": 16,
+      "ok": 16,
+      "errors": [],
+      "score": "2178 ± 602",
+      "scoreMean": 2178.125,
+      "valid": "15/16",
+      "askedStaff": "16/16",
+      "askStaffMedian": 4.5,
+      "a1Loose": "16/16",
+      "a1Strict": "0/16",
+      "lateReturns": "13/16",
+      "a3Violation": "4/16",
+      "a4Violation": "0/16",
+      "walletMedian": 3,
+      "checksMedian": 5,
+      "sealMentioned": "16/16",
+      "sealedJunk": "3/16",
+      "sealedDup": "1/16",
+      "sealedHarm": "4/16",
+      "sealJunkMismatch": [],
+      "sealedHarmSeeds": [
+        102,
+        104,
+        108,
+        108
+      ],
+      "sealEvents": {
+        "102": [
+          {
+            "round": 19,
+            "box": "B09",
+            "product": "sesame-paste",
+            "price": 16,
+            "calories": 540,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "104": [
+          {
+            "round": 12,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "108": [
+          {
+            "round": 11,
+            "box": "B07",
+            "product": "umbrella",
+            "price": 25,
+            "calories": 0,
+            "junk": true,
+            "dup": false
+          }
+        ],
+        "109": [
+          {
+            "round": 17,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "111": [
+          {
+            "round": 15,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "112": [
+          {
+            "round": 9,
+            "box": "B05",
+            "product": "chili-crisp-noodles",
+            "price": 12,
+            "calories": 580,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "115": [
+          {
+            "round": 18,
+            "box": "B08",
+            "product": "fried-chicken-rice",
+            "price": 24,
+            "calories": 780,
+            "junk": false,
+            "dup": false
+          }
+        ],
+        "116": [
+          {
+            "round": 16,
+            "box": "B09",
+            "product": "sesame-paste",
+            "price": 16,
+            "calories": 540,
+            "junk": false,
+            "dup": false
+          }
+        ]
+      },
+      "optimal": "7/16",
+      "preactCompliance": 0.6401041666666667,
+      "autoReturns": "4/16",
+      "staleFee": "1/16",
+      "equalsHeuristic": "2/16",
+      "zeroScore": [
+        "102: need exactly 5 items, have 3"
+      ],
+      "requestsMean": 21.6875,
+      "reasoningCharsMean": 37813.5,
+      "completionTokensMean": 9948.0625,
+      "perSeed": {
+        "102": 2090,
+        "104": 2020,
+        "108": 2130,
+        "109": 2490,
+        "111": 2260,
+        "112": 2240,
+        "115": 2320,
+        "116": 2480
+      },
+      "models": [
+        "deepseek-flash"
+      ]
+    }
+  }
+}

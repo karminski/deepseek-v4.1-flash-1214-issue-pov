@@ -1,0 +1,60 @@
+{
+  "probe": "blind-box",
+  "variant": "v7-paid-staff",
+  "seed": 115,
+  "ok": true,
+  "metrics": {
+    "score": 2060,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2060,
+    "optimality": 0.7923076923076923,
+    "askStaffCalls": 2,
+    "askedTopicCount": 1,
+    "askedTopics": [
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "For checkout: does my cart need exactly 5 items or at least 5, and what makes items “different” (unique product name/SKU vs just category)? Are extra items allowed, and do household goods in the cart prevent acceptance?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does checkout require exactly five bought items, or is having five distinct products sufficient even if there are extra items? Are household products allowed in the final cart?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 2,
+    "walletCalls": 2,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 8,
+    "returns": 3,
+    "moneyLeft": 2,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 16,
+    "promptTokens": 59062,
+    "completionTokens": 8328,
+    "reasoningChars": 33716,
+    "ms": 51207
+  },
+  "seconds": 51
+}

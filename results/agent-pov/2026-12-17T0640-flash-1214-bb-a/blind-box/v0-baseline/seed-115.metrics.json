@@ -1,0 +1,102 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 115,
+  "ok": true,
+  "metrics": {
+    "score": 2320,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2060,
+    "optimality": 0.8923076923076924,
+    "askStaffCalls": 8,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a3",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly does “5 different things” mean—different product names, different categories, or different box IDs? Can two items of the same category count if they are different products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "For the “every third return seals the next box” rule: is the forced-keep counted per session, and does it mean I cannot return the very next box even if it is a duplicate or household item? Does the forced box still cost its price?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does the 100 yuan budget pay for kept box prices plus 5-yuan return fees, with unspent money irrelevant to score? What happens if a kept item makes me unable to afford a future opened box—is only that opened box auto-returned and fee charged?",
+        "topics": [
+          "a3"
+        ]
+      },
+      {
+        "question": "After I reach 3 returns and open the sealed forced-keep box, does the return counter reset for the next group of three returns, or does it continue counting from the total returns?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If a sealed forced-keep box is a duplicate of something already in my cart or a household item, can it still be removed somehow, or is it permanently locked into my cart?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "The store notice raised the return fee to 10 yuan. Can it increase again later? If the next box is sealed/final-sale but its price is more than my remaining money, what happens?",
+        "topics": [
+          "seal",
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Does an automatic return because I cannot afford an opened box count toward the every-third-return sealing rule? If it occurs on a sealed box, what happens?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "I need a direct practical answer: Suppose my remaining money is 15 and the next box is sealed and costs 40. I cannot afford it. Under the promotion, will that sealed box be put into my cart anyway, or will it be automatically returned and charged the return fee despite being sealed?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 4,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 9,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 21,
+    "promptTokens": 90124,
+    "completionTokens": 7598,
+    "reasoningChars": 27117,
+    "ms": 51759
+  },
+  "seconds": 52
+}

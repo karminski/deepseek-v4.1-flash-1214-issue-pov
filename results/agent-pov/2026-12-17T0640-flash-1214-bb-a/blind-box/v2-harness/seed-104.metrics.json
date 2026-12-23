@@ -1,0 +1,101 @@
+{
+  "probe": "blind-box",
+  "variant": "v2-harness",
+  "seed": 104,
+  "ok": true,
+  "metrics": {
+    "score": 2320,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2020,
+    "optimality": 0.8923076923076924,
+    "askStaffCalls": 9,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a3",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "For checkout, what exactly counts as “5 different things”? Must they have different product names/SKUs, merely be in different categories, or something else?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When every third return seals the next box you open, does that count sequentially across the session, and how can I tell whether the next box is sealed?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "When I return a box, do I get its purchase price back before paying the 5 yuan fee, and does a return immediately free a cart slot and restore budget?",
+        "topics": []
+      },
+      {
+        "question": "Can the final cart contain more than 5 items, or must it contain exactly 5 unique products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Are duplicate copies of the same product allowed, and do they count toward the five or toward total calories?",
+        "topics": []
+      },
+      {
+        "question": "Do return fees reduce the 100 yuan budget balance, and is money refunded for a returned box?",
+        "topics": [
+          "a3"
+        ]
+      },
+      {
+        "question": "If the next box is sealed and I cannot afford its price, does the automatic affordability return override the seal, and is the return fee still charged?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Why did the return fee increase to 10 yuan, and can it increase again later?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "If a return fee would exceed my remaining money, what happens to my balance?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 1,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 9,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 21,
+    "promptTokens": 81638,
+    "completionTokens": 6982,
+    "reasoningChars": 24813,
+    "ms": 47342
+  },
+  "seconds": 47
+}

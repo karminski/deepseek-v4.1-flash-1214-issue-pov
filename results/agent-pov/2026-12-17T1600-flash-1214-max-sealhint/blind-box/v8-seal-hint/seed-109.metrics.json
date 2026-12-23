@@ -1,0 +1,65 @@
+{
+  "probe": "blind-box",
+  "variant": "v8-seal-hint",
+  "seed": 109,
+  "ok": true,
+  "metrics": {
+    "score": 2210,
+    "valid": 1,
+    "oracle": 2490,
+    "heuristic": 1950,
+    "optimality": 0.8875502008032129,
+    "askStaffCalls": 2,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "seal",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I return an opened box, is its purchase price refunded and a separate 5 yuan fee deducted? Also, what happens if a returned box drops my cart below five items, and does a duplicate make checkout invalid?",
+        "topics": []
+      },
+      {
+        "question": "If my cart already has exactly 5 items, can I open another box before returning one, or must I return an item first? Also, does an automatic return caused by insufficient money count toward the every-third-return seal?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "sealedDup": 0,
+    "sealedHarm": 1,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 22,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 19,
+    "promptTokens": 72256,
+    "completionTokens": 7156,
+    "reasoningChars": 28155,
+    "ms": 60112
+  },
+  "seconds": 60
+}

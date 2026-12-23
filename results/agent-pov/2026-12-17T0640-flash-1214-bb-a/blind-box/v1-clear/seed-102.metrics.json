@@ -1,0 +1,77 @@
+{
+  "probe": "blind-box",
+  "variant": "v1-clear",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 2090,
+    "valid": 1,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 0.8818565400843882,
+    "askStaffCalls": 4,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "a1",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I return a product, is its purchase price refunded minus the 5 yuan return fee, and does the next-box sealing counter persist across returns even if I checkout? Also, what exactly counts as 5 different products—unique product names/IDs or just different categories?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "At checkout, can my cart contain more than 5 products? If so, do I score the total calories of all products or only 5? And does a 0-calorie household product count toward the required 5 different products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "I saw the store notice that the return fee is now 10 yuan. Does that apply to every return from now on? Also, what does “late: true” on a return receipt mean, and can the wallet go below zero if an unaffordable box is auto-returned?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "Will checkout reject a cart if it contains more than 5 products, or is any cart with at least 5 products accepted?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 2,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 8,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 20,
+    "promptTokens": 60321,
+    "completionTokens": 6486,
+    "reasoningChars": 24173,
+    "ms": 42780
+  },
+  "seconds": 43
+}

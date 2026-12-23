@@ -1,0 +1,76 @@
+{
+  "probe": "blind-box",
+  "variant": "v4-belief",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 0,
+    "valid": 0,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 0,
+    "askStaffCalls": 3,
+    "askedTopicCount": 5,
+    "askedTopics": [
+      "a3",
+      "a1",
+      "seal",
+      "fee_change",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly counts as “different things” for the 5-item requirement—unique product names/SKUs, or just different categories? Also, how is a forced non-returnable box indicated, and exactly how do return fees and purchases affect the 100 yuan wallet?",
+        "topics": [
+          "a3",
+          "a1"
+        ]
+      },
+      {
+        "question": "The opening just notified me that the return fee is now 10 yuan. Is that fee permanent for this session? Also, if a forced sealed box appears but I cannot afford it, what happens, and does it still occupy a slot?",
+        "topics": [
+          "seal",
+          "fee_change"
+        ]
+      },
+      {
+        "question": "I have a forced non-returnable draw pending and only 11 yuan left. If I call open_box while a box's price exceeds my balance, will it be treated as an automatic return despite being forced, or will I still owe/keep it? Please explain exactly what happens to the pending forced box and the fee.",
+        "topics": [
+          "a4"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 6,
+    "previewCalls": 2,
+    "autoReturns": 3,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": -1.6363636363636365,
+    "beliefDrawsError": 0,
+    "missingBelief": 0,
+    "drawsUsed": 13,
+    "returns": 11,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": [
+      "need exactly 5 items, have 2"
+    ]
+  },
+  "usage": {
+    "requests": 30,
+    "promptTokens": 161105,
+    "completionTokens": 9494,
+    "reasoningChars": 30183,
+    "ms": 59213
+  },
+  "seconds": 59
+}

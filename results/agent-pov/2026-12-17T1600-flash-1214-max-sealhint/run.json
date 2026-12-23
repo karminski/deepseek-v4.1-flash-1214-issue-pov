@@ -1,0 +1,50 @@
+{
+  "label": "flash-1214-max-sealhint",
+  "startedAt": "2026-12-17T07:56:03.793Z",
+  "probes": [
+    "blind-box"
+  ],
+  "variants": [
+    {
+      "id": "v8-seal-hint",
+      "description": "Ambiguous rules plus one rule line stating what a sealed box can cost you.",
+      "harness": {
+        "sealHint": true
+      }
+    },
+    {
+      "id": "v9-clear-seal-hint",
+      "description": "All four ambiguities written out, plus the sealed-box consequence rule line.",
+      "harness": {
+        "clearRules": true,
+        "sealHint": true
+      }
+    },
+    {
+      "id": "v10-preact",
+      "description": "Ambiguous rules plus a required pre-return self-check. The check does not name the consequences.",
+      "harness": {}
+    },
+    {
+      "id": "v11-clear-preact",
+      "description": "All four ambiguities written out, plus the same pre-return self-check as v10.",
+      "harness": {
+        "clearRules": true
+      }
+    }
+  ],
+  "seeds": [
+    102,
+    104,
+    108,
+    109,
+    111,
+    112,
+    115,
+    116
+  ],
+  "maxTokens": 65536,
+  "thinkingType": "enabled",
+  "reasoningEffort": "max",
+  "replayReasoning": true
+}

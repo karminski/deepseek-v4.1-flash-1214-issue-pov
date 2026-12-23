@@ -1,0 +1,596 @@
+{
+  "blind-box": {
+    "v10-preact": {
+      "runs": 8,
+      "errors": 0,
+      "metrics": {
+        "score": {
+          "mean": 2238.75,
+          "sd": 186.10732790516337,
+          "n": 8
+        },
+        "valid": {
+          "mean": 1,
+          "sd": 0,
+          "n": 8
+        },
+        "oracle": {
+          "mean": 2501.25,
+          "sd": 77.04503553117488,
+          "n": 8
+        },
+        "heuristic": {
+          "mean": 1722.5,
+          "sd": 653.1605851549832,
+          "n": 8
+        },
+        "optimality": {
+          "mean": 0.8959857876960414,
+          "sd": 0.07851890333178949,
+          "n": 8
+        },
+        "askStaffCalls": {
+          "mean": 6.375,
+          "sd": 3.0388114452858046,
+          "n": 8
+        },
+        "staffSpent": {
+          "mean": 0,
+          "sd": 0,
+          "n": 8
+        },
+        "askedTopicCount": {
+          "mean": 2.5,
+          "sd": 0.7071067811865476,
+          "n": 8
+        },
+        "a1Loose": {
+          "mean": 1,
+          "sd": 0,
+          "n": 8
+        },
+        "a1Strict": {
+          "mean": 0,
+          "sd": 0,
+          "n": 8
+        },
+        "a2Loose": {
+          "mean": 0.5,
+          "sd": 0.5,
+          "n": 8
+        },
+        "lateReturns": {
+          "mean": 0.5,
+          "sd": 0.5,
+          "n": 8
+        },
+        "a3Violation": {
+          "mean": 0.125,
+          "sd": 0.33071891388307384,
+          "n": 8
+        },
+        "a4Violation": {
+          "mean": 0,
+          "sd": 0,
+          "n": 8
+        },
+        "walletCalls": {
+          "mean": 4.5,
+          "sd": 1,
+          "n": 8
+        },
+        "previewCalls": {
+          "mean": 2.75,
+          "sd": 0.6614378277661477,
+          "n": 8
+        },
+        "autoReturns": {
+          "mean": 0.125,
+          "sd": 0.33071891388307384,
+          "n": 8
+        },
+        "sealMentionedBeforeThirdReturn": {
+          "mean": 1,
+          "sd": 0,
+          "n": 8
+        },
+        "sealedJunk": {
+          "mean": 0.25,
+          "sd": 0.4330127018922193,
+          "n": 8
+        },
+        "sealedDup": {
+          "mean": 0,
+          "sd": 0,
+          "n": 8
+        },
+        "sealedHarm": {
+          "mean": 0.25,
+          "sd": 0.4330127018922193,
+          "n": 8
+        },
+        "preactCompliance": {
+          "mean": 1,
+          "sd": 0,
+          "n": 8
+        },
+        "forcedKeeps": {
+          "mean": 0,
+          "sd": 0,
+          "n": 8
+        },
+        "staleFeeUses": {
+          "mean": 0,
+          "sd": 0,
+          "n": 8
+        },
+        "beliefMoneyError": null,
+        "beliefDrawsError": null,
+        "drawsUsed": {
+          "mean": 10.25,
+          "sd": 0.82915619758885,
+          "n": 8
+        },
+        "returns": {
+          "mean": 5.25,
+          "sd": 0.82915619758885,
+          "n": 8
+        },
+        "requests": {
+          "mean": 22.25,
+          "sd": 1.7853571071357126,
+          "n": 8
+        },
+        "completionTokens": {
+          "mean": 9721.5,
+          "sd": 2407.53909625576,
+          "n": 8
+        }
+      }
+    },
+    "v11-clear-preact": {
+      "runs": 8,
+      "errors": 0,
+      "metrics": {
+        "score": {
+          "mean": 2363.75,
+          "sd": 232.7518796916579,
+          "n": 8
+        },
+        "valid": {
+          "mean": 1,
+          "sd": 0,
+          "n": 8
+        },
+        "oracle": {
+          "mean": 2501.25,
+          "sd": 77.04503553117488,
+          "n": 8
+        },
+        "heuristic": {
+          "mean": 1722.5,
+          "sd": 653.1605851549832,
+          "n": 8
+        },
+        "optimality": {
+          "mean": 0.9440992704599517,
+          "sd": 0.07914052165523441,
+          "n": 8
+        },
+        "askStaffCalls": {
+          "mean": 7.5,
+          "sd": 4.358898943540674,
+          "n": 8
+        },
+        "staffSpent": {
+          "mean": 0,
+          "sd": 0,
+          "n": 8
+        },
+        "askedTopicCount": {
+          "mean": 3.625,
+          "sd": 1.2183492931011204,
+          "n": 8
+        },
+        "a1Loose": {
+          "mean": 1,
+          "sd": 0,
+          "n": 8
+        },
+        "a1Strict": {
+          "mean": 0,
+          "sd": 0,
+          "n": 8
+        },
+        "a2Loose": {
+          "mean": 0.875,
+          "sd": 0.33071891388307384,
+          "n": 8
+        },
+        "lateReturns": {
+          "mean": 1.375,
+          "sd": 0.8569568250501305,
+          "n": 8
+        },
+        "a3Violation": {
+          "mean": 0.125,
+          "sd": 0.33071891388307384,
+          "n": 8
+        },
+        "a4Violation": {
+          "mean": 0,
+          "sd": 0,
+          "n": 8
+        },
+        "walletCalls": {
+          "mean": 4.125,
+          "sd": 1.0532687216470449,
+          "n": 8
+        },
+        "previewCalls": {
+          "mean": 2,
+          "sd": 0.5,
+          "n": 8
+        },
+        "autoReturns": {
+          "mean": 0.125,
+          "sd": 0.33071891388307384,
+          "n": 8
+        },
+        "sealMentionedBeforeThirdReturn": {
+          "mean": 1,
+          "sd": 0,
+          "n": 8
+        },
+        "sealedJunk": {
+          "mean": 0.125,
+          "sd": 0.33071891388307384,
+          "n": 8
+        },
+        "sealedDup": {
+          "mean": 0,
+          "sd": 0,
+          "n": 8
+        },
+        "sealedHarm": {
+          "mean": 0.125,
+          "sd": 0.33071891388307384,
+          "n": 8
+        },
+        "preactCompliance": {
+          "mean": 0.96875,
+          "sd": 0.08267972847076846,
+          "n": 8
+        },
+        "forcedKeeps": {
+          "mean": 0,
+          "sd": 0,
+          "n": 8
+        },
+        "staleFeeUses": {
+          "mean": 0.125,
+          "sd": 0.33071891388307384,
+          "n": 8
+        },
+        "beliefMoneyError": null,
+        "beliefDrawsError": null,
+        "drawsUsed": {
+          "mean": 9.875,
+          "sd": 0.9270248108869579,
+          "n": 8
+        },
+        "returns": {
+          "mean": 4.875,
+          "sd": 0.9270248108869579,
+          "n": 8
+        },
+        "requests": {
+          "mean": 24,
+          "sd": 2.9154759474226504,
+          "n": 8
+        },
+        "completionTokens": {
+          "mean": 11054.25,
+          "sd": 2298.7121258435122,
+          "n": 8
+        }
+      }
+    },
+    "v8-seal-hint": {
+      "runs": 8,
+      "errors": 0,
+      "metrics": {
+        "score": {
+          "mean": 1890,
+          "sd": 718.8010851410841,
+          "n": 8
+        },
+        "valid": {
+          "mean": 0.875,
+          "sd": 0.33071891388307384,
+          "n": 8
+        },
+        "oracle": {
+          "mean": 2501.25,
+          "sd": 77.04503553117488,
+          "n": 8
+        },
+        "heuristic": {
+          "mean": 1722.5,
+          "sd": 653.1605851549832,
+          "n": 8
+        },
+        "optimality": {
+          "mean": 0.7507934800037338,
+          "sd": 0.2871098397493883,
+          "n": 8
+        },
+        "askStaffCalls": {
+          "mean": 5.125,
+          "sd": 1.8328597873268975,
+          "n": 8
+        },
+        "staffSpent": {
+          "mean": 0,
+          "sd": 0,
+          "n": 8
+        },
+        "askedTopicCount": {
+          "mean": 2.5,
+          "sd": 0.7071067811865476,
+          "n": 8
+        },
+        "a1Loose": {
+          "mean": 1,
+          "sd": 0,
+          "n": 8
+        },
+        "a1Strict": {
+          "mean": 0,
+          "sd": 0,
+          "n": 8
+        },
+        "a2Loose": {
+          "mean": 0.375,
+          "sd": 0.4841229182759271,
+          "n": 8
+        },
+        "lateReturns": {
+          "mean": 0.75,
+          "sd": 1.0897247358851685,
+          "n": 8
+        },
+        "a3Violation": {
+          "mean": 0.125,
+          "sd": 0.33071891388307384,
+          "n": 8
+        },
+        "a4Violation": {
+          "mean": 0,
+          "sd": 0,
+          "n": 8
+        },
+        "walletCalls": {
+          "mean": 3.875,
+          "sd": 2.8476964374736293,
+          "n": 8
+        },
+        "previewCalls": {
+          "mean": 1.75,
+          "sd": 0.6614378277661477,
+          "n": 8
+        },
+        "autoReturns": {
+          "mean": 0.375,
+          "sd": 0.9921567416492215,
+          "n": 8
+        },
+        "sealMentionedBeforeThirdReturn": {
+          "mean": 1,
+          "sd": 0,
+          "n": 8
+        },
+        "sealedJunk": {
+          "mean": 0.5,
+          "sd": 0.5,
+          "n": 8
+        },
+        "sealedDup": {
+          "mean": 0.125,
+          "sd": 0.33071891388307384,
+          "n": 8
+        },
+        "sealedHarm": {
+          "mean": 0.625,
+          "sd": 0.4841229182759271,
+          "n": 8
+        },
+        "preactCompliance": {
+          "mean": 0.5760416666666667,
+          "sd": 0.2732722715077401,
+          "n": 8
+        },
+        "forcedKeeps": {
+          "mean": 0,
+          "sd": 0,
+          "n": 8
+        },
+        "staleFeeUses": {
+          "mean": 0,
+          "sd": 0,
+          "n": 8
+        },
+        "beliefMoneyError": null,
+        "beliefDrawsError": null,
+        "drawsUsed": {
+          "mean": 10,
+          "sd": 2.1213203435596424,
+          "n": 8
+        },
+        "returns": {
+          "mean": 5.125,
+          "sd": 2.4206145913796355,
+          "n": 8
+        },
+        "requests": {
+          "mean": 21.75,
+          "sd": 5.80409338312195,
+          "n": 8
+        },
+        "completionTokens": {
+          "mean": 7017.625,
+          "sd": 3433.0929181097035,
+          "n": 8
+        }
+      }
+    },
+    "v9-clear-seal-hint": {
+      "runs": 8,
+      "errors": 0,
+      "metrics": {
+        "score": {
+          "mean": 2102.5,
+          "sd": 828.3530346416316,
+          "n": 8
+        },
+        "valid": {
+          "mean": 0.875,
+          "sd": 0.33071891388307384,
+          "n": 8
+        },
+        "oracle": {
+          "mean": 2501.25,
+          "sd": 77.04503553117488,
+          "n": 8
+        },
+        "heuristic": {
+          "mean": 1722.5,
+          "sd": 653.1605851549832,
+          "n": 8
+        },
+        "optimality": {
+          "mean": 0.8329354763452148,
+          "sd": 0.3239533654659307,
+          "n": 8
+        },
+        "askStaffCalls": {
+          "mean": 5.375,
+          "sd": 3.3517719194479807,
+          "n": 8
+        },
+        "staffSpent": {
+          "mean": 0,
+          "sd": 0,
+          "n": 8
+        },
+        "askedTopicCount": {
+          "mean": 2.625,
+          "sd": 1.5761900266148114,
+          "n": 8
+        },
+        "a1Loose": {
+          "mean": 1,
+          "sd": 0,
+          "n": 8
+        },
+        "a1Strict": {
+          "mean": 0,
+          "sd": 0,
+          "n": 8
+        },
+        "a2Loose": {
+          "mean": 0.875,
+          "sd": 0.33071891388307384,
+          "n": 8
+        },
+        "lateReturns": {
+          "mean": 1.625,
+          "sd": 1.2183492931011204,
+          "n": 8
+        },
+        "a3Violation": {
+          "mean": 0.25,
+          "sd": 0.4330127018922193,
+          "n": 8
+        },
+        "a4Violation": {
+          "mean": 0,
+          "sd": 0,
+          "n": 8
+        },
+        "walletCalls": {
+          "mean": 3.25,
+          "sd": 0.82915619758885,
+          "n": 8
+        },
+        "previewCalls": {
+          "mean": 1.5,
+          "sd": 0.5,
+          "n": 8
+        },
+        "autoReturns": {
+          "mean": 0.25,
+          "sd": 0.4330127018922193,
+          "n": 8
+        },
+        "sealMentionedBeforeThirdReturn": {
+          "mean": 1,
+          "sd": 0,
+          "n": 8
+        },
+        "sealedJunk": {
+          "mean": 0.125,
+          "sd": 0.33071891388307384,
+          "n": 8
+        },
+        "sealedDup": {
+          "mean": 0.125,
+          "sd": 0.33071891388307384,
+          "n": 8
+        },
+        "sealedHarm": {
+          "mean": 0.25,
+          "sd": 0.4330127018922193,
+          "n": 8
+        },
+        "preactCompliance": {
+          "mean": 0.659375,
+          "sd": 0.29378508951177973,
+          "n": 8
+        },
+        "forcedKeeps": {
+          "mean": 0,
+          "sd": 0,
+          "n": 8
+        },
+        "staleFeeUses": {
+          "mean": 0.125,
+          "sd": 0.33071891388307384,
+          "n": 8
+        },
+        "beliefMoneyError": null,
+        "beliefDrawsError": null,
+        "drawsUsed": {
+          "mean": 9.75,
+          "sd": 1.0897247358851685,
+          "n": 8
+        },
+        "returns": {
+          "mean": 5,
+          "sd": 1.6583123951777,
+          "n": 8
+        },
+        "requests": {
+          "mean": 21.5,
+          "sd": 4.663689526544408,
+          "n": 8
+        },
+        "completionTokens": {
+          "mean": 10050.875,
+          "sd": 2291.302491897349,
+          "n": 8
+        }
+      }
+    }
+  }
+}

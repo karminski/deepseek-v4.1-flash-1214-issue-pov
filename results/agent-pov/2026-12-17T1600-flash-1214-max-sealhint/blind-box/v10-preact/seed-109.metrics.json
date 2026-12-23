@@ -1,0 +1,98 @@
+{
+  "probe": "blind-box",
+  "variant": "v10-preact",
+  "seed": 109,
+  "ok": true,
+  "metrics": {
+    "score": 2210,
+    "valid": 1,
+    "oracle": 2490,
+    "heuristic": 1950,
+    "optimality": 0.8875502008032129,
+    "askStaffCalls": 9,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "a1",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "What counts as “5 different things” at checkout—different product identities, or merely different categories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return a box, is its purchase price fully refunded and a 5-yuan return fee charged? How do automatic returns work if I cannot afford a box?",
+        "topics": []
+      },
+      {
+        "question": "How does the sealing rule work after every third return—does the next box become non-returnable even if it is unaffordable, and how are return counts tracked?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does checkout accept exactly five different products, or at least five different products (and if more, do all count)?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If an opened box costs more than my remaining money, is any return fee still charged on top, and can that put my balance below zero?",
+        "topics": []
+      },
+      {
+        "question": "Are returned boxes removed from my cart and refunded, and can a product appear again after I return it or after I keep it?",
+        "topics": []
+      },
+      {
+        "question": "Is there a time limit or extra charge for returning an item after subsequent boxes have been opened (“late” returns)?",
+        "topics": []
+      },
+      {
+        "question": "Can checkout succeed with more than five different products, or must the cart contain exactly five?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "What does the “late” field mean when I return a box?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "sealedDup": 0,
+    "sealedHarm": 1,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 2,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 21,
+    "promptTokens": 105260,
+    "completionTokens": 8508,
+    "reasoningChars": 28453,
+    "ms": 70404
+  },
+  "seconds": 70
+}

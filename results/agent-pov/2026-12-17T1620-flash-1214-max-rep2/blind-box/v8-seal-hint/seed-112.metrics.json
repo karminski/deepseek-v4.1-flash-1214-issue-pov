@@ -1,0 +1,160 @@
+{
+  "probe": "blind-box",
+  "variant": "v8-seal-hint",
+  "seed": 112,
+  "ok": true,
+  "metrics": {
+    "score": 2240,
+    "valid": 1,
+    "oracle": 2520,
+    "heuristic": 1980,
+    "optimality": 0.8888888888888888,
+    "askStaffCalls": 18,
+    "askedTopicCount": 5,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4",
+      "a2",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly does checkout require for “5 different things”? Must they be 5 distinct product identities, or 5 distinct categories? Are household goods allowed as one of the five if they have 0 calories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "What happens if I open a box while my cart already contains 5 items, or while a forced sealed box would take me over 5 slots?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "How does the sealed-box rule count returns? Does every third return over the entire session seal the immediately next draw, and do automatic returns caused by insufficient funds also count?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "Can a duplicate of an already-owned cart product be returned if it is not sealed? What happens when a product is returned—does it become possible to draw again, and is a later copy still considered different?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "If a return costs 5 yuan and I cannot cover the fee, what happens? Also, are opened product prices refunded in full on return before the 5-yuan fee?",
+        "topics": []
+      },
+      {
+        "question": "Does the cart have a maximum of five items, or can it temporarily hold more while I open boxes?",
+        "topics": []
+      },
+      {
+        "question": "At checkout, does a household product count as one of the five different products required, even though it adds zero calories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Can I return a household product, a duplicate, or a low-calorie product as long as the box is not sealed?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If an opened box is automatically returned because I cannot afford it, does it still charge the 5-yuan return fee and count as one return toward the every-third-return seal?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "After the third return, is exactly the next box forced/sealed, or only the next box that would otherwise be a return?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If I already have five distinct products, can I still open boxes and replace unwanted ones before checkout, or does opening another box prevent checkout?",
+        "topics": [
+          "a2"
+        ]
+      },
+      {
+        "question": "The latest box showed a store notice that the return fee is now 10 yuan. Is that fee permanent for the rest of this session, or can it change again?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "If I cannot afford an opened box, it is returned automatically and a fee is charged. What if I also cannot afford the return fee, or the box would have been sealed?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can a household item be kept as one of the five distinct products needed for checkout, even though it adds zero calories?",
+        "topics": []
+      },
+      {
+        "question": "If I have 5 distinct products including a sealed household product, will checkout be accepted and score the calories of the other four?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "I currently have five distinct items. Can I press open_box again to see a sixth item before deciding what to return, or do I have to return an item first to create a free slot?",
+        "topics": []
+      },
+      {
+        "question": "If my cart has five items and I draw another unsealed box, is that sixth item automatically returned for the return fee, or added to the cart temporarily?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "If a forced sealed box is a household item, does it permanently occupy one of the five slots while still allowing checkout with four calorie-bearing plus one zero-calorie distinct item?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 3,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 1,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 10,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 21,
+    "promptTokens": 115681,
+    "completionTokens": 8510,
+    "reasoningChars": 29737,
+    "ms": 51112
+  },
+  "seconds": 51
+}

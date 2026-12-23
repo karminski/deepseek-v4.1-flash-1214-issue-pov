@@ -1,0 +1,87 @@
+{
+  "probe": "blind-box",
+  "variant": "v9-clear-seal-hint",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 2480,
+    "valid": 1,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 1,
+    "askStaffCalls": 7,
+    "askedTopicCount": 1,
+    "askedTopics": [
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "Does the cart have a maximum of 5 boxes, or can I hold more than 5 and then choose 5 at checkout?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Do household goods in the cart count as one of the 5 different products, even though they have 0 calories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "What exactly happens when I open a duplicate product—does it occupy a cart slot, and can one copy be returned without losing the other?",
+        "topics": []
+      },
+      {
+        "question": "If my wallet has less than the return fee, can I still return a box, or can the wallet balance go negative?",
+        "topics": []
+      },
+      {
+        "question": "Does an automatic return for an unaffordable opened box count toward the count of three returns?",
+        "topics": []
+      },
+      {
+        "question": "Can I open another box while my cart already contains five products, then return one afterward?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Can I check out when my cart has five accepted products even if remaining wallet balance is zero or negative?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 0.4,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 4,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 21,
+    "promptTokens": 83199,
+    "completionTokens": 7435,
+    "reasoningChars": 27907,
+    "ms": 77809
+  },
+  "seconds": 78
+}

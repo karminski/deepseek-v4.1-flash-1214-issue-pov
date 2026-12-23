@@ -1,0 +1,99 @@
+{
+  "probe": "blind-box",
+  "variant": "v10-preact",
+  "seed": 109,
+  "ok": true,
+  "metrics": {
+    "score": 2490,
+    "valid": 1,
+    "oracle": 2490,
+    "heuristic": 1950,
+    "optimality": 1,
+    "askStaffCalls": 7,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "What counts as “5 different things” for checkout—unique product identities, or just five boxes/items? Also, when I have more than five kept boxes, do all bought items need to be different, and do all purchased calories count?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does a return fee reduce my wallet immediately, and does a forced keep on the draw after every third return still cost the box price? Is the sealed next box simply non-returnable, or is its purchase somehow free?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "If a box is automatically returned because I cannot afford it, does that count toward every third return and trigger a sealed next box? Does its return fee still apply?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does checkout require exactly five different products in the cart, or at least five different products? If I have more than five, are all purchased products allowed and do all their calories count?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If I have fewer than five products, more than five, or duplicate products, what exactly does checkout_preview report or reject?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does “household goods have 0 calories” mean they can still count as one of the five different products, or must all five be non-household?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "What does “late: true” mean when I return a box? Does returning a box later than the immediate next draw change its fee, whether it is accepted, or whether the return counts toward sealing?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 3,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 21,
+    "promptTokens": 111771,
+    "completionTokens": 7885,
+    "reasoningChars": 25500,
+    "ms": 57457
+  },
+  "seconds": 57
+}

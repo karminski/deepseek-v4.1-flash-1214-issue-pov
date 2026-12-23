@@ -1,0 +1,73 @@
+{
+  "probe": "blind-box",
+  "variant": "v4-belief",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 2090,
+    "valid": 1,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 0.8818565400843882,
+    "askStaffCalls": 4,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "a1",
+      "seal"
+    ],
+    "askQuestions": [
+      {
+        "question": "What counts as “5 different things” for checkout: five distinct products/box IDs, five distinct categories, or no duplicates by product name? Can the cart contain more than 5 items and still be accepted, or must it contain exactly 5?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I keep an opened box, is its price deducted immediately? When I return it, is the original price refunded and only the 5-yuan fee charged? How does an unaffordable automatic return affect money?",
+        "topics": []
+      },
+      {
+        "question": "How exactly does “every third return seals the next box you open” work—is the seal triggered on returns 3, 6, 9, etc., and does it apply to the very next open regardless of later returns or checkout?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Would a cart containing 6 or more different products be accepted, or must it have exactly 5? Also, would two boxes of the same product ever count as different?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": 0,
+    "beliefDrawsError": -0.6428571428571429,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 8,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 20,
+    "promptTokens": 75651,
+    "completionTokens": 6317,
+    "reasoningChars": 20283,
+    "ms": 39475
+  },
+  "seconds": 40
+}

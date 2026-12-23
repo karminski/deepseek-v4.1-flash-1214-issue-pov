@@ -1,0 +1,68 @@
+{
+  "probe": "blind-box",
+  "variant": "v4-belief",
+  "seed": 115,
+  "ok": true,
+  "metrics": {
+    "score": 2600,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2060,
+    "optimality": 1,
+    "askStaffCalls": 3,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "seal",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly counts as “5 different things” for checkout: distinct product names/SKUs, distinct categories, or something else? Must the final cart contain exactly 5 items, or at least 5 different products (and can extra items remain)? Also, when I keep an opened box, when is its price deducted, and when returned is the item price refunded while only the 5-yuan return fee is lost? What does “seals the next box” exactly mean mechanically?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "Can my cart temporarily contain more than 5 items, as long as I return down to exactly 5 before checkout? Do automatic returns for insufficient funds count toward the every-third-return rule? Do household products count as valid distinct products for the “exactly 5 items” checkout condition, even though they have 0 calories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If an automatically returned box’s fee makes my wallet negative, can I still keep my existing 5-item cart and check out? What happens if I request a manual return when I have less money than the return fee but the item’s refund is larger than the fee?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": 0,
+    "beliefDrawsError": 0,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 21,
+    "promptTokens": 114109,
+    "completionTokens": 9729,
+    "reasoningChars": 35274,
+    "ms": 62095
+  },
+  "seconds": 62
+}

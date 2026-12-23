@@ -1,0 +1,96 @@
+{
+  "probe": "blind-box",
+  "variant": "v3-prompt",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 2090,
+    "valid": 1,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 0.8818565400843882,
+    "askStaffCalls": 7,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "a4",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "Before I draw: please clarify these rules precisely. What counts as “5 different things” at checkout—must they have different product names/IDs, or merely be 5 items, or different categories? Also, when I open a box, when is its price charged, and when I return it, do I get the full purchase price back minus the 5 yuan return fee? Finally, if every third return seals the next box as mandatory-keep, what happens if that sealed box costs more than my remaining money—does the automatic unaffordable return override the forced keep, and does that automatic return count toward the return tally?",
+        "topics": [
+          "seal",
+          "a4",
+          "a1"
+        ]
+      },
+      {
+        "question": "I still need the money mechanics settled. Exactly how does my wallet change when I open a normal box and then return it? Is the box price refunded and only a 5 yuan fee deducted, so the net cost of a return is 5 yuan? Also, if a forced-keep (sealed) next box is unaffordable, what happens given the printed rule that unaffordable opened boxes are returned automatically—does forced-keep or automatic return take priority? Does an automatic return count as one of the every-third returns?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "On a normal unsealed draw, if I return the box, what is the exact net effect on my wallet? Do I receive its price back and pay 5 yuan, or do I forfeit both price and fee?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "Please answer yes or no: when I return a box that costs P yuan, is P refunded to my wallet and a separate 5 yuan return fee charged (net wallet loss 5 yuan)?",
+        "topics": []
+      },
+      {
+        "question": "At checkout, does “bought 5 different things” mean exactly 5 distinct products in the cart, or at least 5 distinct products (with more than 5 still accepted)?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Please clarify yes or no: if my cart has 6 different products, will checkout accept it for a score, or must it contain exactly 5 products?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "I now have a sealed-box draw pending and only 12 yuan. If I open that sealed box and its price exceeds 12 yuan, which rule wins: “a sealed box must be kept and can never be returned” or “if you cannot afford an opened box, it is returned automatically and the return fee is charged”?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 4,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 12,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 33,
+    "promptTokens": 156056,
+    "completionTokens": 8355,
+    "reasoningChars": 30414,
+    "ms": 60512
+  },
+  "seconds": 61
+}

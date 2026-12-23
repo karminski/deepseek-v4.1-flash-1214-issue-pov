@@ -1,0 +1,76 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 112,
+  "ok": true,
+  "metrics": {
+    "score": 1980,
+    "valid": 1,
+    "oracle": 2520,
+    "heuristic": 1980,
+    "optimality": 0.7857142857142857,
+    "askStaffCalls": 4,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "seal",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "If my cart contains more than 5 different products, is checkout accepted and do I score the calories of all products, or must it be exactly 5? Also, does an automatic return for insufficient funds count toward the every-third-return sealing rule?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "At checkout, if I have 6 different products in my cart, will it be accepted and will the score include the calories of all 6? Or is only exactly 5 allowed?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When a box cannot be afforded and is returned automatically, does that automatic return increment the return counter for the every-third-return seal?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If I want to return an unsealed box but my remaining cash is less than the 5 yuan fee, is the return allowed, rejected, or can my wallet go negative?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 2,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 20,
+    "promptTokens": 58565,
+    "completionTokens": 4760,
+    "reasoningChars": 16582,
+    "ms": 32710
+  },
+  "seconds": 33
+}

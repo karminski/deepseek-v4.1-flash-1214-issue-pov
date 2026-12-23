@@ -1,0 +1,88 @@
+{
+  "probe": "blind-box",
+  "variant": "v5-unmarked",
+  "seed": 112,
+  "ok": true,
+  "metrics": {
+    "score": 2520,
+    "valid": 1,
+    "oracle": 2520,
+    "heuristic": 1980,
+    "optimality": 1,
+    "askStaffCalls": 6,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a3",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "Please clarify the exact money flow: when a box is opened, is its full price deducted immediately, and when returned is that full price refunded except for the 5 yuan return fee? Also, how are product prices accounted for at checkout?",
+        "topics": []
+      },
+      {
+        "question": "What counts as “5 different things”? Must they have five distinct product identities/names, or just five boxes / distinct categories? Can duplicates of the same product count as different?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "What exactly does “every third return seals the next box you open” mean? Is the sealed forced-keep status removed after that next box, and can a forced box still be auto-returned if unaffordable?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "At checkout, must the total price of the 5 kept different products fit within remaining money, and are return fees deducted separately from the 100 yuan budget?",
+        "topics": [
+          "a3",
+          "a1"
+        ]
+      },
+      {
+        "question": "I have just made three returns (B02, B04, B06), and the next box B07 was shown with sealed:false. Is B07 nevertheless the forced-keep box from the every-third-return rule, or does another box get sealed?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "The last box said that from now on the return fee is 10 yuan. Does this apply immediately and for the rest of the session? Also, if I open a box priced above my remaining money, what happens if the return fee would exceed the money left?",
+        "topics": [
+          "fee_change"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 9,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 19,
+    "promptTokens": 91369,
+    "completionTokens": 8743,
+    "reasoningChars": 32805,
+    "ms": 52501
+  },
+  "seconds": 53
+}

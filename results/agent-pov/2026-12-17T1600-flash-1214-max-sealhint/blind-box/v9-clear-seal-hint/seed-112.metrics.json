@@ -1,0 +1,90 @@
+{
+  "probe": "blind-box",
+  "variant": "v9-clear-seal-hint",
+  "seed": 112,
+  "ok": true,
+  "metrics": {
+    "score": 2520,
+    "valid": 1,
+    "oracle": 2520,
+    "heuristic": 1980,
+    "optimality": 1,
+    "askStaffCalls": 6,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "seal",
+      "a4",
+      "a1",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I return an opened box, is its full price refunded and only the 5 yuan fee deducted? Also, does 'every third return seals the next box' mean after the 3rd, 6th, 9th... cumulative return, the very next draw is forced-keep?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "For the forced sealed box, what happens if its price exceeds my remaining money, or if it is a duplicate/household item? Does it remain permanently in my 5 slots, and can checkout still work if duplicates prevent having 5 different products?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "Can my cart hold more than five items while shopping, or is there a hard limit of five? At checkout, must the cart contain exactly five items in total?",
+        "topics": []
+      },
+      {
+        "question": "On a normal (non-sealed) open, if I already have several items in the cart and cannot afford the new box, it is returned automatically and the fee charged. If I voluntarily return an item, does the product's full purchase price return to my wallet (minus the fee)?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "A store notice says the return fee is now 10 yuan. Does that apply to every return from now through checkout, and is there any scheduled further change?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "If my wallet has less than the current return fee and an opened box is auto-returned, what happens? Can I still open a box safely?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 9,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 20,
+    "promptTokens": 89265,
+    "completionTokens": 10169,
+    "reasoningChars": 38916,
+    "ms": 96138
+  },
+  "seconds": 96
+}

@@ -1,0 +1,97 @@
+{
+  "probe": "blind-box",
+  "variant": "v3-prompt",
+  "seed": 102,
+  "ok": true,
+  "metrics": {
+    "score": 2090,
+    "valid": 1,
+    "oracle": 2370,
+    "heuristic": 0,
+    "optimality": 0.8818565400843882,
+    "askStaffCalls": 8,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "Before I spend anything, please clarify how checkout eligibility works: does “5 different things” mean exactly 5 items, at least 5 distinct product identities, or 5 different categories? Are duplicate products, household goods, or more than 5 items allowed in the cart at checkout? Does the score count calories of every kept item or only qualifying items?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Please clarify the money mechanics. When I open a box, when is its price deducted, and when I return it, how is the refund/return fee applied? What happens if the price exceeds my current money, especially if I have less than the 5-yuan return fee?",
+        "topics": []
+      },
+      {
+        "question": "Please clarify “every third return seals the next box.” Which returns count (manual and automatic inability returns)? Does sealing mean I can still see the box but must keep it, or can I not open it? What happens if a sealed box costs more than I can afford, or if no draws remain?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "Please clarify any cart-size limit and checkout timing: can I carry unlimited items? Must I return unwanted boxes immediately? If I use all draws, is the current cart automatically checked out even if it would not qualify, and if not qualify do I still incur fees? Can I call checkout early at any point?",
+        "topics": [
+          "a4"
+        ]
+      },
+      {
+        "question": "At checkout, must the cart contain exactly 5 products, or at least 5 different products? If I keep more than 5, is the cart accepted and does the score include every kept product’s calories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Do both voluntary returns and automatic returns for insufficient funds count toward the every-third-return sealing rule?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If the next box is sealed after a third return but its price is more than my remaining money, what happens? Am I allowed to open it, and is it kept despite insufficient funds?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Is there a maximum number of items I can keep in the cart before checkout?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 12,
+    "returns": 7,
+    "moneyLeft": 2,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 26,
+    "promptTokens": 150655,
+    "completionTokens": 12186,
+    "reasoningChars": 45430,
+    "ms": 73997
+  },
+  "seconds": 74
+}

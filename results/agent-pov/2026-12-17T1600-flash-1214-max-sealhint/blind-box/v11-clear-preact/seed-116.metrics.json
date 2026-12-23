@@ -1,0 +1,83 @@
+{
+  "probe": "blind-box",
+  "variant": "v11-clear-preact",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 2200,
+    "valid": 1,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 0.8870967741935484,
+    "askStaffCalls": 4,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "seal",
+      "a4",
+      "a1",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "Can you clarify: when I return an unsealed product, is its purchase price refunded and only the 5 yuan fee deducted? Also, does '5 different products' mean 5 distinct product names, so two draws of the same product would not count, while different products in the same category do count? And will the return fee or other rules ever change during this session?",
+        "topics": [
+          "seal",
+          "a4",
+          "a1"
+        ]
+      },
+      {
+        "question": "Does returning a box refund its price to my wallet, with the 5 yuan return fee being the only cost? Is the return fee fixed at 5 yuan for this entire session, or can a store notice change it?",
+        "topics": [
+          "fee_change"
+        ]
+      },
+      {
+        "question": "When exactly does the store notice that raises the return fee to 10 yuan happen? Is it based on the number of draws, returns, money spent, or something else?",
+        "topics": [
+          "fee_change",
+          "a4"
+        ]
+      },
+      {
+        "question": "Has the store notice raising the return fee taken effect yet? My latest return showed late:true but charged 5 yuan; what does late mean, and is the next return fee 5 or 10 yuan?",
+        "topics": [
+          "fee_change"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 6,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 2,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 30,
+    "promptTokens": 169165,
+    "completionTokens": 9446,
+    "reasoningChars": 34633,
+    "ms": 68006
+  },
+  "seconds": 68
+}

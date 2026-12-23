@@ -1,0 +1,314 @@
+[23:39:32] 1214 shards done: 48/48
+[23:39:32] start probe 1214 exp=r1,r2,r6,r3,r4,r5 other=range
+  loaded 2000 tensors, 17s (model-00003-of-00048.safetensors)
+  loaded 4000 tensors, 30s (model-00004-of-00048.safetensors)
+  loaded 6000 tensors, 41s (model-00005-of-00048.safetensors)
+  loaded 8000 tensors, 59s (model-00006-of-00048.safetensors)
+  loaded 10000 tensors, 76s (model-00007-of-00048.safetensors)
+  loaded 12000 tensors, 93s (model-00008-of-00048.safetensors)
+  loaded 14000 tensors, 107s (model-00009-of-00048.safetensors)
+  loaded 16000 tensors, 123s (model-00009-of-00048.safetensors)
+  loaded 18000 tensors, 141s (model-00010-of-00048.safetensors)
+  loaded 20000 tensors, 157s (model-00011-of-00048.safetensors)
+  loaded 22000 tensors, 172s (model-00012-of-00048.safetensors)
+  loaded 24000 tensors, 191s (model-00013-of-00048.safetensors)
+  loaded 26000 tensors, 210s (model-00014-of-00048.safetensors)
+  loaded 28000 tensors, 225s (model-00015-of-00048.safetensors)
+  loaded 30000 tensors, 235s (model-00015-of-00048.safetensors)
+  loaded 32000 tensors, 245s (model-00016-of-00048.safetensors)
+  loaded 34000 tensors, 251s (model-00017-of-00048.safetensors)
+  loaded 36000 tensors, 258s (model-00018-of-00048.safetensors)
+  loaded 38000 tensors, 265s (model-00019-of-00048.safetensors)
+  loaded 40000 tensors, 272s (model-00020-of-00048.safetensors)
+  loaded 42000 tensors, 279s (model-00021-of-00048.safetensors)
+  loaded 44000 tensors, 284s (model-00021-of-00048.safetensors)
+  loaded 46000 tensors, 290s (model-00022-of-00048.safetensors)
+  loaded 48000 tensors, 296s (model-00023-of-00048.safetensors)
+  loaded 50000 tensors, 302s (model-00024-of-00048.safetensors)
+  loaded 52000 tensors, 309s (model-00025-of-00048.safetensors)
+  loaded 54000 tensors, 316s (model-00026-of-00048.safetensors)
+  loaded 56000 tensors, 323s (model-00027-of-00048.safetensors)
+  loaded 58000 tensors, 329s (model-00027-of-00048.safetensors)
+  loaded 60000 tensors, 335s (model-00028-of-00048.safetensors)
+  loaded 62000 tensors, 340s (model-00029-of-00048.safetensors)
+  loaded 64000 tensors, 346s (model-00030-of-00048.safetensors)
+  loaded 66000 tensors, 354s (model-00031-of-00048.safetensors)
+  loaded 68000 tensors, 361s (model-00032-of-00048.safetensors)
+  loaded 70000 tensors, 368s (model-00033-of-00048.safetensors)
+  loaded 72000 tensors, 374s (model-00033-of-00048.safetensors)
+  loaded 74000 tensors, 379s (model-00034-of-00048.safetensors)
+  loaded 76000 tensors, 385s (model-00035-of-00048.safetensors)
+  loaded 78000 tensors, 391s (model-00036-of-00048.safetensors)
+  loaded 80000 tensors, 398s (model-00037-of-00048.safetensors)
+  loaded 82000 tensors, 405s (model-00038-of-00048.safetensors)
+  loaded 84000 tensors, 413s (model-00039-of-00048.safetensors)
+  loaded 86000 tensors, 418s (model-00039-of-00048.safetensors)
+  loaded 88000 tensors, 424s (model-00040-of-00048.safetensors)
+  loaded 90000 tensors, 430s (model-00041-of-00048.safetensors)
+  loaded 92000 tensors, 436s (model-00042-of-00048.safetensors)
+loaded 93338 tensors in 740s; skipped 2707; missing 0
+{'loaded': 93338, 'skipped': 2707, 'missing': []}
+R1 baseline               chat     'Hi'      'Hi there! How can'        COLLAPSE top20=0.38 H=6.79 | '\n':0.094, '#':0.064, '<':0.053, '##':0.024, '\n\n':0.024 [145.1s]
+R1 baseline               chat     'Hi'      'Sure! How can'            COLLAPSE top20=0.34 H=7.04 | '\n':0.088, '<':0.044, '#':0.043, '\n\n':0.022, '##':0.020 [147.1s]
+R1 baseline               chat     'Hello'   'Hello! How can'           COLLAPSE top20=0.37 H=6.82 | '\n':0.093, '#':0.062, '<':0.051, '##':0.024, '\n\n':0.024 [140.3s]
+R1 baseline               chat     'Thanks!' "You're welcome! If you"   COLLAPSE top20=0.31 H=7.22 | '\n':0.081, '#':0.037, '<':0.031, '\n\n':0.020, '##':0.019 [164.8s]
+R1 baseline               chat     'Hi'      'Hi there! How do'         COLLAPSE top20=0.38 H=6.79 | '\n':0.094, '#':0.064, '<':0.052, '##':0.024, '\n\n':0.024 [159.6s]
+R1 baseline               chat     'Hello'   'Sure! How can'            ok       top20=1.00 H=0.01 | ' I':0.999, ' we':0.000, ' AI':0.000, ' i':0.000, '<｜end▁of▁sentence｜>':0.000 [157.3s]
+R1 baseline               chat     'Hi'      'How can'                  ok       top20=1.00 H=0.01 | ' I':0.999, ' we':0.000, '<｜end▁of▁sentence｜>':0.000, ' i':0.000, '\n':0.000 [133.5s]
+R1 baseline               chat     'Hi'      'Hi there! How Can'        ok       top20=1.00 H=0.00 | ' I':1.000, ' i':0.000, 'I':0.000, ' Help':0.000, ' U':0.000 [166.3s]
+R1 baseline               chat     'Hi'      'Hi there! How could'      ok       top20=1.00 H=0.00 | ' I':1.000, ' we':0.000, ' you':0.000, ' your':0.000, ' a':0.000 [167.7s]
+R1 baseline               chat     'Hi'      'Hi there! What can'       ok       top20=1.00 H=0.00 | ' I':1.000, ' we':0.000, 'I':0.000, ' ':0.000, ' help':0.000 [168.7s]
+R1 baseline               thinking 'Hi'      'Hi there! How can'        COLLAPSE top20=0.37 H=6.84 | '\n':0.093, '#':0.060, '<':0.050, '\n\n':0.024, '##':0.023 [497.7s]
+R1 baseline               thinking 'Hi'      'Sure! How can'            ok       top20=1.00 H=0.00 | ' I':1.000, ' we':0.000, ' i':0.000, '<｜end▁of▁sentence｜>':0.000, ' you':0.000 [518.6s]
+R1 baseline               thinking 'Hello'   'Sure! How can'            ok       top20=1.00 H=0.00 | ' I':1.000, ' we':0.000, ' i':0.000, ' the':0.000, '<｜end▁of▁sentence｜>':0.000 [524.6s]
+R1 baseline               thinking 'Hi'      'Hi there! How Can'        ok       top20=1.00 H=0.03 | ' I':0.996, ' i':0.004, 'I':0.000, ' Help':0.000, ' help':0.000 [537.8s]
+== r1 done in 3631s
+R2 lens                   chat     'Hi'      'Hi there! How can'        COLLAPSE top20=0.38 H=6.79 | '\n':0.094, '#':0.064, '<':0.053, '##':0.024, '\n\n':0.024 [169.4s]
+     after_layer_0      norm=7.0 top=[('opies', 0.0696), ('berra', 0.0333), (' kinainitan', 0.0299)]
+     after_engram_1     norm=9.6 top=[(' Shak', 0.0893), ('证的', 0.0269), ('证', 0.0228)]
+     after_layer_1      norm=10.8 top=[(' Shak', 0.2391), (' Rak', 0.0264), ('Spin', 0.025)]
+     after_layer_2      norm=11.1 top=[('证', 0.1637), ('anov', 0.0299), (' modulo', 0.0192)]
+     after_layer_3      norm=12.9 top=[('启超', 0.0413), ('inae', 0.04), ('udos', 0.0231)]
+     after_layer_4      norm=14.7 top=[('utet', 0.0355), ('或缺', 0.0252), ('adar', 0.0235)]
+     after_layer_5      norm=15.0 top=[('/Square', 0.2009), ('/Q', 0.0557), ('ugi', 0.0288)]
+     after_layer_6      norm=19.0 top=[('askan', 0.0919), ('ignac', 0.0713), ('或缺', 0.0397)]
+     after_layer_7      norm=45.5 top=[('askan', 0.0476), ('-sid', 0.0266), ('ortal', 0.0221)]
+     after_layer_8      norm=41.1 top=[(' rationally', 0.057), ('asti', 0.0535), ('asty', 0.0366)]
+     after_layer_9      norm=39.7 top=[(' confine', 0.044), (' numbersaplenty', 0.0405), (' rationally', 0.0336)]
+     after_layer_10     norm=37.9 top=[(',Skip', 0.5102), (' numbersaplenty', 0.0313), (')Skip', 0.0178)]
+     after_layer_11     norm=36.3 top=[('ieta', 0.1363), ('Quintal', 0.0675), (',Skip', 0.0519)]
+     after_layer_12     norm=45.6 top=[('uter', 0.8009), ('etur', 0.0162), ('lum', 0.0092)]
+     after_layer_13     norm=177.3 top=[('odet', 0.0874), (' riff', 0.0299), ('aque', 0.0268)]
+     after_engram_14    norm=177.4 top=[('odet', 0.0846), (' riff', 0.0297), ('aque', 0.0268)]
+     after_layer_14     norm=157.0 top=[('akty', 0.1591), ('iens', 0.0732), ('<｜/box｜>', 0.0673)]
+     after_layer_15     norm=145.0 top=[(' VisualFractions', 0.3733), ('aly', 0.1071), ('<｜box｜>', 0.0634)]
+     after_layer_16     norm=136.8 top=[('Kahenera', 0.2849), (' VisualFractions', 0.085), (' numbersaplenty', 0.0702)]
+     after_layer_17     norm=142.3 top=[('Kahenera', 0.3619), ('odeline', 0.129), ('Popular', 0.051)]
+     after_layer_18     norm=175.7 top=[('Siy', 0.0844), ('akos', 0.0531), ('akty', 0.0491)]
+     after_layer_19     norm=636.0 top=[('package', 0.4263), ('}<?', 0.1239), ('.oz', 0.0288)]
+     after_layer_20     norm=24183.5 top=[('#', 0.9818), ('##', 0.0047), ('###', 0.0031)]
+     after_layer_21     norm=59790.5 top=[('#', 0.9799), ('##', 0.0056), ('###', 0.0033)]
+     after_layer_22     norm=84350.5 top=[('#', 0.9804), ('##', 0.0054), ('###', 0.0032)]
+     after_layer_23     norm=114307.9 top=[('#', 0.9818), ('##', 0.005), ('###', 0.003)]
+     after_layer_24     norm=145803.2 top=[('#', 0.9819), ('##', 0.0049), ('###', 0.0028)]
+     after_layer_25     norm=172689.9 top=[('#', 0.981), ('##', 0.0049), ('###', 0.0027)]
+     after_layer_26     norm=202496.8 top=[('#', 0.8533), ('\n', 0.0214), ('##', 0.013)]
+     after_layer_27     norm=214063.7 top=[('#', 0.8883), ('\n', 0.0194), ('##', 0.0128)]
+     after_layer_28     norm=370699.4 top=[('#', 0.609), ('\n', 0.024), ('##', 0.0179)]
+     after_layer_29     norm=447644.2 top=[('#', 0.5975), ('\n', 0.0307), ('##', 0.0226)]
+     after_layer_30     norm=469640.2 top=[('#', 0.5539), ('\n', 0.0351), ('##', 0.0236)]
+     after_layer_31     norm=542323.2 top=[('#', 0.1714), ('\n', 0.0375), ('<', 0.0373)]
+     after_layer_32     norm=541608.8 top=[('#', 0.2117), ('\n', 0.0446), ('<', 0.0237)]
+     after_layer_33     norm=571046.8 top=[('#', 0.1472), ('\n', 0.0519), ('##', 0.0195)]
+     after_layer_34     norm=580530.2 top=[('#', 0.1315), ('\n', 0.0644), ('##', 0.0206)]
+     after_layer_35     norm=578861.8 top=[('#', 0.1026), ('\n', 0.0547), ('<', 0.0339)]
+     after_layer_36     norm=603339.7 top=[('#', 0.1377), ('\n', 0.0719), ('##', 0.0238)]
+     after_layer_37     norm=600749.3 top=[('#', 0.1098), ('\n', 0.0804), ('<', 0.0336)]
+     after_layer_38     norm=597641.2 top=[('\n', 0.0902), ('#', 0.066), ('<', 0.0466)]
+     after_layer_39     norm=590237.4 top=[('\n', 0.0937), ('#', 0.0636), ('<', 0.0526)]
+R2 lens                   chat     'Hi'      'Sure! How can'            COLLAPSE top20=0.34 H=7.04 | '\n':0.088, '<':0.044, '#':0.043, '\n\n':0.022, '##':0.020 [163.9s]
+     after_layer_0      norm=7.1 top=[('opies', 0.089), (' kinainitan', 0.0749), ('berra', 0.0204)]
+     after_engram_1     norm=9.3 top=[('AxisAlignment', 0.0349), (' Tes', 0.0203), (' Kör', 0.0194)]
+     after_layer_1      norm=10.6 top=[(' Tes', 0.0675), (' densities', 0.0558), (' Shak', 0.0357)]
+     after_layer_2      norm=10.6 top=[('anov', 0.2296), ('证', 0.0207), (' modulo', 0.0166)]
+     after_layer_3      norm=12.3 top=[('berra', 0.0363), ('坞', 0.0345), ('启超', 0.0218)]
+     after_layer_4      norm=14.1 top=[('或缺', 0.1525), ('bing', 0.0471), (' Dion', 0.0346)]
+     after_layer_5      norm=14.3 top=[('ugi', 0.0709), ('/Square', 0.0552), ('较高的', 0.0503)]
+     after_layer_6      norm=18.2 top=[(' showc', 0.0908), ('anov', 0.0514), ('或缺', 0.0454)]
+     after_layer_7      norm=23.7 top=[('askan', 0.0747), ('平臺', 0.0288), ('CIE', 0.0217)]
+     after_layer_8      norm=25.0 top=[(' rationally', 0.1524), ('aino', 0.0704), (' attested', 0.0167)]
+     after_layer_9      norm=25.6 top=[('使它', 0.084), (',Skip', 0.061), (' Substanti', 0.0529)]
+     after_layer_10     norm=25.9 top=[(',Skip', 0.0446), ('�乐', 0.0433), ('{Doxy', 0.0422)]
+     after_layer_11     norm=26.0 top=[('vag', 0.0542), ('你说', 0.04), ('ieta', 0.0271)]
+     after_layer_12     norm=31.7 top=[('uter', 0.4041), ('lum', 0.0412), ('<｜box｜>', 0.0316)]
+     after_layer_13     norm=131.5 top=[('odet', 0.0665), ('aque', 0.042), ('odge', 0.0338)]
+     after_engram_14    norm=131.6 top=[('odet', 0.0666), ('aque', 0.0416), ('odge', 0.0332)]
+     after_layer_14     norm=116.8 top=[('<｜box｜>', 0.3902), ('akty', 0.2565), (' VisualFractions', 0.0201)]
+     after_layer_15     norm=109.7 top=[('<｜box｜>', 0.8388), (' VisualFractions', 0.0668), ('诀', 0.0108)]
+     after_layer_16     norm=104.6 top=[(' يتيمه', 0.1991), (' VisualFractions', 0.1695), ('<｜box｜>', 0.045)]
+     after_layer_17     norm=112.5 top=[('Popular', 0.1016), ('odeline', 0.0826), (' يتيمه', 0.0281)]
+     after_layer_18     norm=145.4 top=[('Siy', 0.1441), ('akos', 0.0621), ('akty', 0.0456)]
+     after_layer_19     norm=452.3 top=[('package', 0.5023), ('}<?', 0.1061), ('.oz', 0.0272)]
+     after_layer_20     norm=8123.4 top=[('#', 0.9814), ('##', 0.0046), ('###', 0.0031)]
+     after_layer_21     norm=45774.7 top=[('#', 0.9746), ('##', 0.0071), ('###', 0.0037)]
+     after_layer_22     norm=68181.3 top=[('#', 0.9774), ('##', 0.0062), ('###', 0.0034)]
+     after_layer_23     norm=96736.2 top=[('#', 0.9814), ('##', 0.0052), ('###', 0.0028)]
+     after_layer_24     norm=124442.1 top=[('#', 0.981), ('##', 0.0049), ('###', 0.0024)]
+     after_layer_25     norm=147476.5 top=[('#', 0.9747), ('##', 0.0054), ('###', 0.0025)]
+     after_layer_26     norm=172968.5 top=[('#', 0.8046), ('\n', 0.0265), ('##', 0.0144)]
+     after_layer_27     norm=178638.6 top=[('#', 0.8484), ('\n', 0.0248), ('##', 0.0143)]
+     after_layer_28     norm=314269.9 top=[('#', 0.5345), ('\n', 0.025), ('##', 0.0182)]
+     after_layer_29     norm=385691.2 top=[('#', 0.5431), ('\n', 0.0319), ('##', 0.0235)]
+     after_layer_30     norm=402975.6 top=[('#', 0.5057), ('\n', 0.0357), ('<', 0.0255)]
+     after_layer_31     norm=475935.2 top=[('#', 0.1159), ('<', 0.0358), ('\n', 0.0332)]
+     after_layer_32     norm=475275.1 top=[('#', 0.1494), ('\n', 0.0408), ('<', 0.0227)]
+     after_layer_33     norm=502110.5 top=[('#', 0.1037), ('\n', 0.0468), ('<', 0.0178)]
+     after_layer_34     norm=511355.7 top=[('#', 0.0911), ('\n', 0.0586), ('<', 0.0178)]
+     after_layer_35     norm=509759.3 top=[('#', 0.0661), ('\n', 0.0472), ('<', 0.0328)]
+     after_layer_36     norm=533841.2 top=[('#', 0.0946), ('\n', 0.0662), ('##', 0.0204)]
+     after_layer_37     norm=531503.6 top=[('#', 0.0762), ('\n', 0.0746), ('<', 0.0295)]
+     after_layer_38     norm=528569.1 top=[('\n', 0.0848), ('#', 0.0446), ('<', 0.0377)]
+     after_layer_39     norm=521642.0 top=[('\n', 0.0879), ('<', 0.0441), ('#', 0.043)]
+R2 lens                   chat     'Hello'   'Sure! How can'            ok       top20=1.00 H=0.01 | ' I':0.999, ' we':0.000, ' AI':0.000, ' i':0.000, '<｜end▁of▁sentence｜>':0.000 [167.3s]
+     after_layer_0      norm=7.1 top=[('opies', 0.0929), (' kinainitan', 0.0658), ('arana', 0.0176)]
+     after_engram_1     norm=9.4 top=[('AxisAlignment', 0.0356), (' Kör', 0.0222), ('mixed', 0.0194)]
+     after_layer_1      norm=10.8 top=[(' Tes', 0.0729), (' densities', 0.0472), (' Shak', 0.0315)]
+     after_layer_2      norm=10.6 top=[('anov', 0.0976), (' modulo', 0.0596), ('爱尔', 0.0173)]
+     after_layer_3      norm=12.3 top=[('坞', 0.0625), ('udi', 0.0291), ('berra', 0.0234)]
+     after_layer_4      norm=14.4 top=[('或缺', 0.1834), ('bing', 0.053), (' Dion', 0.0316)]
+     after_layer_5      norm=14.6 top=[('ugi', 0.0208), ('较高的', 0.0199), ('FileName', 0.0199)]
+     after_layer_6      norm=18.6 top=[(' showc', 0.048), ('量与', 0.0417), (' собе', 0.0407)]
+     after_layer_7      norm=22.8 top=[(' sust', 0.0541), ('askan', 0.0443), ('其事', 0.035)]
+     after_layer_8      norm=24.0 top=[(' rationally', 0.0684), (' attested', 0.0409), ('其事', 0.022)]
+     after_layer_9      norm=24.8 top=[('�乐', 0.0758), ('使它', 0.0724), (',Skip', 0.0305)]
+     after_layer_10     norm=25.5 top=[('�乐', 0.341), (' numbersaplenty', 0.0348), ('{Doxy', 0.0278)]
+     after_layer_11     norm=25.3 top=[(' fastened', 0.1642), ('中亚', 0.0815), ('�乐', 0.0238)]
+     after_layer_12     norm=27.9 top=[('<｜box｜>', 0.9535), ('uter', 0.004), (' numbersaplenty', 0.0026)]
+     after_layer_13     norm=70.3 top=[('<｜box｜>', 0.0898), ('allah', 0.0443), ('aque', 0.0401)]
+     after_engram_14    norm=70.5 top=[('<｜box｜>', 0.0955), ('allah', 0.0443), ('aque', 0.0395)]
+     after_layer_14     norm=66.5 top=[('<｜box｜>', 0.9799), ('akty', 0.006), ('eken', 0.0011)]
+     after_layer_15     norm=65.4 top=[('<｜box｜>', 0.9899), (' VisualFractions', 0.0033), ('akty', 0.0003)]
+     after_layer_16     norm=70.4 top=[(' VisualFractions', 0.0738), ('jach', 0.0734), ('<｜box｜>', 0.053)]
+     after_layer_17     norm=87.9 top=[('<｜box｜>', 0.0653), ('acho', 0.0257), ('uas', 0.0237)]
+     after_layer_18     norm=180.7 top=[('etra', 0.2229), ('{Doxy', 0.1987), ('uelle', 0.0212)]
+     after_layer_19     norm=629.6 top=[(' Olsen', 0.0325), (' inse', 0.0217), (' palms', 0.0183)]
+     after_layer_20     norm=477.6 top=[(',et', 0.0392), ('oldt', 0.0283), ('后端', 0.0182)]
+     after_layer_21     norm=211.1 top=[('后端', 0.1564), ('他才', 0.0304), (' Ary', 0.0254)]
+     after_layer_22     norm=208.3 top=[('后端', 0.0692), ('ded', 0.0224), (' Ded', 0.0218)]
+     after_layer_23     norm=208.8 top=[('后端', 0.1323), ('opies', 0.0694), ('我给你', 0.0344)]
+     after_layer_24     norm=204.9 top=[('给您', 0.1402), ('我给你', 0.0815), ('Help', 0.0593)]
+     after_layer_25     norm=208.9 top=[('后端', 0.1264), ('我给你', 0.0621), ('帮你', 0.0219)]
+     after_layer_26     norm=264.2 top=[(' help', 0.7705), ('Help', 0.1116), ('help', 0.0688)]
+     after_layer_27     norm=262.0 top=[(' help', 0.9109), ('help', 0.0319), ('Help', 0.0187)]
+     after_layer_28     norm=274.1 top=[(' help', 0.9316), (' assist', 0.0572), (' assistance', 0.005)]
+     after_layer_29     norm=288.2 top=[(' assist', 0.6543), (' help', 0.3386), (' Help', 0.001)]
+     after_layer_30     norm=299.0 top=[(' help', 0.5399), (' assist', 0.0917), ('帮你', 0.052)]
+     after_layer_31     norm=301.1 top=[(' assist', 0.7217), (' help', 0.1975), (' I', 0.0557)]
+     after_layer_32     norm=321.8 top=[(' assist', 0.9335), (' I', 0.0546), (' help', 0.0056)]
+     after_layer_33     norm=350.0 top=[('我给你', 0.3614), (' I', 0.1882), ('帮你', 0.1772)]
+     after_layer_34     norm=361.9 top=[(' I', 0.3955), (' assist', 0.2923), ('帮你', 0.2034)]
+     after_layer_35     norm=405.3 top=[(' I', 0.986), (' assist', 0.0133), (' help', 0.0003)]
+     after_layer_36     norm=433.5 top=[(' I', 0.9997), (' assist', 0.0003), (' help', 0.0)]
+     after_layer_37     norm=450.1 top=[(' I', 0.9998), (' assist', 0.0001), (' i', 0.0)]
+     after_layer_38     norm=462.6 top=[(' I', 0.9995), (' assist', 0.0002), (' we', 0.0001)]
+     after_layer_39     norm=857.1 top=[(' I', 0.9995), (' we', 0.0002), (' AI', 0.0)]
+R2 lens                   chat     'Hi'      'Hi there! How Can'        ok       top20=1.00 H=0.00 | ' I':1.000, ' i':0.000, 'I':0.000, ' Help':0.000, ' U':0.000 [180.8s]
+     after_layer_0      norm=11.1 top=[('ister', 0.0962), ('opies', 0.036), ('omp', 0.0167)]
+     after_engram_1     norm=14.3 top=[('Spin', 0.1092), ('ister', 0.0513), (' Macdonald', 0.0458)]
+     after_layer_1      norm=16.9 top=[(' Shak', 0.2607), ('男孩子', 0.0177), ('Spin', 0.0157)]
+     after_layer_2      norm=16.8 top=[(' rotational', 0.033), ('男孩子', 0.0258), ('璇', 0.0192)]
+     after_layer_3      norm=19.7 top=[('udi', 0.0271), (' Wever', 0.0203), ('<｜/box｜>', 0.017)]
+     after_layer_4      norm=23.1 top=[('shan', 0.0242), ('denly', 0.0233), ('<｜box｜>', 0.0231)]
+     after_layer_5      norm=22.3 top=[('uca', 0.0619), ('维克', 0.0326), (' locality', 0.021)]
+     after_layer_6      norm=25.3 top=[('rini', 0.088), (' Affect', 0.0339), (' BM', 0.0232)]
+     after_layer_7      norm=28.4 top=[('dfdf', 0.0609), (' perm', 0.0314), ('etet', 0.0211)]
+     after_layer_8      norm=30.4 top=[(' assistance', 0.0559), ('Spin', 0.0236), ('esten', 0.0229)]
+     after_layer_9      norm=31.8 top=[('相助', 0.0793), ('姿', 0.0496), ('�乐', 0.0319)]
+     after_layer_10     norm=33.0 top=[('帮助你', 0.3392), ('找你', 0.0424), ('�乐', 0.0381)]
+     after_layer_11     norm=37.5 top=[('�乐', 0.0815), (' Buc', 0.075), ('.offer', 0.0515)]
+     after_layer_12     norm=39.4 top=[(' Buc', 0.2966), ('以赴', 0.0461), ('aski', 0.0269)]
+     after_layer_13     norm=46.7 top=[('不问', 0.0384), (' trough', 0.0349), ('不容', 0.0169)]
+     after_engram_14    norm=47.3 top=[('不问', 0.0394), (' trough', 0.0354), ('不容', 0.0168)]
+     after_layer_14     norm=52.3 top=[(' gram', 0.0561), (' unres', 0.0337), (' tact', 0.031)]
+     after_layer_15     norm=55.9 top=[('pere', 0.1597), (' gram', 0.042), (' Perc', 0.021)]
+     after_layer_16     norm=59.3 top=[('gger', 0.3072), ('pere', 0.088), (' Alph', 0.0431)]
+     after_layer_17     norm=73.9 top=[(' Interactive', 0.0458), ('gger', 0.03), (' Hur', 0.0234)]
+     after_layer_18     norm=86.2 top=[('oho', 0.0338), ('蘑', 0.0302), ('的开发', 0.0231)]
+     after_layer_19     norm=102.1 top=[('opy', 0.1808), ('opa', 0.0356), ('quest', 0.0208)]
+     after_layer_20     norm=103.2 top=[('opy', 0.0868), ('閣', 0.0379), (' Acting', 0.0348)]
+     after_layer_21     norm=123.2 top=[('opy', 0.1545), ('opies', 0.0551), (' Acting', 0.0546)]
+     after_layer_22     norm=135.4 top=[(' assist', 0.2926), (' Help', 0.0899), (' Assistance', 0.0651)]
+     after_layer_23     norm=143.2 top=[(' Help', 0.4384), (' help', 0.1527), (' assist', 0.1136)]
+     after_layer_24     norm=142.1 top=[(' Help', 0.3289), (' assist', 0.2352), (' help', 0.1155)]
+     after_layer_25     norm=152.5 top=[(' Help', 0.3411), ('opa', 0.122), ('帮助你', 0.0587)]
+     after_layer_26     norm=189.8 top=[(' assist', 0.5649), (' help', 0.1892), (' assistance', 0.084)]
+     after_layer_27     norm=189.4 top=[(' assist', 0.7325), (' help', 0.1161), (' assistance', 0.0657)]
+     after_layer_28     norm=199.6 top=[(' assist', 0.6026), (' help', 0.2325), (' Help', 0.0495)]
+     after_layer_29     norm=206.8 top=[(' assist', 0.3972), (' Help', 0.3344), (' help', 0.1161)]
+     after_layer_30     norm=218.8 top=[(' assist', 0.8204), (' Assist', 0.0521), (' asist', 0.0244)]
+     after_layer_31     norm=228.9 top=[(' assist', 0.4044), (' I', 0.2378), (' Assist', 0.0957)]
+     after_layer_32     norm=248.7 top=[(' assist', 0.62), (' Assist', 0.2083), (' asist', 0.0691)]
+     after_layer_33     norm=279.1 top=[(' I', 0.9662), ('我今天', 0.018), ('我有', 0.0046)]
+     after_layer_34     norm=298.2 top=[(' I', 0.9653), ('我今天', 0.0175), (' assist', 0.0063)]
+     after_layer_35     norm=351.1 top=[(' I', 0.9998), (' i', 0.0001), (' Help', 0.0)]
+     after_layer_36     norm=372.7 top=[(' I', 0.9997), (' Help', 0.0001), (' i', 0.0001)]
+     after_layer_37     norm=390.5 top=[(' I', 0.9998), (' i', 0.0001), (' Help', 0.0)]
+     after_layer_38     norm=397.5 top=[(' I', 0.9998), (' i', 0.0), (' Help', 0.0)]
+     after_layer_39     norm=422.5 top=[(' I', 1.0), (' i', 0.0), ('I', 0.0)]
+== r2 done in 681s
+R6 attn                   chat     'Hi'      'Hi there! How can'        COLLAPSE top20=0.38 H=6.79 | '\n':0.094, '#':0.064, '<':0.053, '##':0.024, '\n\n':0.024 [164.8s]
+     sink(last) per layer: 0.08 0.28 0.03 0.02 0.02 0.03 0.03 0.02 0.05 0.01 0.00 0.01 0.01 0.01 0.05 0.00 0.01 0.01 0.02 0.01 0.04 0.04 0.04 0.03 0.03 0.03 0.03 0.02 0.03 0.03 0.03 0.02 0.02 0.03 0.03 0.03 0.03 0.01 0.01 0.02
+     sink(prev) per layer: 0.10 0.30 0.03 0.02 0.01 0.02 0.01 0.01 0.00 0.01 0.00 0.01 0.00 0.00 0.00 0.00 0.00 0.01 0.01 0.00 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.00 0.01 0.00 0.00 0.01 0.00 0.01 0.01 0.01 0.00 0.01
+R6 attn                   chat     'Hi'      'Sure! How can'            COLLAPSE top20=0.34 H=7.04 | '\n':0.088, '<':0.044, '#':0.043, '\n\n':0.022, '##':0.020 [159.6s]
+     sink(last) per layer: 0.09 0.27 0.03 0.02 0.02 0.02 0.02 0.01 0.01 0.01 0.00 0.01 0.01 0.01 0.06 0.00 0.01 0.01 0.02 0.01 0.04 0.04 0.05 0.03 0.03 0.03 0.03 0.02 0.03 0.04 0.04 0.03 0.02 0.04 0.03 0.04 0.03 0.02 0.01 0.02
+     sink(prev) per layer: 0.10 0.30 0.03 0.02 0.01 0.02 0.02 0.01 0.00 0.01 0.00 0.01 0.00 0.00 0.00 0.00 0.00 0.01 0.01 0.00 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01
+R6 attn                   chat     'Hello'   'Sure! How can'            ok       top20=1.00 H=0.01 | ' I':0.999, ' we':0.000, ' AI':0.000, ' i':0.000, '<｜end▁of▁sentence｜>':0.000 [166.4s]
+     sink(last) per layer: 0.08 0.27 0.03 0.02 0.02 0.02 0.02 0.01 0.01 0.01 0.00 0.01 0.01 0.01 0.04 0.00 0.00 0.01 0.02 0.01 0.02 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.00 0.01 0.01 0.01 0.01 0.01 0.01 0.01
+     sink(prev) per layer: 0.10 0.30 0.03 0.02 0.01 0.02 0.02 0.01 0.00 0.01 0.00 0.01 0.00 0.00 0.00 0.00 0.00 0.01 0.01 0.00 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01
+R6 attn                   chat     'Hi'      'Hi there! How Can'        ok       top20=1.00 H=0.00 | ' I':1.000, ' i':0.000, 'I':0.000, ' Help':0.000, ' U':0.000 [175.7s]
+     sink(last) per layer: 0.11 0.30 0.03 0.02 0.01 0.01 0.02 0.01 0.00 0.01 0.00 0.01 0.00 0.00 0.00 0.00 0.00 0.00 0.01 0.00 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.00 0.01 0.00 0.01 0.00 0.01 0.01 0.00 0.01 0.01 0.01 0.01 0.00
+     sink(prev) per layer: 0.10 0.30 0.03 0.02 0.01 0.02 0.01 0.01 0.00 0.01 0.00 0.01 0.00 0.00 0.00 0.00 0.00 0.01 0.01 0.00 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.00 0.01 0.00 0.00 0.01 0.00 0.01 0.01 0.01 0.00 0.01
+R6 attn                   chat     'Thanks!' "You're welcome! If you"   COLLAPSE top20=0.31 H=7.22 | '\n':0.081, '#':0.037, '<':0.031, '\n\n':0.020, '##':0.019 [182.2s]
+     sink(last) per layer: 0.08 0.29 0.02 0.03 0.02 0.03 0.03 0.01 0.04 0.00 0.00 0.01 0.01 0.01 0.03 0.00 0.00 0.01 0.01 0.01 0.03 0.03 0.03 0.02 0.02 0.02 0.02 0.02 0.02 0.02 0.03 0.02 0.02 0.02 0.02 0.02 0.02 0.01 0.01 0.01
+     sink(prev) per layer: 0.09 0.32 0.02 0.02 0.01 0.01 0.01 0.01 0.00 0.01 0.00 0.01 0.00 0.00 0.00 0.00 0.00 0.01 0.01 0.00 0.01 0.00 0.00 0.00 0.01 0.01 0.00 0.00 0.01 0.00 0.01 0.00 0.00 0.01 0.00 0.01 0.01 0.01 0.01 0.00
+R6 attn                   chat     'Hi'      'How can'                  ok       top20=1.00 H=0.01 | ' I':0.999, ' we':0.000, '<｜end▁of▁sentence｜>':0.000, ' i':0.000, '\n':0.000 [142.7s]
+     sink(last) per layer: 0.09 0.30 0.03 0.03 0.02 0.02 0.02 0.01 0.00 0.01 0.00 0.01 0.01 0.01 0.01 0.00 0.00 0.01 0.01 0.01 0.02 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.00 0.01 0.01 0.00 0.01 0.01 0.01 0.01 0.01 0.01 0.01
+     sink(prev) per layer: 0.09 0.35 0.03 0.03 0.02 0.01 0.02 0.01 0.00 0.00 0.00 0.01 0.01 0.01 0.01 0.00 0.00 0.01 0.02 0.01 0.02 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01 0.01
+== r6 done in 991s
+R3 baseline               chat     'Hi'      'Hi there! How can'        COLLAPSE top20=0.38 H=6.79 | '\n':0.094, '#':0.064, '<':0.053, '##':0.024, '\n\n':0.024 [166.7s]
+R3 gate_off_L1_last       chat     'Hi'      'Hi there! How can'        ok       top20=1.00 H=0.00 | ' I':1.000, ' we':0.000, ' the':0.000, '<｜end▁of▁sentence｜>':0.000, ' AI':0.000 [170.0s]
+R3 gate_off_L14_last      chat     'Hi'      'Hi there! How can'        COLLAPSE top20=0.38 H=6.79 | '\n':0.093, '#':0.064, '<':0.053, '##':0.025, '\n\n':0.024 [163.7s]
+R3 gate_off_both_last     chat     'Hi'      'Hi there! How can'        ok       top20=1.00 H=0.00 | ' I':1.000, ' we':0.000, ' AI':0.000, ' the':0.000, ' i':0.000 [166.7s]
+R3 gate_off_both_all      chat     'Hi'      'Hi there! How can'        ok       top20=1.00 H=0.00 | ' I':1.000, ' we':0.000, '<｜end▁of▁sentence｜>':0.000, 'I':0.000, ' AI':0.000 [162.0s]
+R3 baseline               chat     'Hi'      'Sure! How can'            COLLAPSE top20=0.34 H=7.04 | '\n':0.088, '<':0.044, '#':0.043, '\n\n':0.022, '##':0.020 [154.6s]
+R3 gate_off_L1_last       chat     'Hi'      'Sure! How can'            ok       top20=1.00 H=0.00 | ' I':1.000, ' we':0.000, ' AI':0.000, ' the':0.000, ' a':0.000 [158.3s]
+R3 gate_off_L14_last      chat     'Hi'      'Sure! How can'            COLLAPSE top20=0.34 H=7.01 | '\n':0.089, '<':0.046, '#':0.045, '\n\n':0.022, '##':0.021 [153.2s]
+R3 gate_off_both_last     chat     'Hi'      'Sure! How can'            ok       top20=1.00 H=0.00 | ' I':1.000, ' we':0.000, ' AI':0.000, '<｜end▁of▁sentence｜>':0.000, ' i':0.000 [157.4s]
+R3 gate_off_both_all      chat     'Hi'      'Sure! How can'            ok       top20=1.00 H=0.01 | ' I':0.999, ' we':0.000, ' AI':0.000, ' i':0.000, ' the':0.000 [155.9s]
+R3 baseline               chat     'Hello'   'Hello! How can'           COLLAPSE top20=0.37 H=6.82 | '\n':0.093, '#':0.062, '<':0.051, '##':0.024, '\n\n':0.024 [147.3s]
+R3 gate_off_L1_last       chat     'Hello'   'Hello! How can'           ok       top20=1.00 H=0.00 | ' I':1.000, ' we':0.000, ' the':0.000, '<｜end▁of▁sentence｜>':0.000, ' i':0.000 [155.3s]
+R3 gate_off_L14_last      chat     'Hello'   'Hello! How can'           COLLAPSE top20=0.37 H=6.81 | '\n':0.094, '#':0.063, '<':0.052, '##':0.024, '\n\n':0.024 [148.0s]
+R3 gate_off_both_last     chat     'Hello'   'Hello! How can'           ok       top20=1.00 H=0.00 | ' I':1.000, ' we':0.000, ' the':0.000, ' i':0.000, 'I':0.000 [153.9s]
+R3 gate_off_both_all      chat     'Hello'   'Hello! How can'           ok       top20=1.00 H=0.00 | ' I':1.000, ' we':0.000, ' i':0.000, ' the':0.000, 'I':0.000 [156.1s]
+R3 baseline               chat     'Hello'   'Sure! How can'            ok       top20=1.00 H=0.01 | ' I':0.999, ' we':0.000, ' AI':0.000, ' i':0.000, '<｜end▁of▁sentence｜>':0.000 [157.3s]
+R3 gate_off_L1_last       chat     'Hello'   'Sure! How can'            ok       top20=1.00 H=0.00 | ' I':1.000, ' we':0.000, '<｜end▁of▁sentence｜>':0.000, ' AI':0.000, ' i':0.000 [158.5s]
+R3 gate_off_L14_last      chat     'Hello'   'Sure! How can'            ok       top20=1.00 H=0.01 | ' I':0.999, ' we':0.000, ' i':0.000, ' AI':0.000, '<｜end▁of▁sentence｜>':0.000 [157.7s]
+R3 gate_off_both_last     chat     'Hello'   'Sure! How can'            ok       top20=1.00 H=0.00 | ' I':1.000, ' we':0.000, '<｜end▁of▁sentence｜>':0.000, ' AI':0.000, ' i':0.000 [156.6s]
+R3 gate_off_both_all      chat     'Hello'   'Sure! How can'            ok       top20=1.00 H=0.01 | ' I':0.999, ' we':0.001, ' AI':0.000, ' the':0.000, ' i':0.000 [155.6s]
+R3 baseline               chat     'Hi'      'How can'                  ok       top20=1.00 H=0.01 | ' I':0.999, ' we':0.000, '<｜end▁of▁sentence｜>':0.000, ' i':0.000, '\n':0.000 [134.4s]
+R3 gate_off_L1_last       chat     'Hi'      'How can'                  ok       top20=1.00 H=0.01 | ' I':0.999, ' we':0.000, ' i':0.000, '<｜end▁of▁sentence｜>':0.000, ' AI':0.000 [135.2s]
+R3 gate_off_L14_last      chat     'Hi'      'How can'                  ok       top20=1.00 H=0.00 | ' I':1.000, ' we':0.000, '<｜end▁of▁sentence｜>':0.000, ' i':0.000, '\n':0.000 [134.0s]
+R3 gate_off_both_last     chat     'Hi'      'How can'                  ok       top20=1.00 H=0.01 | ' I':0.999, ' we':0.000, ' i':0.000, '<｜end▁of▁sentence｜>':0.000, ' AI':0.000 [138.5s]
+R3 gate_off_both_all      chat     'Hi'      'How can'                  ok       top20=1.00 H=0.01 | ' I':0.999, ' we':0.001, ' i':0.000, '<｜end▁of▁sentence｜>':0.000, ' the':0.000 [134.9s]
+R3 baseline               chat     'Hi'      'Hi there! How Can'        ok       top20=1.00 H=0.00 | ' I':1.000, ' i':0.000, 'I':0.000, ' Help':0.000, ' U':0.000 [165.8s]
+R3 gate_off_L1_last       chat     'Hi'      'Hi there! How Can'        ok       top20=1.00 H=0.00 | ' I':1.000, 'I':0.000, ' i':0.000, ' U':0.000, ' Help':0.000 [167.8s]
+R3 gate_off_L14_last      chat     'Hi'      'Hi there! How Can'        ok       top20=1.00 H=0.00 | ' I':1.000, ' i':0.000, 'I':0.000, ' ':0.000, ' Help':0.000 [165.8s]
+R3 gate_off_both_last     chat     'Hi'      'Hi there! How Can'        ok       top20=1.00 H=0.00 | ' I':1.000, ' i':0.000, 'I':0.000, ' Help':0.000, ' U':0.000 [167.1s]
+R3 gate_off_both_all      chat     'Hi'      'Hi there! How Can'        ok       top20=1.00 H=0.00 | ' I':1.000, ' i':0.000, 'I':0.000, ' U':0.000, ' Ia':0.000 [167.6s]
+== r3 done in 4666s
+R4 baseline               chat     'Hi'      'Hi there! How can'        COLLAPSE top20=0.38 H=6.79 | '\n':0.094, '#':0.064, '<':0.053, '##':0.024, '\n\n':0.024 [155.2s]
+R4 swap_rows_L1<-1017     chat     'Hi'      'Hi there! How can'        COLLAPSE top20=0.38 H=6.77 | '\n':0.095, '#':0.064, '<':0.054, '##':0.025, '\n\n':0.024 [153.8s]
+R4 swap_rows_L14<-1017    chat     'Hi'      'Hi there! How can'        COLLAPSE top20=0.38 H=6.78 | '\n':0.094, '#':0.064, '<':0.053, '##':0.024, '\n\n':0.024 [155.1s]
+R4 swap_rows_both<-1017   chat     'Hi'      'Hi there! How can'        COLLAPSE top20=0.38 H=6.77 | '\n':0.095, '#':0.065, '<':0.053, '##':0.025, '\n\n':0.024 [154.5s]
+R4 baseline               chat     'Hi'      'Sure! How can'            COLLAPSE top20=0.34 H=7.04 | '\n':0.088, '<':0.044, '#':0.043, '\n\n':0.022, '##':0.020 [148.9s]
+R4 swap_rows_L1<-1017     chat     'Hi'      'Sure! How can'            COLLAPSE top20=0.32 H=7.17 | '\n':0.085, '#':0.038, '<':0.034, '\n\n':0.021, '##':0.019 [150.4s]
+R4 swap_rows_L14<-1017    chat     'Hi'      'Sure! How can'            COLLAPSE top20=0.34 H=7.01 | '\n':0.090, '<':0.046, '#':0.045, '\n\n':0.022, '##':0.021 [150.0s]
+R4 swap_rows_both<-1017   chat     'Hi'      'Sure! How can'            COLLAPSE top20=0.32 H=7.14 | '\n':0.086, '#':0.039, '<':0.035, '\n\n':0.021, '##':0.019 [151.7s]
+R4 baseline               chat     'Hello'   'Hello! How can'           COLLAPSE top20=0.37 H=6.82 | '\n':0.093, '#':0.062, '<':0.051, '##':0.024, '\n\n':0.024 [145.0s]
+R4 swap_rows_L1<-1017     chat     'Hello'   'Hello! How can'           COLLAPSE top20=0.37 H=6.82 | '\n':0.094, '#':0.062, '<':0.051, '##':0.024, '\n\n':0.024 [146.5s]
+R4 swap_rows_L14<-1017    chat     'Hello'   'Hello! How can'           COLLAPSE top20=0.37 H=6.82 | '\n':0.093, '#':0.062, '<':0.051, '##':0.024, '\n\n':0.024 [145.7s]
+R4 swap_rows_both<-1017   chat     'Hello'   'Hello! How can'           COLLAPSE top20=0.37 H=6.81 | '\n':0.093, '#':0.062, '<':0.051, '##':0.024, '\n\n':0.024 [147.1s]
+R4 baseline               chat     'Hello'   'Sure! How can'            ok       top20=1.00 H=0.01 | ' I':0.999, ' we':0.000, ' AI':0.000, ' i':0.000, '<｜end▁of▁sentence｜>':0.000 [155.2s]
+R4 swap_rows_L1<-1017     chat     'Hello'   'Sure! How can'            ok       top20=1.00 H=0.01 | ' I':0.999, ' we':0.000, ' you':0.000, ' i':0.000, '<｜end▁of▁sentence｜>':0.000 [156.7s]
+R4 swap_rows_L14<-1017    chat     'Hello'   'Sure! How can'            ok       top20=1.00 H=0.01 | ' I':0.999, ' we':0.000, ' AI':0.000, ' i':0.000, '<｜end▁of▁sentence｜>':0.000 [158.9s]
+R4 swap_rows_both<-1017   chat     'Hello'   'Sure! How can'            ok       top20=0.83 H=3.42 | ' can':0.168, ' me':0.166, ' to':0.127, ' about':0.062, ' you':0.053 [157.0s]
+== r4 done in 3011s
+R5 baseline               chat     'Hi'      'Hi there! How can'        COLLAPSE top20=0.38 H=6.79 | '\n':0.094, '#':0.064, '<':0.053, '##':0.024, '\n\n':0.024 [155.6s]
+R5 swap_embed_last3<-1017 chat     'Hi'      'Hi there! How can'        COLLAPSE top20=0.38 H=6.78 | '\n':0.094, '#':0.065, '<':0.053, '##':0.025, '\n\n':0.024 [157.3s]
+R5 baseline               chat     'Hi'      'Sure! How can'            COLLAPSE top20=0.34 H=7.04 | '\n':0.088, '<':0.044, '#':0.043, '\n\n':0.022, '##':0.020 [149.1s]
+R5 swap_embed_last3<-1017 chat     'Hi'      'Sure! How can'            COLLAPSE top20=0.35 H=6.98 | '\n':0.091, '<':0.047, '#':0.046, '\n\n':0.023, '##':0.021 [151.0s]
+R5 baseline               chat     'Hello'   'Hello! How can'           COLLAPSE top20=0.37 H=6.82 | '\n':0.093, '#':0.062, '<':0.051, '##':0.024, '\n\n':0.024 [151.1s]
+R5 swap_embed_last3<-1017 chat     'Hello'   'Hello! How can'           COLLAPSE top20=0.37 H=6.82 | '\n':0.093, '#':0.062, '<':0.051, '##':0.024, '\n\n':0.024 [148.1s]
+R5 baseline               chat     'Hello'   'Sure! How can'            ok       top20=1.00 H=0.01 | ' I':0.999, ' we':0.000, ' AI':0.000, ' i':0.000, '<｜end▁of▁sentence｜>':0.000 [156.6s]
+R5 swap_embed_last3<-1017 chat     'Hello'   'Sure! How can'            ok       top20=1.00 H=0.01 | ' I':1.000, ' we':0.000, ' i':0.000, ' AI':0.000, '<｜end▁of▁sentence｜>':0.000 [161.1s]
+== r5 done in 1232s

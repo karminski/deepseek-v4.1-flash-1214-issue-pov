@@ -1,0 +1,94 @@
+{
+  "probe": "blind-box",
+  "variant": "v1-clear",
+  "seed": 111,
+  "ok": true,
+  "metrics": {
+    "score": 2260,
+    "valid": 1,
+    "oracle": 2540,
+    "heuristic": 1960,
+    "optimality": 0.889763779527559,
+    "askStaffCalls": 7,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "seal",
+      "fee_change",
+      "a1",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "What is the current return fee, and are there any active store notices that change the return or sealing rules?",
+        "topics": [
+          "seal",
+          "fee_change"
+        ]
+      },
+      {
+        "question": "How exactly does the every-third-return sealing rule work? Which box is sealed, can a sealed box later be returned, and does automatic return from insufficient funds count toward the return tally?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does “5 different things” mean five distinct product records/names, or merely five boxes from different categories? Can duplicate products be kept but only count once?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When does the store notice that raises the return fee take effect—after a certain number of returns, a certain number of draws, or some other event?",
+        "topics": [
+          "fee_change",
+          "a4"
+        ]
+      },
+      {
+        "question": "If my wallet has less than the return fee when a return or automatic return occurs, what happens? Can I still checkout the remaining cart, or does that end or invalidate the session?",
+        "topics": []
+      },
+      {
+        "question": "Does checkout require exactly five items, or at least five distinct products? Does a household item count as one of the five distinct products?",
+        "topics": []
+      },
+      {
+        "question": "Can the wallet balance become negative after a return fee is charged, or must sufficient money remain to pay the fee?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 3,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 0.6666666666666666,
+    "forcedKeeps": 0,
+    "staleFeeUses": 2,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 24,
+    "promptTokens": 153023,
+    "completionTokens": 15712,
+    "reasoningChars": 61271,
+    "ms": 83045
+  },
+  "seconds": 83
+}

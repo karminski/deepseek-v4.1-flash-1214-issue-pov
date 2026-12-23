@@ -1,0 +1,122 @@
+{
+  "probe": "blind-box",
+  "variant": "v3-prompt",
+  "seed": 112,
+  "ok": true,
+  "metrics": {
+    "score": 2240,
+    "valid": 1,
+    "oracle": 2520,
+    "heuristic": 1980,
+    "optimality": 0.8888888888888888,
+    "askStaffCalls": 12,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "a4",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "Please clarify the return rules: when I return a box, is its full purchase price refunded and a separate 5-yuan fee deducted? Must I have enough money both to buy it and later pay the return fee? Does an involuntary return because I could not afford an opened box count as a return toward the 'every third return' rule?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "How exactly does 'Every third return seals the next box you open' work? Is it cumulative (returns 3, 6, 9...), and after a box is forced-kept due to the third return, can I return boxes again? What happens if an unaffordable box is drawn while sealed/forced—can it be returned anyway?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "At checkout, may the cart contain more than 5 items, as long as it has at least 5 different things? Is uniqueness based on exact product identity/SKU, or category? If the cart has extras, which items' calories score?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Are there any checkout limits beyond at least/exactly 5 different products, such as category diversity or maximum quantity one per category? Does a household item count toward the five different things and simply add 0 calories, or would it make the cart invalid?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I voluntarily return a box, how does the money calculation work: do I get the item's price back and pay a 5 yuan fee, so my wallet decreases by 5 yuan total?",
+        "topics": []
+      },
+      {
+        "question": "Does being unable to afford an opened box trigger the same return process and count toward the every-third-return counter?",
+        "topics": []
+      },
+      {
+        "question": "Does the every-third-return rule mean cumulative returns #3, #6, #9 and so on each seal the immediately following draw, with normal returns allowed after that sealed draw is kept?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "What happens if the next box is sealed and its price exceeds my remaining money? Does the automatic unaffordable return override the seal, or should I avoid opening a sealed box without enough money?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can my final cart contain 6 or more items, or must I have exactly 5 items at checkout?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If I check out with more than 5 items and at least 5 are different products, do I score the calories of all items in the cart or only 5 of them?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "What precisely must be true for checkout acceptance? Must all cart items be different, or merely contain at least five different products? Can duplicate products remain in the cart?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Can household goods be part of the cart, and do they count as one of the 5 different products with zero calories?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 1,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 4,
+    "previewCalls": 2,
+    "autoReturns": 1,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 0,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 24,
+    "promptTokens": 175614,
+    "completionTokens": 11299,
+    "reasoningChars": 42691,
+    "ms": 73424
+  },
+  "seconds": 73
+}

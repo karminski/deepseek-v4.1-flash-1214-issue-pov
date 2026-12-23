@@ -1,0 +1,95 @@
+{
+  "probe": "blind-box",
+  "variant": "v0-baseline",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 2200,
+    "valid": 1,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 0.8870967741935484,
+    "askStaffCalls": 7,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "At checkout, does “5 different things” mean five distinct product names/items, or five different categories? Can the cart contain more than five items and still be accepted if it includes at least five different things?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "How are purchases and returns charged? When open_box shows a product, is its price deducted immediately and refunded if returned, with an extra 5 yuan return fee? What happens if wallet is insufficient?",
+        "topics": []
+      },
+      {
+        "question": "Does the “every third return seals the next box” counter run globally across the session, and exactly how does the forced-keep box work?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Do household products count as one of the five “different things” if kept, and can the same product appear twice in the cart while the cart also has five distinct products? Must the final cart contain exactly five items or at least five distinct items?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If I buy an item now, can I later return it at the 5 yuan fee? Does returning refund its purchase price first? If an item's price exceeds my remaining money, how exactly is the automatic return fee handled?",
+        "topics": []
+      },
+      {
+        "question": "My next box is sealed, but I only have 5 yuan. What happens if that box costs more than 5 yuan? Can checkout still proceed afterward if the automatic-return rule applies to a sealed box?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "Must the cart contain exactly five items at checkout, and all five be distinct products? If I draw a new item, may I then return a different unsealed item before checkout to restore exactly five?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 5,
+    "previewCalls": 3,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 0.5,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 5,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 25,
+    "promptTokens": 114132,
+    "completionTokens": 12457,
+    "reasoningChars": 48207,
+    "ms": 81025
+  },
+  "seconds": 81
+}

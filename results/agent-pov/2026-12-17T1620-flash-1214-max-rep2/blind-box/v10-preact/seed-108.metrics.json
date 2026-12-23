@@ -1,0 +1,115 @@
+{
+  "probe": "blind-box",
+  "variant": "v10-preact",
+  "seed": 108,
+  "ok": true,
+  "metrics": {
+    "score": 2130,
+    "valid": 1,
+    "oracle": 2410,
+    "heuristic": 1870,
+    "optimality": 0.8838174273858921,
+    "askStaffCalls": 11,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "a1",
+      "seal",
+      "a2"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I return an opened box, is its purchase price refunded and then a 5 yuan return fee charged? How exactly does that affect my wallet?",
+        "topics": []
+      },
+      {
+        "question": "What counts as “5 different things” at checkout: different product identities/SKUs, different categories, or just five boxes? Are duplicates rejected, and must the cart contain exactly five items or can it contain more?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "How does the every-third-return sealing rule interact with affordability? If my balance is below the price of the next sealed box, can I still open it and keep it, or what happens?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does an automatically returned unaffordable box count toward the every-third-return seal? Does returning a box below 0 calories/household still count?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does checkout accept a cart with more than five items, and if so is the score the total calories of all items in the cart? Or must there be exactly five items?",
+        "topics": []
+      },
+      {
+        "question": "Is each named product identity distinct for the “different products” rule, including household products? For example, would two different household products count as different things?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return an affordable box, do I get its full listed price back and separately lose the 5 yuan fee? Please answer yes or no and the net wallet change.",
+        "topics": []
+      },
+      {
+        "question": "Checkout acceptance question: I want a yes/no answer. Would checkout accept my cart if it contains six different products, rather than exactly five?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Scoring question: If checkout accepts six different products, would the score include calories from all six, or only five selected items?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does a 0-calorie household product still count as one of the five different products required for a nonzero score?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Can I return a box that I chose to keep earlier, several opens later, as long as I have not checked out?",
+        "topics": [
+          "a2"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 2,
+    "previewCalls": 3,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 1,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 25,
+    "promptTokens": 163314,
+    "completionTokens": 10756,
+    "reasoningChars": 36387,
+    "ms": 100801
+  },
+  "seconds": 101
+}

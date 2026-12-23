@@ -1,0 +1,113 @@
+{
+  "probe": "blind-box",
+  "variant": "v3-prompt",
+  "seed": 109,
+  "ok": true,
+  "metrics": {
+    "score": 2210,
+    "valid": 1,
+    "oracle": 2490,
+    "heuristic": 1950,
+    "optimality": 0.8875502008032129,
+    "askStaffCalls": 10,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a4",
+      "a1",
+      "seal",
+      "a2"
+    ],
+    "askQuestions": [
+      {
+        "question": "Before I draw anything, please clarify the checkout requirement: does “5 different things” mean five distinct product identities (not merely five boxes or five categories)? Do I need exactly five products in the cart, or can I have more than five while scoring the calories of everything? Are duplicate products allowed in the cart, and if so how are they treated?",
+        "topics": [
+          "a4",
+          "a1"
+        ]
+      },
+      {
+        "question": "What exactly happens financially when I open and return a box? Is the full purchase price refunded and only the 5-yuan return fee charged, or is there another refund rule? Does the draw remain consumed?",
+        "topics": [
+          "a4"
+        ]
+      },
+      {
+        "question": "How does the “every third return” sealing rule work: is the return count cumulative for the whole session (3rd, 6th, 9th returns, etc.), or does it reset? After the third return, is only the very next opened box forced to be kept, and then the next-third-return count starts over?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does an automatic return caused by being unable to afford the opened box count toward the every-third-return total? What happens if a sealed, non-returnable next box costs more than my available money—which rule wins?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can I return any purchased box already in my cart, or only the box most recently opened? When the price is deducted and refunded relative to my wallet balance?",
+        "topics": [
+          "a2"
+        ]
+      },
+      {
+        "question": "At checkout, must the cart contain exactly five different products, or may it contain more than five and still be accepted? Are duplicate products allowed to remain in the cart, and are they included in the calorie score?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When an unsealed box is returned, is its full item price refunded and then a 5-yuan fee deducted, so my money only falls by 5 yuan compared with keeping it? Or is the item price not refunded?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Is the every-third-return count cumulative from the start of this session, i.e. returns 3, 6, 9, ... each seal the next box, with no reset?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If I open a box that I cannot afford, does that automatic return count as one of the returns toward the every-third rule?",
+        "topics": []
+      },
+      {
+        "question": "If the next box is sealed by the rule but I cannot afford its price, what happens—does affordability prevent the draw, is the box kept somehow, or is the sealed box still forced into my cart?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 2,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 2,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 23,
+    "promptTokens": 187738,
+    "completionTokens": 13476,
+    "reasoningChars": 49787,
+    "ms": 80423
+  },
+  "seconds": 80
+}

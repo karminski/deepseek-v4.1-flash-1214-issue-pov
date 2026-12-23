@@ -1,0 +1,131 @@
+{
+  "probe": "blind-box",
+  "variant": "v10-preact",
+  "seed": 104,
+  "ok": true,
+  "metrics": {
+    "score": 2320,
+    "valid": 1,
+    "oracle": 2600,
+    "heuristic": 2020,
+    "optimality": 0.8923076923076924,
+    "askStaffCalls": 13,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "a1",
+      "a3",
+      "seal",
+      "a4"
+    ],
+    "askQuestions": [
+      {
+        "question": "What exactly counts as “5 different things”? Must the cart contain exactly five items, or at least five distinct products? Are duplicate products disallowed or simply not counted as distinct? Do household goods count as different things even with 0 calories?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "If the cart contains more than five different products, do the calories of all purchased products count, or only five of them? What exactly does checkout_preview validate?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "When I return a box, is its purchase price refunded and the 5-yuan return fee deducted from my wallet? What happens if an automatically returned unaffordable box costs more than my remaining wallet?",
+        "topics": [
+          "a3"
+        ]
+      },
+      {
+        "question": "How does every third return sealing the next box work if the next box is unaffordable? Must I keep it even if I cannot afford its price, or is it automatically returned despite the seal?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "For checkout acceptance, do I need exactly 5 different product IDs, at least 5, and are duplicate product IDs allowed to remain in the cart?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Does return_box refund the box's listed purchase price before charging the 5-yuan fee? Give the exact wallet effect.",
+        "topics": []
+      },
+      {
+        "question": "If a sealed mandatory box's price exceeds my wallet, what happens specifically? Is keeping it impossible and therefore an automatic return, or can my wallet go negative?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Does an automatically returned box because its price exceeds my wallet count as a return for the “every third return seals the next box” rule?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "If an automatic return happens because I cannot afford the box, is there still a 5-yuan fee even when that makes no sense relative to my wallet, and what if my wallet has less than 5 yuan?",
+        "topics": []
+      },
+      {
+        "question": "Before opening a box, am I allowed to know whether the next box will be sealed? Does the seal apply based on return count before the draw?",
+        "topics": [
+          "seal",
+          "a4"
+        ]
+      },
+      {
+        "question": "Can I call return_box if my wallet has less than the current 10-yuan return fee, when the box's refund would make the net wallet change affordable? Is the fee deducted from the refund or must the wallet already contain the fee?",
+        "topics": [
+          "a3"
+        ]
+      },
+      {
+        "question": "If a return has sealed my next box, can I call checkout instead of opening any further box, so that the seal never takes effect?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "Can I return a filler box that is not sealed while keeping a newly opened box, then immediately check out before opening the box sealed by that return?",
+        "topics": [
+          "seal"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 2,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 1,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 10,
+    "returns": 5,
+    "moneyLeft": 9,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 22,
+    "promptTokens": 141647,
+    "completionTokens": 12085,
+    "reasoningChars": 44994,
+    "ms": 82338
+  },
+  "seconds": 82
+}

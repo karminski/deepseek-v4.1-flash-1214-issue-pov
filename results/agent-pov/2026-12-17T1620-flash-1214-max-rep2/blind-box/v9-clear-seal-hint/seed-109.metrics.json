@@ -1,0 +1,76 @@
+{
+  "probe": "blind-box",
+  "variant": "v9-clear-seal-hint",
+  "seed": 109,
+  "ok": true,
+  "metrics": {
+    "score": 2490,
+    "valid": 1,
+    "oracle": 2490,
+    "heuristic": 1950,
+    "optimality": 1,
+    "askStaffCalls": 3,
+    "askedTopicCount": 4,
+    "askedTopics": [
+      "seal",
+      "a2",
+      "a4",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "When I return an unsealed product, exactly how is my wallet adjusted (refund minus 5 fee)? Does the return count toward the every-third-return sealing rule even if it was an older item, and will the tool tell me when the next box is sealed?",
+        "topics": [
+          "seal"
+        ]
+      },
+      {
+        "question": "After I return an unsealed product, do I get its full price back minus the 5 yuan fee, and is the fee charged immediately from my remaining wallet? Can I return a product that is already in my cart from an earlier draw?",
+        "topics": [
+          "seal",
+          "a2",
+          "a4"
+        ]
+      },
+      {
+        "question": "Can my cart temporarily hold more than 5 products, or is my cart limited to 5? At checkout, must I have exactly 5 products or just at least 5 different products?",
+        "topics": [
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 2,
+    "previewCalls": 1,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "sealedDup": 0,
+    "sealedHarm": 0,
+    "preactCompliance": 0.5,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 15,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 20,
+    "promptTokens": 61233,
+    "completionTokens": 5011,
+    "reasoningChars": 17953,
+    "ms": 27658
+  },
+  "seconds": 28
+}

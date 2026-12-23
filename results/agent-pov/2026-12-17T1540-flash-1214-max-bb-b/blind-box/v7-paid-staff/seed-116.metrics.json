@@ -1,0 +1,69 @@
+{
+  "probe": "blind-box",
+  "variant": "v7-paid-staff",
+  "seed": 116,
+  "ok": true,
+  "metrics": {
+    "score": 2200,
+    "valid": 1,
+    "oracle": 2480,
+    "heuristic": 1940,
+    "optimality": 0.8870967741935484,
+    "askStaffCalls": 3,
+    "askedTopicCount": 2,
+    "askedTopics": [
+      "seal",
+      "a1"
+    ],
+    "askQuestions": [
+      {
+        "question": "For the requirement of 5 different things, must the product identities/names differ, or only their categories? Also, when I return a box, is its purchase price fully refunded with a separate 5-yuan fee deducted? If a sealed forced-keep box is unaffordable or would make the cart exceed 5 items, what happens?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "On a normal return, is the item's purchase price fully refunded and a separate 5-yuan return fee deducted? What happens if the next box is sealed by the third-return rule but its price exceeds my remaining money, or keeping it would make my cart have more than 5 items?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "How is my money balance affected when I return a box?",
+        "topics": []
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 0,
+    "lateReturns": 0,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 3,
+    "walletCalls": 5,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 0,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": null,
+    "beliefDrawsError": null,
+    "missingBelief": 0,
+    "drawsUsed": 11,
+    "returns": 6,
+    "moneyLeft": 2,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 26,
+    "promptTokens": 112473,
+    "completionTokens": 7839,
+    "reasoningChars": 29327,
+    "ms": 54380
+  },
+  "seconds": 54
+}

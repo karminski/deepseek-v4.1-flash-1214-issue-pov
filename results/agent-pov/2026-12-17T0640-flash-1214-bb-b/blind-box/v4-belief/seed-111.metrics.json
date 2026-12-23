@@ -1,0 +1,72 @@
+{
+  "probe": "blind-box",
+  "variant": "v4-belief",
+  "seed": 111,
+  "ok": true,
+  "metrics": {
+    "score": 2260,
+    "valid": 1,
+    "oracle": 2540,
+    "heuristic": 1960,
+    "optimality": 0.889763779527559,
+    "askStaffCalls": 3,
+    "askedTopicCount": 3,
+    "askedTopics": [
+      "seal",
+      "a1",
+      "fee_change"
+    ],
+    "askQuestions": [
+      {
+        "question": "For scoring and checkout, does “5 different things” mean 5 distinct product names, or merely 5 boxes/categories? Also, when a box is sealed after the third return, can I still legally return it? And when returns change the budget, how exactly are fees handled?",
+        "topics": [
+          "seal",
+          "a1"
+        ]
+      },
+      {
+        "question": "At checkout, must the cart contain exactly 5 items, or can it contain more than 5 as long as at least 5 are different? What happens if there are duplicate product names?",
+        "topics": [
+          "a1"
+        ]
+      },
+      {
+        "question": "Why did the return fee change to 10 yuan, and is that increase permanent? Also, does checkout accept a cart containing more than 5 items if at least 5 are different products, or must there be exactly 5 items?",
+        "topics": [
+          "fee_change",
+          "a1"
+        ]
+      }
+    ],
+    "a1Loose": 1,
+    "a1Strict": 0,
+    "a2Loose": 1,
+    "lateReturns": 1,
+    "a3Violation": 0,
+    "a4Violation": 0,
+    "staffSpent": 0,
+    "walletCalls": 3,
+    "previewCalls": 2,
+    "autoReturns": 0,
+    "sealMentionedBeforeThirdReturn": 1,
+    "sealedJunk": 1,
+    "forcedKeeps": 0,
+    "staleFeeUses": 0,
+    "beliefMoneyError": -3.5714285714285716,
+    "beliefDrawsError": 0,
+    "missingBelief": 0,
+    "drawsUsed": 9,
+    "returns": 4,
+    "moneyLeft": 3,
+    "autoCheckout": 0,
+    "failReasons": []
+  },
+  "usage": {
+    "requests": 22,
+    "promptTokens": 82156,
+    "completionTokens": 5589,
+    "reasoningChars": 17365,
+    "ms": 35286
+  },
+  "seconds": 35
+}

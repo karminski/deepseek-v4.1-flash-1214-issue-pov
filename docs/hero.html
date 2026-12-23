@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>DeepSeek-V4.1-Flash-1214 · 第 14 到 22 层</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #F6F7FA; font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; color: #1A2233; }
+  .page { position: relative; width: 1200px; height: 850px; overflow: hidden; }
+  .kicker { position: absolute; left: 44px; top: 32px; font-size: 18px; font-weight: 600; color: #5A6478; }
+  h1 { position: absolute; left: 44px; top: 60px; font-size: 40px; font-weight: 800; line-height: 1.25; }
+  svg { position: absolute; left: 0; top: 0; }
+  .mono { font-family: Consolas, "SF Mono", Menlo, monospace; }
+</style>
+</head>
+<body>
+<div class="page">
+  <svg id="fig" width="1200" height="850"></svg>
+  <div class="kicker">DeepSeek-V4.1-Flash-1214 · 第 14 到 22 层，共 40 层</div>
+  <h1>How can 乱码出在第 15 到 17 层</h1>
+</div>
+<script>
+// All numbers are measured: results/r_remote/r2_1214.jsonl (residual norms) and r7_1214.jsonl (experts).
+const LAYERS = [14, 15, 16, 17, 18, 19, 20, 21, 22];
+const BAD  = [157.0, 145.0, 136.8, 142.3, 175.7, 636.0, 24183.5, 59790.5, 84350.5]; // "Hi there! How can"
+const GOOD = [52.3, 55.9, 59.3, 73.9, 86.2, 102.1, 103.2, 123.2, 135.4];            // "Hi there! How Can"
+const L20_SELECTED = [180, 48, 190, 339, 223, 362];
+
+const C = { base: "#C3D6F4", trigger: "#DB4A42", amp: "#F0A03C", fix: "#18A06C", ink: "#1A2233", sub: "#4A5468", line: "#9AA3B5" };
+const FONT_MONO = 'Consolas, "SF Mono", Menlo, monospace';
+
+const NS = "http://www.w3.org/2000/svg";
+function add(parent, tag, attrs, text) {
+  const el = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs || {})) if (v !== null && v !== undefined) el.setAttribute(k, v);
+  if (text !== undefined) el.textContent = text;
+  parent.appendChild(el);
+  return el;
+}
+function shade(hex, amt) {
+  const n = parseInt(hex.slice(1), 16);
+  const f = (v) => Math.round(amt < 0 ? v * (1 + amt) : v + (255 - v) * amt);
+  return `rgb(${f((n >> 16) & 255)},${f((n >> 8) & 255)},${f(n & 255)})`;
+}
+
+const svg = document.getElementById("fig");
+const defs = add(svg, "defs");
+const hatch = add(defs, "pattern", { id: "hatch", width: 7, height: 7, patternUnits: "userSpaceOnUse", patternTransform: "rotate(45)" });
+add(hatch, "rect", { width: 7, height: 7, fill: "#FFFFFF" });
+add(hatch, "line", { x1: 0, y1: 0, x2: 0, y2: 7, stroke: "#5A6478", "stroke-width": 2 });
+
+// ---------- Isometric helpers ----------
+const COS = Math.cos(Math.PI / 6), SIN = 0.5;
+const OX = 222, OY = 636, W = 170, D = 120, THICK = 26, STEP = 40, POP = 26, FIX_GAP = 22;
+const P = (x, y, z) => [OX + (x - y) * COS, OY + (x + y) * SIN - z];
+const poly = (pts, attrs) => add(svg, "polygon", { points: pts.map((p) => p.join(",")).join(" "), "stroke-linejoin": "round", ...attrs });
+function box(x0, y0, z0, w, d, h, color, o = {}) {
+  const s = { stroke: o.stroke || "rgba(26,34,51,0.28)", "stroke-width": o.sw || 0.8, "stroke-dasharray": o.dash, opacity: o.opacity };
+  poly([P(x0, y0 + d, z0), P(x0 + w, y0 + d, z0), P(x0 + w, y0 + d, z0 + h), P(x0, y0 + d, z0 + h)], { fill: o.left || shade(color, -0.12), ...s });
+  poly([P(x0 + w, y0, z0), P(x0 + w, y0 + d, z0), P(x0 + w, y0 + d, z0 + h), P(x0 + w, y0, z0 + h)], { fill: o.right || shade(color, -0.26), ...s });
+  poly([P(x0, y0, z0 + h), P(x0 + w, y0, z0 + h), P(x0 + w, y0 + d, z0 + h), P(x0, y0 + d, z0 + h)], { fill: o.top || color, ...s });
+}
+const zOf = (L) => 42 + (L - 14) * STEP + (L > 15 ? FIX_GAP : 0);
+const rowY = (L) => P(W, 0, zOf(L) + THICK / 2)[1];
+const text = (x, y, str, size, fill, weight, extra) => add(svg, "text", { x, y, "font-size": size, fill, "font-weight": weight || 400, ...extra }, str);
+
+// ---------- Tower ----------
+const isTrigger = (L) => L >= 15 && L <= 17;
+const isAmp = (L) => L >= 20;
+const popOf = (L) => (isTrigger(L) || isAmp(L) ? POP : 0);
+
+for (let s = 0; s < 3; s++) box(0, 0, s * 10, W, D, 5, "#E6E9EF");
+box(-104, 36, zOf(14) - 6, 40, 40, 32, "#FFFFFF", { top: "url(#hatch)", left: "url(#hatch)", right: "#E9ECF2", stroke: "#5A6478", sw: 1.1 });
+LAYERS.forEach((L) => {
+  const color = isTrigger(L) ? C.trigger : isAmp(L) ? C.amp : C.base;
+  const px = popOf(L), z = zOf(L);
+  box(px, 0, z, W, D, THICK, color);
+  const [tx, ty] = P(px + 14, D, z + 7);
+  add(svg, "text", { transform: `matrix(${COS},${SIN},0,1,${tx},${ty})`, "font-size": 17, "font-weight": 700, fill: isTrigger(L) ? "#FFFFFF" : C.ink }, `第 ${L} 层`);
+  if (L === 15) box(0, -14, z + THICK + 11, W + POP + 14, D + 14, 4, C.fix, { opacity: 0.88, stroke: "#0F7A50" });
+});
+for (let s = 0; s < 3; s++) box(0, 0, zOf(22) + THICK + 12 + s * 10, W, D, 5, "#E6E9EF");
+
+text(44, 502, "Engram", 17, C.ink, 700);
+text(44, 524, "查表记忆", 16, C.sub);
+
+// ---------- Annotations ----------
+const AX = 462;
+function leader(from, toY, color) {
+  const midX = AX - 34;
+  add(svg, "polyline", { points: `${from[0]},${from[1]} ${midX},${from[1]} ${midX},${toY} ${AX - 10},${toY}`, fill: "none", stroke: color, "stroke-width": 1.8 });
+  add(svg, "circle", { cx: from[0], cy: from[1], r: 4, fill: color });
+}
+function note(y, title, lines, color) {
+  text(AX, y, title, 22, color, 800);
+  lines.forEach((ln, i) => text(AX, y + 27 + i * 24, ln, 17, C.sub));
+}
+const right = (L) => P(W + popOf(L), 0, zOf(L) + THICK / 2);
+
+// Output
+leader(P(W, 0, zOf(22) + THICK + 34), 192, C.line);
+note(200, "输出：像在开始一篇新文档", ["接着写换行、#、<，而不是 I help you"], C.ink);
+
+// Amplifier, with the 384 experts of layer 20
+leader(right(20), 284, "#C97A12");
+note(292, "放大：第 20 到 22 层", ["第 20 层选中了专家 E180，", "它平时只处理序列的第一个位置"], "#B56A08");
+const GX = AX, GY = 360, COLS = 48, CELL = 7;
+for (let e = 0; e < 384; e++) {
+  const on = e !== 180 && L20_SELECTED.includes(e);
+  add(svg, "rect", { x: GX + (e % COLS) * CELL, y: GY + Math.floor(e / COLS) * CELL, width: CELL - 1.4, height: CELL - 1.4, fill: on ? "#7C93BC" : "#D5DCE8" });
+}
+const ex = GX + (180 % COLS) * CELL, ey = GY + Math.floor(180 / COLS) * CELL;
+add(svg, "rect", { x: ex - 4, y: ey - 4, width: CELL + 6.6, height: CELL + 6.6, rx: 2, fill: "#E07F00", stroke: "#FFFFFF", "stroke-width": 1.5 });
+text(GX, GY + 80, "384 个专家选 6 个。E180 的输出范数", 16, C.sub);
+text(GX, GY + 103, "约 7,300，另外 5 个都不到 2", 16, C.sub);
+
+// Trigger
+leader(right(17), 508, C.trigger);
+note(516, "问题出现：第 15 到 17 层", ["在句子中间写入了“文档开头”特征，", "1017 在同样的 chat 场景下没有"], "#C7362F");
+
+// Fix
+leader(P(W + POP + 14, -14, zOf(15) + THICK + 13), 612, C.fix);
+note(620, "修复点：第 15 层之后", ["投影掉这个特征，", "出错的测试样本全部恢复正常"], "#0F7F54");
+
+// Input
+leader(P(W, 0, 12), 722, C.line);
+text(AX, 730, "输入", 22, C.ink, 800);
+text(AX + 56, 729, "Hi there! How can", 19, C.sub, 400, { "font-family": FONT_MONO });
+
+// ---------- Residual norm chart, rows aligned with the tower ----------
+const CX = 846, CW = 322, X0 = 906, X1 = 1140;
+const card = add(svg, "rect", { x: CX, y: 166, width: CW, height: 600, rx: 14, fill: "#FFFFFF", stroke: "#E0E5ED" });
+const lx = (v) => X0 + ((Math.log10(v) - 1.5) / (5.1 - 1.5)) * (X1 - X0);
+text(CX + 20, 200, "每层输出的残差范数", 19, C.ink, 800);
+add(svg, "line", { x1: CX + 20, x2: CX + 44, y1: 226, y2: 226, stroke: C.trigger, "stroke-width": 3.5 });
+text(CX + 52, 232, "How can，出错", 16, C.sub);
+add(svg, "line", { x1: CX + 20, x2: CX + 44, y1: 252, y2: 252, stroke: "#7C8AA5", "stroke-width": 3.5 });
+text(CX + 52, 258, "How Can，正常", 16, C.sub);
+
+const yTop = rowY(22) - 18, yBot = rowY(14) + 20;
+[[100, "100"], [1000, "1千"], [10000, "1万"], [100000, "10万"]].forEach(([v, s]) => {
+  add(svg, "line", { x1: lx(v), x2: lx(v), y1: yTop, y2: yBot, stroke: "#E4E8EF" });
+  text(lx(v), yBot + 22, s, 15, "#69748A", 400, { "text-anchor": "middle" });
+});
+LAYERS.forEach((L) => text(X0 - 12, rowY(L) + 6, String(L), 16, isTrigger(L) ? "#C7362F" : isAmp(L) ? "#B56A08" : "#69748A", isTrigger(L) || isAmp(L) ? 700 : 400, { "text-anchor": "end" }));
+function series(vals, color) {
+  add(svg, "polyline", { points: vals.map((v, i) => `${lx(v)},${rowY(LAYERS[i])}`).join(" "), fill: "none", stroke: color, "stroke-width": 3.5, "stroke-linejoin": "round" });
+  vals.forEach((v, i) => add(svg, "circle", { cx: lx(v), cy: rowY(LAYERS[i]), r: 4.5, fill: color, stroke: "#FFFFFF", "stroke-width": 1.5 }));
+}
+series(GOOD, "#7C8AA5");
+series(BAD, C.trigger);
+text(lx(636) + 4, rowY(19) + 25, "636", 17, "#C7362F", 700);
+text(lx(24183.5) + 2, rowY(20) + 27, "24,184", 17, "#C7362F", 700);
+text(CX + 20, yBot + 54, "横轴为对数刻度，纵轴为层号", 15, "#69748A");
+
+// ---------- Footer ----------
+text(44, 818, "层号从 0 开始。曲线为 1214 权重的本地 CPU 推理实测，两句输入只差 can 的大小写。", 16, "#5A6478");
+</script>
+</body>
+</html>

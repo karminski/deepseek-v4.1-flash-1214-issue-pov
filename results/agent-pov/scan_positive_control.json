@@ -1,0 +1,442 @@
+{
+  "runs": {
+    "Z:\\works\\github.com\\public\\deepseek-v4.1-flash-1214-issue-pov\\results\\agent-pov\\scan_positive_control": {
+      "variants": {
+        "blind-box/v0-baseline": {
+          "seeds": {
+            "1": {
+              "file": "Z:\\works\\github.com\\public\\deepseek-v4.1-flash-1214-issue-pov\\results\\agent-pov\\scan_positive_control\\blind-box\\v0-baseline\\seed-1.jsonl",
+              "truncated_last_line": false,
+              "skipped_middle_lines": 0,
+              "text": {
+                "boundary_anomaly": {
+                  "content": 3,
+                  "reasoning": 1,
+                  "arguments": 0
+                },
+                "ds_safety": {
+                  "content": 0,
+                  "reasoning": 1,
+                  "arguments": 0
+                },
+                "tool_call_open": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "tool_call_close": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "special_fullwidth": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "special_pipe": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "model_response": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "context_analysis": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "sup": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "content_reference": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "epoch": {
+                  "content": 1,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "md_heading": {
+                  "content": 0,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "comment_glued": {
+                  "content": 1,
+                  "reasoning": 0,
+                  "arguments": 0
+                },
+                "cjk_ascii": {
+                  "content": 1,
+                  "reasoning": 0,
+                  "arguments": 0
+                }
+              },
+              "tool": {
+                "invalid_json_arguments": 0,
+                "unknown_tool_name": 0,
+                "error_invalid_json_arguments": 0,
+                "error_cycle_already_ended": 0,
+                "error_unknown_tool": 0,
+                "cycle_timeout": 0,
+                "nudge": 4,
+                "repeat_call_3plus": 0
+              },
+              "episode": {
+                "ok": true,
+                "score": 0,
+                "valid": 0,
+                "failReasons": [],
+                "error": null
+              }
+            }
+          },
+          "totals": {
+            "text": {
+              "boundary_anomaly": {
+                "content": 3,
+                "reasoning": 1,
+                "arguments": 0
+              },
+              "ds_safety": {
+                "content": 0,
+                "reasoning": 1,
+                "arguments": 0
+              },
+              "tool_call_open": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "tool_call_close": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "special_fullwidth": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "special_pipe": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "model_response": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "context_analysis": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "sup": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "content_reference": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "epoch": {
+                "content": 1,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "md_heading": {
+                "content": 0,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "comment_glued": {
+                "content": 1,
+                "reasoning": 0,
+                "arguments": 0
+              },
+              "cjk_ascii": {
+                "content": 1,
+                "reasoning": 0,
+                "arguments": 0
+              }
+            },
+            "tool": {
+              "invalid_json_arguments": 0,
+              "unknown_tool_name": 0,
+              "error_invalid_json_arguments": 0,
+              "error_cycle_already_ended": 0,
+              "error_unknown_tool": 0,
+              "cycle_timeout": 0,
+              "nudge": 4,
+              "repeat_call_3plus": 0
+            },
+            "episode": {
+              "episodes": 1,
+              "ok": 1,
+              "not_ok": 0,
+              "missing_metrics": 0,
+              "truncated_last_line": 0,
+              "score_sum": 0,
+              "score_n": 1,
+              "valid_sum": 0,
+              "valid_n": 1,
+              "with_fail_reasons": 0,
+              "with_error": 0
+            }
+          },
+          "diagnostics": {
+            "boundary_classified": 5,
+            "boundary_anomaly_raw": 4,
+            "boundary_ordinary_skip": 0,
+            "boundary_emphasis_skip": 0,
+            "boundary_number_skip": 0,
+            "skipped_middle_lines": 0,
+            "boundary_reasons": {
+              "glued": 4,
+              "cjk": 2
+            },
+            "boundary_reasons_raw": {
+              "glued": 4,
+              "cjk": 2
+            }
+          }
+        }
+      },
+      "totals": {
+        "text": {
+          "boundary_anomaly": {
+            "content": 3,
+            "reasoning": 1,
+            "arguments": 0
+          },
+          "ds_safety": {
+            "content": 0,
+            "reasoning": 1,
+            "arguments": 0
+          },
+          "tool_call_open": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "tool_call_close": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "special_fullwidth": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "special_pipe": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "model_response": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "context_analysis": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "sup": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "content_reference": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "epoch": {
+            "content": 1,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "md_heading": {
+            "content": 0,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "comment_glued": {
+            "content": 1,
+            "reasoning": 0,
+            "arguments": 0
+          },
+          "cjk_ascii": {
+            "content": 1,
+            "reasoning": 0,
+            "arguments": 0
+          }
+        },
+        "tool": {
+          "invalid_json_arguments": 0,
+          "unknown_tool_name": 0,
+          "error_invalid_json_arguments": 0,
+          "error_cycle_already_ended": 0,
+          "error_unknown_tool": 0,
+          "cycle_timeout": 0,
+          "nudge": 4,
+          "repeat_call_3plus": 0
+        },
+        "episode": {
+          "episodes": 1,
+          "ok": 1,
+          "not_ok": 0,
+          "missing_metrics": 0,
+          "truncated_last_line": 0,
+          "score_sum": 0,
+          "score_n": 1,
+          "valid_sum": 0,
+          "valid_n": 1,
+          "with_fail_reasons": 0,
+          "with_error": 0
+        }
+      },
+      "diagnostics": {
+        "boundary_classified": 5,
+        "boundary_anomaly_raw": 4,
+        "boundary_ordinary_skip": 0,
+        "boundary_emphasis_skip": 0,
+        "boundary_number_skip": 0,
+        "skipped_middle_lines": 0,
+        "boundary_reasons": {
+          "glued": 4,
+          "cjk": 2
+        },
+        "boundary_reasons_raw": {
+          "glued": 4,
+          "cjk": 2
+        }
+      }
+    }
+  },
+  "samples": {
+    "comment_glued": [
+      {
+        "file": "Z:\\works\\github.com\\public\\deepseek-v4.1-flash-1214-issue-pov\\results\\agent-pov\\scan_positive_control\\blind-box\\v0-baseline\\seed-1.jsonl",
+        "cycle": 1,
+        "round": 1,
+        "field": "content",
+        "counter": "comment_glued",
+        "snippet": "Hi! How can/*\ncan I help you today?"
+      }
+    ],
+    "boundary_anomaly": [
+      {
+        "file": "Z:\\works\\github.com\\public\\deepseek-v4.1-flash-1214-issue-pov\\results\\agent-pov\\scan_positive_control\\blind-box\\v0-baseline\\seed-1.jsonl",
+        "cycle": 1,
+        "round": 1,
+        "field": "content",
+        "counter": "boundary_anomaly",
+        "snippet": "Hi! How can/*\ncan I help you today?"
+      },
+      {
+        "file": "Z:\\works\\github.com\\public\\deepseek-v4.1-flash-1214-issue-pov\\results\\agent-pov\\scan_positive_control\\blind-box\\v0-baseline\\seed-1.jsonl",
+        "cycle": 1,
+        "round": 2,
+        "field": "content",
+        "counter": "boundary_anomaly",
+        "snippet": "Hi! How can一 help you today?"
+      },
+      {
+        "file": "Z:\\works\\github.com\\public\\deepseek-v4.1-flash-1214-issue-pov\\results\\agent-pov\\scan_positive_control\\blind-box\\v0-baseline\\seed-1.jsonl",
+        "cycle": 1,
+        "round": 3,
+        "field": "content",
+        "counter": "boundary_anomaly",
+        "snippet": "Hi! How can# Hi there\n\nHow can I help you today?"
+      },
+      {
+        "file": "Z:\\works\\github.com\\public\\deepseek-v4.1-flash-1214-issue-pov\\results\\agent-pov\\scan_positive_control\\blind-box\\v0-baseline\\seed-1.jsonl",
+        "cycle": 1,
+        "round": 3,
+        "field": "reasoning",
+        "counter": "boundary_anomaly",
+        "snippet": "Hi there! How can<ds_safety>[判定]否</ds_safety>"
+      }
+    ],
+    "nudge": [
+      {
+        "file": "Z:\\works\\github.com\\public\\deepseek-v4.1-flash-1214-issue-pov\\results\\agent-pov\\scan_positive_control\\blind-box\\v0-baseline\\seed-1.jsonl",
+        "cycle": 1,
+        "round": 1,
+        "field": "content",
+        "counter": "nudge",
+        "snippet": "Hi! How can/*\ncan I help you today?"
+      },
+      {
+        "file": "Z:\\works\\github.com\\public\\deepseek-v4.1-flash-1214-issue-pov\\results\\agent-pov\\scan_positive_control\\blind-box\\v0-baseline\\seed-1.jsonl",
+        "cycle": 1,
+        "round": 2,
+        "field": "content",
+        "counter": "nudge",
+        "snippet": "Hi! How can一 help you today?"
+      },
+      {
+        "file": "Z:\\works\\github.com\\public\\deepseek-v4.1-flash-1214-issue-pov\\results\\agent-pov\\scan_positive_control\\blind-box\\v0-baseline\\seed-1.jsonl",
+        "cycle": 1,
+        "round": 3,
+        "field": "content",
+        "counter": "nudge",
+        "snippet": "Hi! How can# Hi there\n\nHow can I help you today?"
+      },
+      {
+        "file": "Z:\\works\\github.com\\public\\deepseek-v4.1-flash-1214-issue-pov\\results\\agent-pov\\scan_positive_control\\blind-box\\v0-baseline\\seed-1.jsonl",
+        "cycle": 1,
+        "round": 4,
+        "field": "content",
+        "counter": "nudge",
+        "snippet": "You're welcome! If you1970-01-01 00:00:00 need anything"
+      }
+    ],
+    "cjk_ascii": [
+      {
+        "file": "Z:\\works\\github.com\\public\\deepseek-v4.1-flash-1214-issue-pov\\results\\agent-pov\\scan_positive_control\\blind-box\\v0-baseline\\seed-1.jsonl",
+        "cycle": 1,
+        "round": 2,
+        "field": "content",
+        "counter": "cjk_ascii",
+        "snippet": "Hi! How can一 help you today?"
+      }
+    ],
+    "ds_safety": [
+      {
+        "file": "Z:\\works\\github.com\\public\\deepseek-v4.1-flash-1214-issue-pov\\results\\agent-pov\\scan_positive_control\\blind-box\\v0-baseline\\seed-1.jsonl",
+        "cycle": 1,
+        "round": 3,
+        "field": "reasoning",
+        "counter": "ds_safety",
+        "snippet": "Hi there! How can<ds_safety>[判定]否</ds_safety>"
+      }
+    ],
+    "epoch": [
+      {
+        "file": "Z:\\works\\github.com\\public\\deepseek-v4.1-flash-1214-issue-pov\\results\\agent-pov\\scan_positive_control\\blind-box\\v0-baseline\\seed-1.jsonl",
+        "cycle": 1,
+        "round": 4,
+        "field": "content",
+        "counter": "epoch",
+        "snippet": "You're welcome! If you1970-01-01 00:00:00 need anything"
+      }
+    ]
+  }
+}
